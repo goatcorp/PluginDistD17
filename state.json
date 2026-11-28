@@ -275916,9 +275916,9 @@
           }
         },
         "GlamourRoulette": {
-          "BuiltCommit": "2c076b8a01d16ec8e751106ba52b27f724305e50",
-          "TimeBuilt": "2026-11-28T05:02:39.1164266+00:00",
-          "EffectiveVersion": "1.1.0.0",
+          "BuiltCommit": "a70c257add976f7041e1ce5408781822cc5956ea",
+          "TimeBuilt": "2026-11-28T21:46:38.9018008+00:00",
+          "EffectiveVersion": "1.2.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -275940,6 +275940,22 @@
             "1.1.0.0": {
               "TimeReleased": "2026-11-28T05:02:39.1164282+00:00",
               "Changelog": "**Update**: New Advanced Mode adds role-based tags to glamour plates, allowing more granular customization for what gets selected when a random glamour plate is rolled.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "sleeds2"
+            },
+            "1.2.0.0": {
+              "TimeReleased": "2026-11-28T21:46:38.9018309+00:00",
+              "Changelog": "**Update**: Added the ability to set custom Glam Plate names in settings.\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -346286,9 +346302,9 @@
           }
         },
         "GlamourRoulette": {
-          "BuiltCommit": "2c076b8a01d16ec8e751106ba52b27f724305e50",
-          "TimeBuilt": "2026-11-28T05:02:55.2583507+00:00",
-          "EffectiveVersion": "1.1.0.0",
+          "BuiltCommit": "a70c257add976f7041e1ce5408781822cc5956ea",
+          "TimeBuilt": "2026-11-28T21:46:56.3766656+00:00",
+          "EffectiveVersion": "1.2.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.9.9.0": {
@@ -346342,6 +346358,22 @@
             "1.1.0.0": {
               "TimeReleased": "2026-11-28T05:02:55.2583518+00:00",
               "Changelog": "**Update**: New Advanced Mode adds role-based tags to glamour plates, allowing more granular customization for what gets selected when a random glamour plate is rolled.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "sleeds2"
+            },
+            "1.2.0.0": {
+              "TimeReleased": "2026-11-28T21:46:56.3766673+00:00",
+              "Changelog": "**Update**: Added the ability to set custom Glam Plate names in settings.\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -348886,9 +348918,9 @@
           }
         },
         "FateLimit": {
-          "BuiltCommit": "bd76c0910e086f2f07c0120221c4e67093d92d52",
-          "TimeBuilt": "2026-11-26T04:24:43.2310763+00:00",
-          "EffectiveVersion": "0.2.0.0",
+          "BuiltCommit": "0406d04243c20382323f979734a5907a2e273ea8",
+          "TimeBuilt": "2026-11-28T21:46:48.8542935+00:00",
+          "EffectiveVersion": "0.3.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.0": {
@@ -348910,6 +348942,22 @@
             "0.2.0.0": {
               "TimeReleased": "2026-11-26T04:24:43.2310782+00:00",
               "Changelog": "# Version 0.2.0\n\n- Parts of a border hidden from the camera by hills, walls or rocks now fade out instead of showing through them (Settings \u2192 General \u2192 Hide behind terrain). Suggested by players on the FateLimit Discord.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "GitHixy"
+            },
+            "0.3.0.0": {
+              "TimeReleased": "2026-11-28T21:46:48.8542948+00:00",
+              "Changelog": "# Version 0.3.0\n\n- Borders no longer draw over the game\u0027s windows: hotbars, chat, the party list and the rest now sit on top of them (Settings \u2192 General \u2192 Hide behind game UI).\n- Parts of a border running behind your character are now hidden, following your silhouette, instead of being drawn over you (Settings \u2192 General \u2192 Hide behind your character).\n- New Diagnostics option to outline which windows and which part of your character the borders are kept out of.\n- Suggested by players on the FateLimit Discord.\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
