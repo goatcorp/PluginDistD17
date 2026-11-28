@@ -2,8 +2,8 @@
   "Author": "Megurt",
   "Name": "Which Mount",
   "InternalName": "WhichMount",
-  "AssemblyVersion": "1.5.5.0",
-  "Description": "Shows information about mounts other players are using.\n\nFeatures:\n- 'Find Mount' in a player's context menu: shows their mount and how to get it.\n- Mount name and unlock status in the target tooltip.\n- Mount database with search, expansion filter and acquisition info.\n- Trial mount tracks with totem counts (inventory, saddlebag, retainers).\n- Chat links: click a mount or totem icon to link it in chat, jump back from any link via 'Open in WhichMount'.",
+  "AssemblyVersion": "1.5.6.0",
+  "Description": "Shows information about mounts other players are using.\n\nFeatures:\n- 'Find Mount' in a player's context menu: shows their mount and how to get it.\n- Mount name and unlock status in the target tooltip.\n- Mount database with search, filters (expansion, unlocked, obtainable, market board, Mog Station, category) and acquisition info.\n- Trial mount tracks with totem counts (inventory, saddlebag, retainers).\n- Chat links: click a mount or totem icon to link it in chat, jump back from any link via 'Open in WhichMount'.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/megurte/WhichMount",
   "Tags": [

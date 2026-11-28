@@ -226368,9 +226368,9 @@
           }
         },
         "WhichMount": {
-          "BuiltCommit": "3f66d8d0486fa9babfa889840f6d5d9d3e1ea556",
-          "TimeBuilt": "2026-06-13T20:39:27.8036627+00:00",
-          "EffectiveVersion": "1.5.5.0",
+          "BuiltCommit": "27d5dfa4a989c3d2591f717757b800c6666e1c5f",
+          "TimeBuilt": "2026-11-28T15:56:59.0908462+00:00",
+          "EffectiveVersion": "1.5.6.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.2": {
@@ -227559,6 +227559,70 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "megurte"
+            },
+            "1.5.6.0": {
+              "TimeReleased": "2026-11-28T15:56:59.090897+00:00",
+              "Changelog": "Version 1.5.6:\n  - New feature: approximate Online Store price in non-store currencies (Brazilian real, Ukrainian hryvnia and more). Option added in mount database window\n  - New feature: mount database filters - unlocked, obtainable, market board, Mog Station and acquisition category\n  - New feature: \u0027Search in sources\u0027 option to search by how a mount is obtained\n  - 7.55 and 7.56 patch mount data update, missing sources filled for older mounts\n  - Window and table widths follow the Dalamud UI scale\n  - Fixed unbalanced window drawing when the mount list is collapsed\n\nVersion 1.5.5:\n  - New feature: click a mount icon to link it in chat - mounts with a whistle are linked as a native item link\n  - New feature: \u0027Open in WhichMount\u0027 context menu entry on whistle and totem links in chat, opens the database with that mount\n  - New feature: click a totem icon in the tracks tab to link the totem in chat\n  - Mount name in \u0027Find Mount\u0027 chat output is now a clickable link\n  - Improved totem tracking\n  - Expansion filter in the mount database\n\n",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/megurte/DalamudInjector.git",
+                  "Version": "73018b9f59583b4a8a9045e6d16bc98fecccd2f3"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Microsoft.Build",
+                  "Version": "18.0.2"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.ObjectPool",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "YamlDotNet",
+                  "Version": "16.2.0"
+                },
+                {
+                  "Key": "Microsoft.Build.Framework",
+                  "Version": "18.0.2"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.NET.StringTools",
+                  "Version": "18.0.2"
+                },
+                {
+                  "Key": "System.Configuration.ConfigurationManager",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Diagnostics.EventLog",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Reflection.MetadataLoadContext",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Security.Cryptography.ProtectedData",
+                  "Version": "9.0.6"
+                }
+              ],
+              "Reviewer": "reiichi001",
               "Submitter": "megurte"
             }
           }
