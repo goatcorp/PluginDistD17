@@ -151286,9 +151286,9 @@
           }
         },
         "AvantGarde": {
-          "BuiltCommit": "81b7cd1f72a355036ce5844f650ff415d8f85897",
-          "TimeBuilt": "2026-09-29T13:18:27.2171459+00:00",
-          "EffectiveVersion": "1.2.4.0",
+          "BuiltCommit": "81745cbbc48e1aee65315111393d78639abe7d25",
+          "TimeBuilt": "2026-11-29T23:08:41.3573378+00:00",
+          "EffectiveVersion": "1.3.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.1": {
@@ -151494,6 +151494,38 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "NeNeppie"
+            },
+            "1.3.0.0": {
+              "TimeReleased": "2026-11-29T23:08:41.357369+00:00",
+              "Changelog": "- Added information on acquisition methods for some items.\r\n  - Sources currently available: Crafting, NPC Gil Shops, Marketboard, Duty Chests, Online Store.\r\n  - More sources coming SoonTM.\r\n- Moved to IAsyncDalamudPlugin.\r\n- Added a Ko-fi button.\r\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "reiichi001",
               "Submitter": "NeNeppie"
             }
           }
