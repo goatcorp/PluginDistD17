@@ -316243,9 +316243,9 @@
           "Changelogs": {}
         },
         "DailyDuty": {
-          "BuiltCommit": "ceeed191a37faa4a124a12cff9786e7779e4fd2e",
-          "TimeBuilt": "2026-11-26T04:24:57.0917972+00:00",
-          "EffectiveVersion": "6.1.0.3",
+          "BuiltCommit": "7a3e164ca33f26619f4451bf2cb392e078400064",
+          "TimeBuilt": "2026-11-29T12:06:19.7392111+00:00",
+          "EffectiveVersion": "6.1.0.4",
           "MinimumVersion": null,
           "Changelogs": {
             "5.3.0.0": {
@@ -317274,6 +317274,26 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.0.4": {
+              "TimeReleased": "2026-11-29T12:06:19.7392584+00:00",
+              "Changelog": "Restored missing Duty Finder clovers.\n\nKamiToolKit now support automatic controller support, user interfaces should natively support controller nav. (DropDowns are not supported yet).\n\nImproved wording of Wondrous Tails Reroll notification.\n\n",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "7e994ea043bcdea5b766e8be5d79423443c2c1f9"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
               "Submitter": "MidoriKami"
             }
           }
@@ -345894,9 +345914,9 @@
           }
         },
         "JobRoulettePlugin": {
-          "BuiltCommit": "acb5ba12b575fa1c994948f461a2cfbbd84d5eab",
-          "TimeBuilt": "2026-08-10T22:14:35.2117565+00:00",
-          "EffectiveVersion": "1.7.2.1",
+          "BuiltCommit": "a32312d22bff3f7ae090072abfa9d229d2112415",
+          "TimeBuilt": "2026-11-29T12:06:27.7271365+00:00",
+          "EffectiveVersion": "1.8.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.1.0": {
@@ -346089,6 +346109,22 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "sleeds2"
+            },
+            "1.8.0.0": {
+              "TimeReleased": "2026-11-29T12:06:27.7271375+00:00",
+              "Changelog": "**Update**: Added a \u0022/jr xp\u0022 command to roll below-level-cap jobs.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
               "Submitter": "sleeds2"
             }
           }
@@ -376846,6 +376882,13 @@
       "Version": "71.0.45-preview",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-11-26T04:24:33.0652346Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "7e994ea043bcdea5b766e8be5d79423443c2c1f9",
+      "ReviewedBy": "nebel",
+      "ReviewedAt": "2026-11-29T12:06:19.8692945Z"
     }
   ]
 }
