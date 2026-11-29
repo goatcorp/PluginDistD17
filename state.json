@@ -349800,6 +349800,30 @@
               "Submitter": "ScareCrowLegion"
             }
           }
+        },
+        "TargetDebuffs": {
+          "BuiltCommit": "25c1b676180e7ea72eee1f8b140eaf5390c12cd9",
+          "TimeBuilt": "2026-11-29T23:25:21.1048326+00:00",
+          "EffectiveVersion": "2.0.0.6",
+          "MinimumVersion": null,
+          "Changelogs": {
+            "2.0.0.6": {
+              "TimeReleased": "2026-11-29T23:25:21.1048566+00:00",
+              "Changelog": "- Shows the statuses you apply to your current target (DoTs and debuffs) in a separate overlay, instead of only in the game\u0027s target bar.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Mistakingly"
+            }
+          }
         }
       }
     },

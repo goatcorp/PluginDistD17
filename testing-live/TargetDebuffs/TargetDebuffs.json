@@ -1,0 +1,24 @@
+{
+  "Author": "Kimyoa",
+  "Name": "Target Debuffs",
+  "InternalName": "TargetDebuffs",
+  "AssemblyVersion": "2.0.0.6",
+  "Description": "Displays the statuses you apply to your current target in a separate overlay that can be dragged anywhere and locked in place. Use /tdebuffs to open settings.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "UI",
+    "Debuffs",
+    "DoT",
+    "HUD"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Your DoTs and debuffs on the target, shown wherever you want.",
+  "AcceptsFeedback": true,
+  "_isDip17Plugin": true,
+  "_Dip17Channel": "testing-live",
+  "RepoUrl": "https://github.com/Mistakingly/TargetDebuffs.git"
+}
