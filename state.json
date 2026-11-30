@@ -275000,9 +275000,9 @@
           }
         },
         "JobRoulettePlugin": {
-          "BuiltCommit": "acb5ba12b575fa1c994948f461a2cfbbd84d5eab",
-          "TimeBuilt": "2026-08-10T22:14:26.0117897+00:00",
-          "EffectiveVersion": "1.7.2.1",
+          "BuiltCommit": "a32312d22bff3f7ae090072abfa9d229d2112415",
+          "TimeBuilt": "2026-11-30T08:40:07.0678622+00:00",
+          "EffectiveVersion": "1.8.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.1": {
@@ -275163,6 +275163,22 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "sleeds2"
+            },
+            "1.8.0.0": {
+              "TimeReleased": "2026-11-30T08:40:07.0679091+00:00",
+              "Changelog": "**Update**: Added a \u0022/jr xp\u0022 command to roll below-level-cap jobs.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "reiichi001",
               "Submitter": "sleeds2"
             }
           }
