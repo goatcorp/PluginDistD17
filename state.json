@@ -316831,9 +316831,9 @@
           "Changelogs": {}
         },
         "DailyDuty": {
-          "BuiltCommit": "a869eea1e598605b743eb23624a7e6cca3907031",
-          "TimeBuilt": "2026-11-29T22:52:35.4836778+00:00",
-          "EffectiveVersion": "6.1.0.5",
+          "BuiltCommit": "0499f20eec19f5e549560f2491a519da49b926d7",
+          "TimeBuilt": "2026-12-01T03:07:05.4644521+00:00",
+          "EffectiveVersion": "6.1.0.6",
           "MinimumVersion": null,
           "Changelogs": {
             "5.3.0.0": {
@@ -317891,6 +317891,26 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "0c0282a934b811f36968a7c39cd47bbb7130dc52"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.0.6": {
+              "TimeReleased": "2026-12-01T03:07:05.4644818+00:00",
+              "Changelog": "Restore TodoPanel Collapse Feature\n\nFix Timers not hiding on completion\n\nFix TodoPanel scaled anchor position",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "2643a068eab9001754078e9205ce532b98c3946f"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -349466,9 +349486,9 @@
           }
         },
         "HitSpark": {
-          "BuiltCommit": "4e78a9d273532374df275f0248c1672803125f7c",
-          "TimeBuilt": "2026-11-28T05:02:48.0362118+00:00",
-          "EffectiveVersion": "0.6.1.0",
+          "BuiltCommit": "a71806da6f757f654169bdfff3a6504d96ac4544",
+          "TimeBuilt": "2026-12-01T03:07:13.7982956+00:00",
+          "EffectiveVersion": "0.6.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.0": {
@@ -349581,6 +349601,22 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "GitHixy"
+            },
+            "0.6.2.0": {
+              "TimeReleased": "2026-12-01T03:07:13.7982972+00:00",
+              "Changelog": "- Fixed: positionals on enemies that can be hit from any side (no arrow on their target ring, like many Bozja mobs and bosses at the edge of their arena) showed \u0022missed\u0022 even though the game gave you the bonus. They now always count as landed, just like with True North.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
               "Submitter": "GitHixy"
             }
           }
@@ -377511,6 +377547,13 @@
       "Version": "3.0.342",
       "ReviewedBy": "reiichi001",
       "ReviewedAt": "2026-11-29T23:16:50.9949011Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "2643a068eab9001754078e9205ce532b98c3946f",
+      "ReviewedBy": "nebel",
+      "ReviewedAt": "2026-12-01T03:07:05.5390738Z"
     }
   ]
 }
