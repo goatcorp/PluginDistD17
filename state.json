@@ -275088,9 +275088,9 @@
           }
         },
         "JobRoulettePlugin": {
-          "BuiltCommit": "a32312d22bff3f7ae090072abfa9d229d2112415",
-          "TimeBuilt": "2026-11-30T08:40:07.0678622+00:00",
-          "EffectiveVersion": "1.8.0.0",
+          "BuiltCommit": "d4e892ac30564d966c8cfbb253d0e6a8c620ad25",
+          "TimeBuilt": "2026-12-01T23:55:42.5623762+00:00",
+          "EffectiveVersion": "1.9.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.1": {
@@ -275267,6 +275267,22 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "sleeds2"
+            },
+            "1.9.0.0": {
+              "TimeReleased": "2026-12-01T23:55:42.562416+00:00",
+              "Changelog": "**Update**: Added a main plugin window for ease-of-use.\n- All Roulette actions have been added as buttons to this main UI.\n- Option added to set main Job Roulette slash command (/jr or /jobroulette) to open UI or pick a random glamour. \n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "sleeds2"
             }
           }
@@ -330094,9 +330110,9 @@
           }
         },
         "ArchipelagoXIV": {
-          "BuiltCommit": "f3832265992ebe466e9d7119795de22ae1ae9fa5",
-          "TimeBuilt": "2026-10-26T23:21:48.4920732+00:00",
-          "EffectiveVersion": "0.32.0.0",
+          "BuiltCommit": "9e523ce5de5058ad6358285712ae7233b82e9c8b",
+          "TimeBuilt": "2026-12-01T23:55:53.6891564+00:00",
+          "EffectiveVersion": "0.32.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.19.5.0": {
@@ -330490,6 +330506,34 @@
               ],
               "Reviewer": "reiichi001",
               "Submitter": "silasary"
+            },
+            "0.32.1.0": {
+              "TimeReleased": "2026-12-01T23:55:53.6891581+00:00",
+              "Changelog": "Added all custom delivery fish from 7.5. Fixed an error where collectable fish weren\u0027t handled. Waking sands check now works with non-english client languages, and fixed an issue where Waking Sands location was sending regardless of region logic.",
+              "UsedNeeds": [
+                {
+                  "Key": "Archipelago.MultiClient.Net",
+                  "Version": "6.7.1"
+                },
+                {
+                  "Key": "Archipelago.MultiClient.Net.Analyzers",
+                  "Version": "2.0.3"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "KamiToolKit",
+                  "Version": "2.2.65"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "shonicth"
             }
           }
         },
@@ -346630,9 +346674,9 @@
           }
         },
         "JobRoulettePlugin": {
-          "BuiltCommit": "a32312d22bff3f7ae090072abfa9d229d2112415",
-          "TimeBuilt": "2026-11-29T12:06:27.7271365+00:00",
-          "EffectiveVersion": "1.8.0.0",
+          "BuiltCommit": "d4e892ac30564d966c8cfbb253d0e6a8c620ad25",
+          "TimeBuilt": "2026-12-01T23:56:00.7014495+00:00",
+          "EffectiveVersion": "1.9.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.1.0": {
@@ -346841,6 +346885,22 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "sleeds2"
+            },
+            "1.9.0.0": {
+              "TimeReleased": "2026-12-01T23:56:00.7014518+00:00",
+              "Changelog": "**Update**: Added a main plugin window for ease-of-use.\n- All Roulette actions have been added as buttons to this main UI.\n- Option added to set main Job Roulette slash command (/jr or /jobroulette) to open UI or pick a random glamour. \n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "sleeds2"
             }
           }
@@ -377663,6 +377723,13 @@
       "Version": "10.0.15",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-01T23:52:38.8862755Z"
+    },
+    {
+      "Type": 1,
+      "Key": "Archipelago.MultiClient.Net.Analyzers",
+      "Version": "2.0.3",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-01T23:55:53.7565956Z"
     }
   ]
 }
