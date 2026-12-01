@@ -233296,9 +233296,9 @@
           }
         },
         "MogMogCheck": {
-          "BuiltCommit": "2261b6b08ec7509a78e5741eb9f9123f7e9d1c4c",
-          "TimeBuilt": "2026-10-23T01:42:13.547216+00:00",
-          "EffectiveVersion": "3.6.1.0",
+          "BuiltCommit": "efb5b613448934f9f764d75383fc75629b274075",
+          "TimeBuilt": "2026-12-01T23:52:38.7799454+00:00",
+          "EffectiveVersion": "3.6.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "3.2.0.0": {
@@ -234864,6 +234864,94 @@
                 {
                   "Key": "Microsoft.Extensions.Primitives",
                   "Version": "10.0.13"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Analyzers",
+                  "Version": "4.14.0"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.CSharp",
+                  "Version": "4.14.0"
+                },
+                {
+                  "Key": "NETStandard.Library",
+                  "Version": "2.0.3"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Common",
+                  "Version": "4.14.0"
+                },
+                {
+                  "Key": "Microsoft.NETCore.Platforms",
+                  "Version": "1.1.0"
+                },
+                {
+                  "Key": "System.Buffers",
+                  "Version": "4.5.1"
+                },
+                {
+                  "Key": "System.Collections.Immutable",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Memory",
+                  "Version": "4.5.5"
+                },
+                {
+                  "Key": "System.Numerics.Vectors",
+                  "Version": "4.5.0"
+                },
+                {
+                  "Key": "System.Reflection.Metadata",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Runtime.CompilerServices.Unsafe",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "System.Text.Encoding.CodePages",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Threading.Tasks.Extensions",
+                  "Version": "4.5.4"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Haselnussbomber"
+            },
+            "3.6.2.0": {
+              "TimeReleased": "2026-12-01T23:52:38.7799795+00:00",
+              "Changelog": "- **Fixed:** The wrong list of items was displayed for Moogle Treasure Trove: The Second Hunt for Astronomy.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/Haselnussbomber/HaselCommon.git",
+                  "Version": "a3e0063a999120c5db465c86e8fce5cf9b0c7442"
+                },
+                {
+                  "Key": "AutoCtor",
+                  "Version": "4.0.2"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Roslynator.Analyzers",
+                  "Version": "5.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.15"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Abstractions",
+                  "Version": "10.0.15"
                 },
                 {
                   "Key": "Microsoft.CodeAnalysis.Analyzers",
@@ -377554,6 +377642,27 @@
       "Version": "2643a068eab9001754078e9205ce532b98c3946f",
       "ReviewedBy": "nebel",
       "ReviewedAt": "2026-12-01T03:07:05.5390738Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/Haselnussbomber/HaselCommon.git",
+      "Version": "a3e0063a999120c5db465c86e8fce5cf9b0c7442",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-01T23:52:38.8862546Z"
+    },
+    {
+      "Type": 1,
+      "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "Version": "10.0.15",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-01T23:52:38.8862754Z"
+    },
+    {
+      "Type": 1,
+      "Key": "Microsoft.Extensions.Logging.Abstractions",
+      "Version": "10.0.15",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-01T23:52:38.8862755Z"
     }
   ]
 }
