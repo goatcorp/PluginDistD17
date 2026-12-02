@@ -87623,9 +87623,9 @@
           }
         },
         "QoLBar": {
-          "BuiltCommit": "eb1da5f93f56cd2ff43316fdb96cc3712abec519",
-          "TimeBuilt": "2026-05-07T21:28:52.2105281+00:00",
-          "EffectiveVersion": "2.3.3.9",
+          "BuiltCommit": "a63a5a75f899259ceab3a6794f87cf1f410e3bf7",
+          "TimeBuilt": "2026-12-02T16:39:51.3327794+00:00",
+          "EffectiveVersion": "2.3.3.10",
           "MinimumVersion": null,
           "Changelogs": {
             "2.3.2.0": {
@@ -87775,6 +87775,22 @@
             "2.3.3.9": {
               "TimeReleased": "2026-05-07T21:28:52.2105293+00:00",
               "Changelog": "- Fixed CS change",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "UnknownX7"
+            },
+            "2.3.3.10": {
+              "TimeReleased": "2026-12-02T16:39:51.3328131+00:00",
+              "Changelog": "- Fixed for 7.58h (Thanks to OmegaJackie)",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
