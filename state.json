@@ -316951,9 +316951,9 @@
           "Changelogs": {}
         },
         "DailyDuty": {
-          "BuiltCommit": "0499f20eec19f5e549560f2491a519da49b926d7",
-          "TimeBuilt": "2026-12-01T03:07:05.4644521+00:00",
-          "EffectiveVersion": "6.1.0.6",
+          "BuiltCommit": "3b9b7232d62e987662257d00ebdfc4d150b56254",
+          "TimeBuilt": "2026-12-02T16:42:57.4695396+00:00",
+          "EffectiveVersion": "6.1.0.7",
           "MinimumVersion": null,
           "Changelogs": {
             "5.3.0.0": {
@@ -318042,6 +318042,26 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.0.7": {
+              "TimeReleased": "2026-12-02T16:42:57.4695867+00:00",
+              "Changelog": "Fix loading race condition when enabling... basically anything.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "bf35a328e44328eb4a34dba3de60d57b01eeac70"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
             }
           }
@@ -377746,6 +377766,13 @@
       "Version": "2.0.3",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-01T23:55:53.7565956Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "bf35a328e44328eb4a34dba3de60d57b01eeac70",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-02T16:42:57.5724555Z"
     }
   ]
 }
