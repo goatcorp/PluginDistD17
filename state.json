@@ -316951,9 +316951,9 @@
           "Changelogs": {}
         },
         "DailyDuty": {
-          "BuiltCommit": "3b9b7232d62e987662257d00ebdfc4d150b56254",
-          "TimeBuilt": "2026-12-02T16:42:57.4695396+00:00",
-          "EffectiveVersion": "6.1.0.7",
+          "BuiltCommit": "f64b87d4f67f403e449210818110a28f4d26a5e7",
+          "TimeBuilt": "2026-12-03T00:51:44.3109302+00:00",
+          "EffectiveVersion": "6.1.0.9",
           "MinimumVersion": null,
           "Changelogs": {
             "5.3.0.0": {
@@ -318051,6 +318051,26 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "bf35a328e44328eb4a34dba3de60d57b01eeac70"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.0.9": {
+              "TimeReleased": "2026-12-03T00:51:44.3109734+00:00",
+              "Changelog": "Fix GC Teleports taking you to the wrong city (silly 0-indexing error)\n\nFix todo panels not setting default scale correctly.\n\nFix modules not resetting correctly.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "76191f03b81d0ea5f613b2b8803428521496a146"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -377773,6 +377793,13 @@
       "Version": "bf35a328e44328eb4a34dba3de60d57b01eeac70",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-02T16:42:57.5724555Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "76191f03b81d0ea5f613b2b8803428521496a146",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-03T00:51:44.4166162Z"
     }
   ]
 }
