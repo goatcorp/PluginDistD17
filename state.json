@@ -339966,9 +339966,9 @@
           }
         },
         "Dalamud.CharacterSync": {
-          "BuiltCommit": "fa23bdcaecb4a4ff7d07f9d02533bea6cb202de1",
-          "TimeBuilt": "2026-12-03T14:09:29.7768678+00:00",
-          "EffectiveVersion": "2.1.2.0",
+          "BuiltCommit": "9c284d5861d6859077baae2671a0db05470ee391",
+          "TimeBuilt": "2026-12-03T14:39:37.1979909+00:00",
+          "EffectiveVersion": "2.1.2.1",
           "MinimumVersion": null,
           "Changelogs": {
             "2.1.0.0": {
@@ -340041,6 +340041,30 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "Xpahtalo"
+            },
+            "2.1.2.1": {
+              "TimeReleased": "2026-12-03T14:39:37.198017+00:00",
+              "Changelog": "Fixed file hook after last FFXIV update broke it.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "StyleCop.Analyzers",
+                  "Version": "1.2.0-beta.333"
+                },
+                {
+                  "Key": "StyleCop.Analyzers.Unstable",
+                  "Version": "1.2.0.333"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "Xpahtalo"
             }
           }
