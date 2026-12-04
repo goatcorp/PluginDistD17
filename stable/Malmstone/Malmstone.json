@@ -2,7 +2,7 @@
   "Author": "pinapelz",
   "Name": "Malmstone Calculator",
   "InternalName": "Malmstone",
-  "AssemblyVersion": "1.0.8.3",
+  "AssemblyVersion": "1.0.9.0",
   "Description": "Calculates the number of wins/losses needed in different modes of PVP before achieving your target Series Level\n- Receive post-match notifications about progress towards next Series Level\n- Track and display Series Level above 30\n- Calculate Frontline losing streak bonus rewards\n\nUse /pmalm to get started",
   "ApplicableVersion": "any",
   "Tags": [
@@ -19,5 +19,6 @@
   "Punchline": "Keep tabs on how much more PVP you have to play before unlocking your next Series Malmstone reward!",
   "AcceptsFeedback": true,
   "_isDip17Plugin": true,
-  "_Dip17Channel": "stable"
+  "_Dip17Channel": "stable",
+  "RepoUrl": "https://github.com/pinapelz/ffxiv-malmstone.git"
 }

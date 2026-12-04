@@ -3782,9 +3782,9 @@
           }
         },
         "Malmstone": {
-          "BuiltCommit": "dbffb5c6f99683e459e9a36432a6221c5c4f71f1",
-          "TimeBuilt": "2026-04-30T05:07:47.6313884+00:00",
-          "EffectiveVersion": "1.0.8.3",
+          "BuiltCommit": "aed8d800f15f0b2323dcf58a4aef379ec341e18b",
+          "TimeBuilt": "2026-12-04T16:57:37.919216+00:00",
+          "EffectiveVersion": "1.0.9.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.7.1": {
@@ -3901,6 +3901,22 @@
             "1.0.8.3": {
               "TimeReleased": "2026-04-30T05:07:47.6314257+00:00",
               "Changelog": "- Update for 7.5 API 15\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
+              "Submitter": "pinapelz"
+            },
+            "1.0.9.0": {
+              "TimeReleased": "2026-12-04T16:57:37.9192386+00:00",
+              "Changelog": "- Re-work UI layout, more spacing/organization\n- Add playtime estimates for each mode\n- Improve wording of UI labels\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
