@@ -278220,9 +278220,9 @@
           }
         },
         "ProxyPlayer": {
-          "BuiltCommit": "8c8827233257d2b1b884a67ea4e8d4e90e89e500",
-          "TimeBuilt": "2026-11-11T15:40:02.0707518+00:00",
-          "EffectiveVersion": "1.2.0.0",
+          "BuiltCommit": "37ed8eddb027c915566ec8b560c974f4dab682a8",
+          "TimeBuilt": "2026-12-05T21:57:34.0386198+00:00",
+          "EffectiveVersion": "1.2.0.1",
           "MinimumVersion": null,
           "Changelogs": {
             "1.1.2.0": {
@@ -278299,6 +278299,34 @@
                 }
               ],
               "Reviewer": "perchbirdd",
+              "Submitter": "Bronya-Rand"
+            },
+            "1.2.0.1": {
+              "TimeReleased": "2026-12-05T21:57:34.0386223+00:00",
+              "Changelog": "# What\u0027s New?\n- (Native UI) Shrunk windows down and added proper icon buttons\n- (Native UI) Added opacity adjustments like ImGui",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "b4b7cab18e3b60abb49391272acb421e35b52bad"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.5"
+                },
+                {
+                  "Key": "Tmds.DBus.Generator",
+                  "Version": "0.95.2"
+                },
+                {
+                  "Key": "Tmds.DBus.Protocol",
+                  "Version": "0.95.2"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "Bronya-Rand"
             }
           }
@@ -278400,6 +278428,30 @@
               ],
               "Reviewer": "nathanctech",
               "Submitter": "astraeaffxiv"
+            }
+          }
+        },
+        "NoMouseMoveForward": {
+          "BuiltCommit": "41f023cea488bb154e5d8473e6a619f5e004aca8",
+          "TimeBuilt": "2026-12-05T21:57:41.457779+00:00",
+          "EffectiveVersion": "1.0.0.0",
+          "MinimumVersion": null,
+          "Changelogs": {
+            "1.0.0.0": {
+              "TimeReleased": "2026-12-05T21:57:41.4577826+00:00",
+              "Changelog": "Haven\u0027t seen anyone complained about it so moving this to stable.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "beer-psi"
             }
           }
         }
@@ -317011,9 +317063,9 @@
           "Changelogs": {}
         },
         "DailyDuty": {
-          "BuiltCommit": "f64b87d4f67f403e449210818110a28f4d26a5e7",
-          "TimeBuilt": "2026-12-03T00:51:44.3109302+00:00",
-          "EffectiveVersion": "6.1.0.9",
+          "BuiltCommit": "1fa46ed17051baf069686f1ae2374ec5a12fbb03",
+          "TimeBuilt": "2026-12-05T21:57:54.2945793+00:00",
+          "EffectiveVersion": "6.1.0.11",
           "MinimumVersion": null,
           "Changelogs": {
             "5.3.0.0": {
@@ -318131,6 +318183,26 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "76191f03b81d0ea5f613b2b8803428521496a146"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.0.11": {
+              "TimeReleased": "2026-12-05T21:57:54.2945814+00:00",
+              "Changelog": "Properly fix Grand Company Supply and Provision modules, they were reading the wrong data to check for completion.\n\nReworked the internals of the Todo Overlays and Todo Configuration, everything should work nicely now.\n\nExperimental Graphics Libary Performance improvements",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "f623eaca26c42e4f8c87edb0e307a7e697a62fc2"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -348761,30 +348833,6 @@
             }
           }
         },
-        "NoMouseMoveForward": {
-          "BuiltCommit": "41f023cea488bb154e5d8473e6a619f5e004aca8",
-          "TimeBuilt": "2026-08-03T23:30:21.6888376+00:00",
-          "EffectiveVersion": "1.0.0.0",
-          "MinimumVersion": null,
-          "Changelogs": {
-            "1.0.0.0": {
-              "TimeReleased": "2026-08-03T23:30:21.688893+00:00",
-              "Changelog": "# NoMouseMoveForward\r\n\r\nA simple plugin to prevent LMB\u002BRMB from moving the player forward, with separate toggles for walking and flying.",
-              "UsedNeeds": [
-                {
-                  "Key": "DalamudPackager",
-                  "Version": "15.0.0"
-                },
-                {
-                  "Key": "DotNet.ReproducibleBuilds",
-                  "Version": "1.2.39"
-                }
-              ],
-              "Reviewer": "nathanctech",
-              "Submitter": "beer-psi"
-            }
-          }
-        },
         "MouseLock": {
           "BuiltCommit": "fbabddc5752852a44e8196bbecfdb8af8557ca10",
           "TimeBuilt": "2026-08-08T23:25:29.1837994+00:00",
@@ -378084,6 +378132,13 @@
       "Version": "76191f03b81d0ea5f613b2b8803428521496a146",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-03T00:51:44.4166162Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "f623eaca26c42e4f8c87edb0e307a7e697a62fc2",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-05T21:57:54.330572Z"
     }
   ]
 }
