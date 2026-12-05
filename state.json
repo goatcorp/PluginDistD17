@@ -349938,9 +349938,9 @@
           }
         },
         "HitSpark": {
-          "BuiltCommit": "a71806da6f757f654169bdfff3a6504d96ac4544",
-          "TimeBuilt": "2026-12-01T03:07:13.7982956+00:00",
-          "EffectiveVersion": "0.6.2.0",
+          "BuiltCommit": "771cf3b1a2f691c0f36e1732ff2f55e3ab8bd6fc",
+          "TimeBuilt": "2026-12-05T00:10:50.3953912+00:00",
+          "EffectiveVersion": "0.6.3.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.0": {
@@ -350069,6 +350069,22 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "GitHixy"
+            },
+            "0.6.3.0": {
+              "TimeReleased": "2026-12-05T00:10:50.3954299+00:00",
+              "Changelog": "- Fixed: Phantom EXP in the Occult Crescent showed a small, wrong number instead of the EXP your phantom job actually gained.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "GitHixy"
             }
           }
