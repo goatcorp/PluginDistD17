@@ -221297,9 +221297,9 @@
           }
         },
         "TidyChat": {
-          "BuiltCommit": "ec558645da44dbda136db39f9618e4a97ecf90b5",
-          "TimeBuilt": "2026-11-29T23:16:50.9334283+00:00",
-          "EffectiveVersion": "3.2.0.0",
+          "BuiltCommit": "07c18722fd5cdcf0559b70606dbfa957d7491139",
+          "TimeBuilt": "2026-12-05T00:14:13.4686357+00:00",
+          "EffectiveVersion": "3.2.0.1",
           "MinimumVersion": null,
           "Changelogs": {
             "1.2.2.0": {
@@ -222230,6 +222230,26 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "Kagekazu"
+            },
+            "3.2.0.1": {
+              "TimeReleased": "2026-12-05T00:14:13.4686674+00:00",
+              "Changelog": "- Fixed messages from other plugins and Dalamud being hidden when they print to the System or Retainer sale channel.\n- New option under Look \u003E Display: hidden lines can also stop their sound and flying text, like party join/leave and loot. Off by default.\n- Messages that mention your allowed players are no longer hidden by other options.\n- Tomestone, currency and market sale lines are no longer hidden on a channel whose filter is off.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.5"
+                },
+                {
+                  "Key": "Meziantou.Analyzer",
+                  "Version": "3.0.342"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "Kagekazu"
             }
           }
