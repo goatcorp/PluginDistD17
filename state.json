@@ -132843,9 +132843,9 @@
           }
         },
         "OfDungeonsDeep": {
-          "BuiltCommit": "6be9f0ad84b5a4c94c37c9b7beffa4e52143e53e",
-          "TimeBuilt": "2026-05-02T23:45:56.2904968+00:00",
-          "EffectiveVersion": "1.1.15.0",
+          "BuiltCommit": "1f92fbfc46a56d2e1c82a8e652e5f8f669add4a1",
+          "TimeBuilt": "2026-12-06T04:44:45.4478714+00:00",
+          "EffectiveVersion": "1.1.15.1",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.2.0": {
@@ -133059,6 +133059,26 @@
             "1.1.15.0": {
               "TimeReleased": "2026-05-02T23:45:56.2905514+00:00",
               "Changelog": "###\n-# - API 15 update\n-# - Text can now wrap in ability descriptions (thanks iago-ca)\n-# - Updated compendium data, thanks to the compendium contributors :pray: \n",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MKhayle/compendium.git",
+                  "Version": "f2cff76c0a5067cd99d4fa512b530495c8de264b"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.25"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MKhayle"
+            },
+            "1.1.15.1": {
+              "TimeReleased": "2026-12-06T04:44:45.4479194+00:00",
+              "Changelog": "###\n- Fixed the Deep Dungeon selection in the Dex\n- WAR Nuppeppo \u0026 MNK Nuppeppo swapped as they were incorrectly recognized\n- Fixed Nybeth Obdilord not having any notes \n- Added a small descriptive text for floors without any notes for them (Orthos 50-60 \u0026 60-70, notably)\n",
               "UsedNeeds": [
                 {
                   "Key": "https://github.com/MKhayle/compendium.git",
