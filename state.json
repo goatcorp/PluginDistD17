@@ -122498,9 +122498,9 @@
           }
         },
         "TitleEdit": {
-          "BuiltCommit": "2cf9063c80626223918b89c45e3201c1b1b35f54",
-          "TimeBuilt": "2026-10-26T23:06:12.1265025+00:00",
-          "EffectiveVersion": "3.0.7.0",
+          "BuiltCommit": "16934c6eec5ae98decf98fcdc063ac95e30516bc",
+          "TimeBuilt": "2026-12-07T21:59:14.707823+00:00",
+          "EffectiveVersion": "3.1.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "2.3.0.0": {
@@ -123408,6 +123408,22 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "RokasKil"
+            },
+            "3.1.0.0": {
+              "TimeReleased": "2026-12-07T21:59:14.7078437+00:00",
+              "Changelog": "Added emote support:\n- Supports regular emotes\n- Supports /cpose\n- Supports special looping emotes with option to skip the intro animation\n- Supports weapon unsheathing\n- Supports sitting in a chair, sitting on the ground and sleeping\n- Supports remembering logout state\n\nSlightly improved UI in certain areas.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "RokasKil"
             }
           }
