@@ -119252,9 +119252,9 @@
           }
         },
         "BilingualTooltips": {
-          "BuiltCommit": "86bbd1568a1f1643803e7deeea27b820632bb055",
-          "TimeBuilt": "2026-07-05T21:40:47.6835708+00:00",
-          "EffectiveVersion": "1.7.6.0",
+          "BuiltCommit": "cbe1f311174e5d2a564334b6b5c2e6f2603a1225",
+          "TimeBuilt": "2026-12-10T18:30:18.9588095+00:00",
+          "EffectiveVersion": "1.9.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -121610,6 +121610,30 @@
               ],
               "Reviewer": "nebel",
               "Submitter": "Elypha"
+            },
+            "1.9.0.0": {
+              "TimeReleased": "2026-12-10T18:30:18.9588114+00:00",
+              "Changelog": "v1.9.0.0\n\nThis update needs a new resource package. Please hit Update data when the plugin asks for it.\n\n- Fix the item tooltip offset issue, typically seen as\n    - growing taller on cooldown\n    - blank space or overlapping lines when used with another typical implementation as in Price Insight and SimpleTweaks\n- Add support for Traditional Chinese and Korean, all 7 languages are now available.\n- Item/action/duty names and descriptions can now show languages your client doesn\u0027t have, via the resource package.\n- CJK text in game tooltips now displays properly even if your client\u0027s font doesn\u0027t have the characters.\n- Update NPC dialogue data to the current game version, now including the Gold Saucer (e.g., Mini Cactpot).\n- Fix NPC dialogues often matching the wrong line, especially in French.\n- Uncertain matches are marked with a yellow ? and lines missing from the package with a red !. Click it to copy a report. You can turn this off in settings.\n- Lines that only use your first or last name now show it correctly.\n- Name and gender in NPC dialogues now follow your current character by default.\n- The NPC dialogue window now keeps its size. Long lines fade out at the edge and can be scrolled.\n- Fix the NPC dialogue window not showing again when talking to the same NPC.\n- Fix plugin shortcuts also triggering game keybinds.\n- Plugin windows now also show during cutscenes.\n\n",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/Elypha/Miosuke.git",
+                  "Version": "cfa60caf692cf99f63685694ff0e4fa1b7ba5cdf"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "ZstdSharp.Port",
+                  "Version": "0.8.8"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Elypha"
             }
           }
         },
@@ -122994,9 +123018,9 @@
           }
         },
         "TitleEdit": {
-          "BuiltCommit": "16934c6eec5ae98decf98fcdc063ac95e30516bc",
-          "TimeBuilt": "2026-12-07T21:59:14.707823+00:00",
-          "EffectiveVersion": "3.1.0.0",
+          "BuiltCommit": "9de4be9470580a5c23cfc0a0e4a232da67519c8d",
+          "TimeBuilt": "2026-12-10T18:30:07.711241+00:00",
+          "EffectiveVersion": "3.1.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "2.3.0.0": {
@@ -123909,6 +123933,22 @@
             "3.1.0.0": {
               "TimeReleased": "2026-12-07T21:59:14.7078437+00:00",
               "Changelog": "Added emote support:\n- Supports regular emotes\n- Supports /cpose\n- Supports special looping emotes with option to skip the intro animation\n- Supports weapon unsheathing\n- Supports sitting in a chair, sitting on the ground and sleeping\n- Supports remembering logout state\n\nSlightly improved UI in certain areas.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "RokasKil"
+            },
+            "3.1.1.0": {
+              "TimeReleased": "2026-12-10T18:30:07.711243+00:00",
+              "Changelog": "- Added an option to make the selected character look at the camera with two modes: head or eyes only\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -152370,9 +152410,9 @@
           }
         },
         "AvantGarde": {
-          "BuiltCommit": "81745cbbc48e1aee65315111393d78639abe7d25",
-          "TimeBuilt": "2026-11-29T23:08:41.3573378+00:00",
-          "EffectiveVersion": "1.3.0.0",
+          "BuiltCommit": "b09c05331026ac0098e0fb9abb8d09c863f9d775",
+          "TimeBuilt": "2026-12-10T18:29:41.3156451+00:00",
+          "EffectiveVersion": "1.3.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.1": {
@@ -152610,6 +152650,38 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "NeNeppie"
+            },
+            "1.3.1.0": {
+              "TimeReleased": "2026-12-10T18:29:41.3156468+00:00",
+              "Changelog": "- Added more types of acquisition methods:\r\n  - Retainer Ventures, \r\n  - Loot coffers, Lockboxes, Deep Dungeon sacks,\r\n  - Achievements,\r\n  - Desynthesis.\r\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "NeNeppie"
             }
           }
@@ -265208,9 +265280,9 @@
           }
         },
         "Altoholic": {
-          "BuiltCommit": "d8e1fd0256178d21a4dbd1e2a16206d44216bad3",
-          "TimeBuilt": "2026-11-14T23:05:31.4922682+00:00",
-          "EffectiveVersion": "1.17.1.0",
+          "BuiltCommit": "66dc939e6a60e3cf97ef2f1c530a7c6ae001459f",
+          "TimeBuilt": "2026-12-10T18:29:57.8878896+00:00",
+          "EffectiveVersion": "1.17.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -268272,6 +268344,50 @@
                 {
                   "Key": "Microsoft.Data.Sqlite.Core",
                   "Version": "10.0.14"
+                },
+                {
+                  "Key": "SQLitePCLRaw.bundle_e_sqlite3",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLite",
+                  "Version": "3.53.4"
+                },
+                {
+                  "Key": "SQLitePCLRaw.config.e_sqlite3",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLitePCLRaw.core",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLitePCLRaw.provider.e_sqlite3",
+                  "Version": "3.0.5"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Sohtoren"
+            },
+            "1.17.2.0": {
+              "TimeReleased": "2026-12-10T18:29:57.8878916+00:00",
+              "Changelog": "- **Progress**: Add Starlight Celebration 2026 event and rewards\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "Dapper",
+                  "Version": "2.1.100"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.5"
+                },
+                {
+                  "Key": "Microsoft.Data.Sqlite.Core",
+                  "Version": "11.0.1"
                 },
                 {
                   "Key": "SQLitePCLRaw.bundle_e_sqlite3",
@@ -277812,9 +277928,9 @@
           }
         },
         "ScrollableTabs": {
-          "BuiltCommit": "aac44b943580f511f11790cfa64653e886f211d4",
-          "TimeBuilt": "2026-11-11T21:43:13.7320712+00:00",
-          "EffectiveVersion": "1.3.1.0",
+          "BuiltCommit": "4d2c7f580983e785149ab8980afd9571ee4191a9",
+          "TimeBuilt": "2026-12-10T18:30:27.8622668+00:00",
+          "EffectiveVersion": "1.4.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -277915,6 +278031,26 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "Haselnussbomber"
+            },
+            "1.4.0.0": {
+              "TimeReleased": "2026-12-10T18:30:27.8622685+00:00",
+              "Changelog": "- **Added:** Support for the Bait \u0026 Tackle window.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Roslynator.Analyzers",
+                  "Version": "4.16.1"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "Haselnussbomber"
             }
           }
@@ -306774,35 +306910,6 @@
             }
           }
         },
-        "TitleEdit": {
-          "BuiltCommit": "85a92a3734780d53a127eeb20330a6b075c0756e",
-          "TimeBuilt": "2024-09-18T19:24:34.154",
-          "EffectiveVersion": "3.0.1.1",
-          "MinimumVersion": null,
-          "Changelogs": {
-            "3.0.0.0": {
-              "TimeReleased": "2024-09-09T03:59:34.35",
-              "Changelog": "- Completely rewritten the plugin\n- Added Character Select support with the ability give your character a mount\n- Added in game preset editing and live preview\n- Hopefully fixed the preset not loading on start up issues\n- Added experimental support for world layout saving\n- Added festival saving support\n- Added the ability to recolor title screen UI\n- Added the ability to roll the camera in title screen\n- Added the ability to save multiple groups of presets to cycle through randomly\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            },
-            "3.0.1.0": {
-              "TimeReleased": "2024-09-14T19:14:24.029",
-              "Changelog": "- Fixed saving and loading scenes with sub levels (The Empty, Elysion and others)\n- When switching between characters within the same group the scene will no longer reload\n- Character select camera curve will act the same as vanilla\n- Added an option to change the default preset author name\n- Updated the about section\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            },
-            "3.0.1.1": {
-              "TimeReleased": "2024-09-18T19:24:34.154",
-              "Changelog": "- Fixed reading camera angles when in 3rd person\n- Fixed reading Eorzea time\n- Added an option to hide your name in character select to ease preset sharing\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            }
-          }
-        },
         "PetScale": {
           "BuiltCommit": "646dbb284be77e2f2763573e83a9f43414adc285",
           "TimeBuilt": "2026-09-14T10:12:32.4479294+00:00",
@@ -312536,42 +312643,6 @@
             "1.4.2.0": {
               "TimeReleased": "2023-01-18T03:08:06.194",
               "Changelog": "Updated for 6.3",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            }
-          }
-        },
-        "BilingualTooltips": {
-          "BuiltCommit": "fac0a738a6e0a345b86cb503866675121832e2e5",
-          "TimeBuilt": "2024-08-30T19:15:12.287",
-          "EffectiveVersion": "0.2.1.1",
-          "MinimumVersion": null,
-          "Changelogs": {
-            "0.1.0.0": {
-              "TimeReleased": "2024-08-26T08:22:10.96",
-              "Changelog": "v0.1.0.0\nInitial release.\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            },
-            "0.1.0.1": {
-              "TimeReleased": "2024-08-26T15:13:37.639",
-              "Changelog": "v0.1.0.1\nFixed the following issues:\n- Item name translation doesn\u0027t go away after unloading the plugin.\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            },
-            "0.2.0.0": {
-              "TimeReleased": "2024-08-28T18:13:26.77",
-              "Changelog": "v0.1.0.1\nFixed the following issues:\n- Item name translation doesn\u0027t go away after unloading the plugin.\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            },
-            "0.2.1.1": {
-              "TimeReleased": "2024-08-30T19:15:12.287",
-              "Changelog": "v0.2.1.1\nNew Features:\n- Config to enable/disable the plugin\n- Config to set the language separately\n- Config to set the colour separately\n- Config to set offset for tooltip position\n- Config to show tooltip only when holding a hotkey\n- A text command to toggle/enable/disable the plugin\n\nFixed Problems:\n-\n",
               "UsedNeeds": null,
               "Reviewer": null,
               "Submitter": null
@@ -379058,6 +379129,20 @@
       "Version": "952ad8f97ceabc737c51b69a58400ae5520e3263",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-10T02:34:00.1430608Z"
+    },
+    {
+      "Type": 1,
+      "Key": "Dapper",
+      "Version": "2.1.100",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-10T18:29:57.9343538Z"
+    },
+    {
+      "Type": 1,
+      "Key": "Microsoft.Data.Sqlite.Core",
+      "Version": "11.0.1",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-10T18:29:57.9343794Z"
     }
   ]
 }
