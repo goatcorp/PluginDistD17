@@ -336445,9 +336445,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "cbbd7640778660770aad58fb5a34441648a65f5d",
-          "TimeBuilt": "2026-12-12T05:09:03.2432593+00:00",
-          "EffectiveVersion": "1.4.6.2",
+          "BuiltCommit": "99813552b7fc4a7699e0dfd0887c507d16798840",
+          "TimeBuilt": "2026-12-12T18:47:07.1725731+00:00",
+          "EffectiveVersion": "1.4.6.3",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.8": {
@@ -337421,6 +337421,42 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "3822d00366ea43eba43cdd30eb7b81202e23c536"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.6.3": {
+              "TimeReleased": "2026-12-12T18:47:07.1725968+00:00",
+              "Changelog": "Fix raised nameplates feature raising all the things by mistake.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "3e29ddecd51772be96c57651e2e6bb4da4372ee8"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -379334,6 +379370,13 @@
       "Version": "3822d00366ea43eba43cdd30eb7b81202e23c536",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-12T05:09:03.2922897Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "3e29ddecd51772be96c57651e2e6bb4da4372ee8",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-12T18:47:07.2476272Z"
     }
   ]
 }
