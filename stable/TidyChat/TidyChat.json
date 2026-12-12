@@ -2,7 +2,7 @@
   "Author": "Nadya, Kagekazu",
   "Name": "Tidy Chat",
   "InternalName": "TidyChat",
-  "AssemblyVersion": "3.3.0.0",
+  "AssemblyVersion": "3.3.0.1",
   "Description": "Trim the messages FFXIV dumps into your chat log.\n\n  - Filters for the System, Progress, Loot, Obtained, Crafting and Gathering channels, with a toggle for almost every kind of message\n  - Works the same in English, German, French and Japanese: filters go by the game's own message numbers, not the words\n  - Shorter lines for instances, duty start, commendations, market sales, mark bills, the Novice Network, treasure dungeons and enemy casts\n  - Copies quest /say lines to your clipboard; can hide other players' emotes\n  - Custom filters by text, regex or message number, highlights, duplicate-message filtering and per-currency hides\n  - Can also stop the sound and on-screen text of hidden lines\n  - Settings in English, German, French, Japanese, Korean and Chinese",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/NadyaNayme/TidyChat",

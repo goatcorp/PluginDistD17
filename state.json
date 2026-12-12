@@ -69026,9 +69026,9 @@
           }
         },
         "TrackyTrack": {
-          "BuiltCommit": "3e5505ea470b79bebc13ac1bc4d4400a4bf7990f",
-          "TimeBuilt": "2026-11-18T02:24:07.7122067+00:00",
-          "EffectiveVersion": "1.7.5.2",
+          "BuiltCommit": "53829bc7b2a3d1f470231bf329685418c6af5144",
+          "TimeBuilt": "2026-12-12T05:08:38.0127039+00:00",
+          "EffectiveVersion": "1.7.5.3",
           "MinimumVersion": null,
           "Changelogs": {
             "1.5.5.5": {
@@ -71725,6 +71725,42 @@
                 }
               ],
               "Reviewer": "perchbirdd",
+              "Submitter": "Infiziert90"
+            },
+            "1.7.5.3": {
+              "TimeReleased": "2026-12-12T05:08:38.0127055+00:00",
+              "Changelog": "- Fix obscure logogram uploads still happening",
+              "UsedNeeds": [
+                {
+                  "Key": "CsvHelper",
+                  "Version": "33.1.0"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "MessagePack",
+                  "Version": "3.1.12"
+                },
+                {
+                  "Key": "MessagePack.Annotations",
+                  "Version": "3.1.12"
+                },
+                {
+                  "Key": "MessagePackAnalyzer",
+                  "Version": "3.1.12"
+                },
+                {
+                  "Key": "Microsoft.NET.StringTools",
+                  "Version": "17.11.4"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "Infiziert90"
             }
           }
@@ -123018,9 +123054,9 @@
           }
         },
         "TitleEdit": {
-          "BuiltCommit": "9de4be9470580a5c23cfc0a0e4a232da67519c8d",
-          "TimeBuilt": "2026-12-10T18:30:07.711241+00:00",
-          "EffectiveVersion": "3.1.1.0",
+          "BuiltCommit": "d5d457b50c8f439ff63639de1f7bca7dd6f58480",
+          "TimeBuilt": "2026-12-12T05:08:16.469493+00:00",
+          "EffectiveVersion": "3.1.1.1",
           "MinimumVersion": null,
           "Changelogs": {
             "2.3.0.0": {
@@ -123949,6 +123985,22 @@
             "3.1.1.0": {
               "TimeReleased": "2026-12-10T18:30:07.711243+00:00",
               "Changelog": "- Added an option to make the selected character look at the camera with two modes: head or eyes only\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "RokasKil"
+            },
+            "3.1.1.1": {
+              "TimeReleased": "2026-12-12T05:08:16.469495+00:00",
+              "Changelog": "- Fix changes to the character override emote not triggering a configuration save\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -131889,9 +131941,9 @@
           }
         },
         "cl_showpos": {
-          "BuiltCommit": "dfb6929be9e4a9dc8ad8ba4f7335153e2f85b01f",
-          "TimeBuilt": "2026-04-29T22:05:00.5607716+00:00",
-          "EffectiveVersion": "1.1.6.7",
+          "BuiltCommit": "10ae330d62a09388d50023e82ea6860d3130e3c4",
+          "TimeBuilt": "2026-12-12T05:08:08.5198985+00:00",
+          "EffectiveVersion": "1.2.6.7",
           "MinimumVersion": null,
           "Changelogs": {
             "1.1.0.3": {
@@ -132001,6 +132053,22 @@
             "1.1.6.7": {
               "TimeReleased": "2026-04-29T22:05:00.5607729+00:00",
               "Changelog": "Resubmitting because my plugins got merged early. Whoops!\r\n\r\nAs punishment, I\u0027ve set the version to a 67 joke. This is your fault, PAC.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "NotNite"
+            },
+            "1.2.6.7": {
+              "TimeReleased": "2026-12-12T05:08:08.5199001+00:00",
+              "Changelog": "- Fixed a potential divide by zero issue when the game loses focus",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -132808,9 +132876,9 @@
           }
         },
         "BetterPartyFinder": {
-          "BuiltCommit": "eb7816d10e2329a87819070ac16a2a77e882488e",
-          "TimeBuilt": "2026-05-01T19:14:38.8112852+00:00",
-          "EffectiveVersion": "1.7.0.0",
+          "BuiltCommit": "2a3d37b3e9754ed20949eb726f63f8d967b603f2",
+          "TimeBuilt": "2026-12-12T05:08:01.9191683+00:00",
+          "EffectiveVersion": "1.7.0.1",
           "MinimumVersion": null,
           "Changelogs": {
             "1.2.6": {
@@ -133021,6 +133089,22 @@
             "1.7.0.0": {
               "TimeReleased": "2026-05-01T19:14:38.8113258+00:00",
               "Changelog": "API 15",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Infiziert90"
+            },
+            "1.7.0.1": {
+              "TimeReleased": "2026-12-12T05:08:01.9191985+00:00",
+              "Changelog": "- Add a missing flag option\n  - This fixes issues around Alliance Raid size groups\n  - If they still do not show up, check your \u0022Restriction\u0022 tab",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -221929,9 +222013,9 @@
           }
         },
         "TidyChat": {
-          "BuiltCommit": "15c4834a8b747af4d02deff6a2b9bcf63bb8272b",
-          "TimeBuilt": "2026-12-08T15:45:16.4224131+00:00",
-          "EffectiveVersion": "3.3.0.0",
+          "BuiltCommit": "653e3866e6d9ef47e25683c01d295f8638dce922",
+          "TimeBuilt": "2026-12-12T05:08:26.113912+00:00",
+          "EffectiveVersion": "3.3.0.1",
           "MinimumVersion": null,
           "Changelogs": {
             "1.2.2.0": {
@@ -222887,6 +222971,26 @@
             "3.3.0.0": {
               "TimeReleased": "2026-12-08T15:45:16.4224366+00:00",
               "Changelog": "### New\n- Filters now go by the game\u0027s own message numbers instead of the words in a line, so they work the same in English, German, French and Japanese and no longer catch lines that just look similar.\n- The settings window is now also in Korean, Simplified Chinese and Traditional Chinese, with a new Language setting on the Overview page (Automatic follows Dalamud).\n- New options: boss arena sealing, time left in a duty, Challenge Log and quest progress, levequest objectives, custom deliveries, fish guide entries and bait applied.\n- Messages that appear nowhere else (party leader changes, alarms, replies to commands) now show by default.\n\n### Bug fixes\n- Unticking \u0022Quest items you obtain\u0022 no longer hides all your regular loot.\n- Hiding Allied or Centurio Seals no longer hides boss loot and scrips, and hiding Sacks of Nuts no longer hides Orange Crafters\u0027 Scrip.\n- Hiding tomestones and ventures now works in German, French and Japanese.\n- Your own loot rolls are no longer hidden in French and Japanese.\n- Shorter duty start, mark bill and market sale lines now work and name the right duty, bill or item in every language.\n- Quest /say hints, quest equipment hints, the housing lottery and /? help now work in German, French and Japanese.\n- Server announcement modes no longer hide lines from other plugins.\n- Condensed enemy casts only affect enemies, so your allies\u0027 abilities show again.\n\n### Changes\n- Unticked options now always hide their lines; a few lines that used to slip through are now hidden.\n- Removed two options that did nothing: settings change confirmations and location effects on gathering.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.5"
+                },
+                {
+                  "Key": "Meziantou.Analyzer",
+                  "Version": "3.0.342"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Kagekazu"
+            },
+            "3.3.0.1": {
+              "TimeReleased": "2026-12-12T05:08:26.1139134+00:00",
+              "Changelog": "### Bug fixes\n- Other players\u0027 level-ups now follow \u0022Other players\u0027 level-ups\u0022 instead of your own level-up option.\n- \u0022No longer away from keyboard\u0022 now follows \u0022Online status changes\u0022, like going AFK.\n- Lines that slipped past their option since 3.3.0 follow it again, including Party Finder recruitment, learning emotes and role actions, trial synthesis, spearfishing, countdowns, PvP triumph timers, deep dungeon senses and market sales.\n- Pets and chocobos leaving the battlefield are hidden again.\n- Collectability lines only follow \u0022Collectable gathering actions\u0022, and quest item counts only follow \u0022Quest items you obtain\u0022, so unticking either one now works.\n\n### Changes\n- Some lines that showed with no way to turn them off now have an option:\n  - \u0022Asking price updated\u0022 is under \u0022Market selling status\u0022.\n  - Retainer gear reward lines are under \u0022Completed ventures\u0022.\n  - Levequest \u0022initiated\u0022 lines are under \u0022Levequest objectives\u0022.\n  - New traits are under \u0022New actions and emotes learned\u0022.\n  - Deep dungeon enchantments are under \u0022Pomander effects\u0022.",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -317746,9 +317850,9 @@
           "Changelogs": {}
         },
         "DailyDuty": {
-          "BuiltCommit": "98e5950817ffa9ed58c599cb04e22fad2495d507",
-          "TimeBuilt": "2026-12-10T02:34:09.9323477+00:00",
-          "EffectiveVersion": "6.1.0.15",
+          "BuiltCommit": "b6fb0bc84069a3f17d87eea2821fca943c7b7d42",
+          "TimeBuilt": "2026-12-12T05:09:15.9547036+00:00",
+          "EffectiveVersion": "6.1.0.17",
           "MinimumVersion": null,
           "Changelogs": {
             "5.3.0.0": {
@@ -318926,6 +319030,26 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "952ad8f97ceabc737c51b69a58400ae5520e3263"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.0.17": {
+              "TimeReleased": "2026-12-12T05:09:15.9547054+00:00",
+              "Changelog": "Minor fixes, this is expected to be the last testing-only update.\n\nPlease report any final issues to the discord.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "3822d00366ea43eba43cdd30eb7b81202e23c536"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -336321,9 +336445,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "f707b0346cef4564d176b44aef36d22baf3a924c",
-          "TimeBuilt": "2026-12-10T02:34:00.0707867+00:00",
-          "EffectiveVersion": "1.4.6.0",
+          "BuiltCommit": "cbbd7640778660770aad58fb5a34441648a65f5d",
+          "TimeBuilt": "2026-12-12T05:09:03.2432593+00:00",
+          "EffectiveVersion": "1.4.6.2",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.8": {
@@ -337261,6 +337385,42 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "952ad8f97ceabc737c51b69a58400ae5520e3263"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.6.2": {
+              "TimeReleased": "2026-12-12T05:09:03.2432612+00:00",
+              "Changelog": "Some bug fixes, and minor system changes.\n\nPlease report any issues to the discord.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "3822d00366ea43eba43cdd30eb7b81202e23c536"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -350925,9 +351085,9 @@
           }
         },
         "HitSpark": {
-          "BuiltCommit": "06c877131b347b394526888c7022783f2e81ba88",
-          "TimeBuilt": "2026-12-10T02:34:24.9312583+00:00",
-          "EffectiveVersion": "0.7.0.0",
+          "BuiltCommit": "01913c68e965f53e3d6a814aa946cdd949a764a4",
+          "TimeBuilt": "2026-12-12T05:08:47.9015774+00:00",
+          "EffectiveVersion": "0.8.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.0": {
@@ -351085,6 +351245,30 @@
                 {
                   "Key": "DotNet.ReproducibleBuilds",
                   "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "GitHixy"
+            },
+            "0.8.0.0": {
+              "TimeReleased": "2026-12-12T05:08:47.9015791+00:00",
+              "Changelog": "- Added: sounds (new Sounds page). Pick your own WAV or MP3 file for your crits, direct hits, crit heals, positionals you land or miss and critical damage taken, or any other category with \u0022Show all categories\u0022. Each sound has its own volume, they can follow the game\u0027s volume, and a minimum gap keeps area attacks from spamming them. Only your own events play sounds.\n- Added: sound profiles. Group sounds in profiles and pick the one each preset plays with the speaker button in the preset list.\n- Added: a preset for each job (Presets, By job). HitSpark switches when you change job; a preset set for the content you\u0027re in still wins.\n- Added: positionals can colour the damage number instead of adding \u0022Rear\u0022 / \u0022Flank\u0022 text, or both (General, Positionals).\n- Added: Multi-hit \u0022Merge\u0022 per action. The hits add up into one number in one place, changing colour with each hit, until the total replaces it. \u0022Uniform colour\u0022 keeps every hit in its style\u0027s colour.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "NAudio.Wasapi",
+                  "Version": "2.2.1"
+                },
+                {
+                  "Key": "NAudio.Core",
+                  "Version": "2.2.1"
                 }
               ],
               "Reviewer": "nathanctech",
@@ -379143,6 +379327,13 @@
       "Version": "11.0.1",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-10T18:29:57.9343794Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "3822d00366ea43eba43cdd30eb7b81202e23c536",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-12T05:09:03.2922897Z"
     }
   ]
 }
