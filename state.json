@@ -108390,9 +108390,9 @@
           }
         },
         "DailyDuty": {
-          "BuiltCommit": "a27538b50396f10b5bc889b39363c2692daa1f6a",
-          "TimeBuilt": "2026-10-11T22:59:38.5992281+00:00",
-          "EffectiveVersion": "6.0.5.3",
+          "BuiltCommit": "d00d793d4aa9f941729d9ad48e8ad099ec34dc9f",
+          "TimeBuilt": "2026-12-13T11:12:46.2718973+00:00",
+          "EffectiveVersion": "6.1.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "5.2.0.0": {
@@ -110261,6 +110261,26 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.1.0": {
+              "TimeReleased": "2026-12-13T11:12:46.2719208+00:00",
+              "Changelog": "Reworked DailyDuty\u0027s UI systems, should now natively fully support controller navigation.\n\nSignificantly improved performance of custom native windows and ui elements.\n\nFixed a couple bugs.\n\nConfig files will be migrated automatically where necessary, only a couple modules changed in that regard. The todo panels feature itself will be off by default now, but your todopanels themselves have been migrated, just enable the main feature toggle to get them back.\n\nMore modules now have click interactions in chat/todopanels, such as GC supply/provision now teleports to your GC\u0027s city.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "de8255d33fe661eaf8f229331818d67274ea8e75"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
               "Submitter": "MidoriKami"
             }
           }
@@ -286778,9 +286798,9 @@
           }
         },
         "SortaKinda": {
-          "BuiltCommit": "22e5afff783df8a015a77b0668a3aae61a2c3cd6",
-          "TimeBuilt": "2026-05-23T18:34:39.784344+00:00",
-          "EffectiveVersion": "3.0.0.22",
+          "BuiltCommit": "62f1d76f2a012048e637a59538ae185646174c06",
+          "TimeBuilt": "2026-12-13T11:13:21.6548133+00:00",
+          "EffectiveVersion": "3.0.2.11",
           "MinimumVersion": null,
           "Changelogs": {
             "2.1.1.2": {
@@ -287385,6 +287405,74 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "3.0.2.11": {
+              "TimeReleased": "2026-12-13T11:13:21.6548153+00:00",
+              "Changelog": "Adds experimental Retainer support.\n\nSettings are per-retainer.\n\nAlso adds some nice context menu options and shiny tooltips.",
+              "UsedNeeds": [
+                {
+                  "Key": "Microsoft.CodeAnalysis.CSharp",
+                  "Version": "4.8.0"
+                },
+                {
+                  "Key": "NETStandard.Library",
+                  "Version": "2.0.3"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Analyzers",
+                  "Version": "3.3.4"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Common",
+                  "Version": "4.8.0"
+                },
+                {
+                  "Key": "Microsoft.NETCore.Platforms",
+                  "Version": "1.1.0"
+                },
+                {
+                  "Key": "System.Buffers",
+                  "Version": "4.5.1"
+                },
+                {
+                  "Key": "System.Collections.Immutable",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Memory",
+                  "Version": "4.5.5"
+                },
+                {
+                  "Key": "System.Numerics.Vectors",
+                  "Version": "4.4.0"
+                },
+                {
+                  "Key": "System.Reflection.Metadata",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Runtime.CompilerServices.Unsafe",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "System.Text.Encoding.CodePages",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Threading.Tasks.Extensions",
+                  "Version": "4.5.4"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
               "Submitter": "MidoriKami"
             }
           }
@@ -336509,9 +336597,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "99813552b7fc4a7699e0dfd0887c507d16798840",
-          "TimeBuilt": "2026-12-12T18:47:07.1725731+00:00",
-          "EffectiveVersion": "1.4.6.3",
+          "BuiltCommit": "1bc1cbd5a360b4975aa192c72dfc154490109d39",
+          "TimeBuilt": "2026-12-13T11:13:13.0193029+00:00",
+          "EffectiveVersion": "1.4.6.4",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.8": {
@@ -337548,6 +337636,42 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.6.4": {
+              "TimeReleased": "2026-12-13T11:13:13.0193048+00:00",
+              "Changelog": "Re-fix raised nameplates not moving up certain exits...\n\nFix ward navigation buttons being locked disabled.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "3e29ddecd51772be96c57651e2e6bb4da4372ee8"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nebel",
               "Submitter": "MidoriKami"
             }
           }
@@ -350453,9 +350577,9 @@
           }
         },
         "ExpandedHotbars": {
-          "BuiltCommit": "b309c9a1bf5327a9f062b258c1b738271fd17a28",
-          "TimeBuilt": "2026-10-11T23:00:38.9653069+00:00",
-          "EffectiveVersion": "1.0.0.7",
+          "BuiltCommit": "0c6578ea5043257afda65dda15b3747693c77bda",
+          "TimeBuilt": "2026-12-13T11:13:00.2687682+00:00",
+          "EffectiveVersion": "1.0.1.3",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.2": {
@@ -350744,6 +350868,78 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "1.0.1.3": {
+              "TimeReleased": "2026-12-13T11:13:00.2687699+00:00",
+              "Changelog": "Reworks item support to refer to the item not the specific inventory slot the item came from.\n\nThis update may break existing hotbar slots with items in them.\n\nPlease report any issues.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "e27aec1563f248ed478a293c79149f9cad9eed97"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.CSharp",
+                  "Version": "4.8.0"
+                },
+                {
+                  "Key": "NETStandard.Library",
+                  "Version": "2.0.3"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Analyzers",
+                  "Version": "3.3.4"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Common",
+                  "Version": "4.8.0"
+                },
+                {
+                  "Key": "Microsoft.NETCore.Platforms",
+                  "Version": "1.1.0"
+                },
+                {
+                  "Key": "System.Buffers",
+                  "Version": "4.5.1"
+                },
+                {
+                  "Key": "System.Collections.Immutable",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Memory",
+                  "Version": "4.5.5"
+                },
+                {
+                  "Key": "System.Numerics.Vectors",
+                  "Version": "4.4.0"
+                },
+                {
+                  "Key": "System.Reflection.Metadata",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Runtime.CompilerServices.Unsafe",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "System.Text.Encoding.CodePages",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Threading.Tasks.Extensions",
+                  "Version": "4.5.4"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
               "Submitter": "MidoriKami"
             }
           }
@@ -379441,6 +379637,20 @@
       "Version": "3e29ddecd51772be96c57651e2e6bb4da4372ee8",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-12T18:47:07.2476272Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "de8255d33fe661eaf8f229331818d67274ea8e75",
+      "ReviewedBy": "nebel",
+      "ReviewedAt": "2026-12-13T11:12:46.3925163Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "e27aec1563f248ed478a293c79149f9cad9eed97",
+      "ReviewedBy": "nebel",
+      "ReviewedAt": "2026-12-13T11:13:00.3204593Z"
     }
   ]
 }
