@@ -201004,9 +201004,9 @@
           }
         },
         "ItemVendorLocation": {
-          "BuiltCommit": "d6ccbd4eaf2158a841fd628ee0d4810d2390ae54",
-          "TimeBuilt": "2026-12-08T15:38:16.0247562+00:00",
-          "EffectiveVersion": "3.0.0.0",
+          "BuiltCommit": "3b16124dc150654137c68c030227e11852922784",
+          "TimeBuilt": "2026-12-13T22:04:02.0202886+00:00",
+          "EffectiveVersion": "3.0.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -201431,6 +201431,34 @@
             "3.0.0.0": {
               "TimeReleased": "2026-12-08T15:38:16.0247896+00:00",
               "Changelog": "- Add new UI, taking inspiration from community plugins which I think look nice\n- Add teleport feature\n- Add support for displaying unlock requirements\n- Add linkable cost items\n- Add FC chest support\n- Add item search window\n- Fix some NPC IDs (Faarcrow)\n- Fix supply mission window bug\n- Fix a few apartment merchants\n- Fix a few Eureka merchants\n- Fix chat window bug that would cause context menu to show up for non-items\n- Fix glam dresser tooltip\n- Fix Eulmore merchant bug not showing correct floor\n- Fix vendor menu highlighting\n- Many backend changes\n",
+              "UsedNeeds": [
+                {
+                  "Key": "CheapLoc",
+                  "Version": "1.1.8"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Newtonsoft.Json",
+                  "Version": "13.0.4"
+                },
+                {
+                  "Key": "Mono.Cecil",
+                  "Version": "0.11.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "electr0sheep"
+            },
+            "3.0.1.0": {
+              "TimeReleased": "2026-12-13T22:04:02.0203093+00:00",
+              "Changelog": "- Add different shop highlighting option\n- Fix various highlighting problems\n- Add option to exclude Irregular Tomestone vendors\n",
               "UsedNeeds": [
                 {
                   "Key": "CheapLoc",
