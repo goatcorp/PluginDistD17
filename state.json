@@ -108886,9 +108886,9 @@
           }
         },
         "DailyDuty": {
-          "BuiltCommit": "bb06d21f3fff3cb7053aa16c95591fe321427e5d",
-          "TimeBuilt": "2026-12-13T21:45:39.8757225+00:00",
-          "EffectiveVersion": "6.1.1.2",
+          "BuiltCommit": "c9b913f40a2b82fd4305049fe176205043b81a95",
+          "TimeBuilt": "2026-12-14T03:36:40.3661733+00:00",
+          "EffectiveVersion": "6.1.1.4",
           "MinimumVersion": null,
           "Changelogs": {
             "5.2.0.0": {
@@ -110786,6 +110786,26 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "41c666bb82a0db449c8fe8591564984e2c86c02d"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.1.4": {
+              "TimeReleased": "2026-12-14T03:36:40.3662034+00:00",
+              "Changelog": "Resolves texture management issue",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "0250d5460d26d33305994f5d89f5356843c87070"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -381040,6 +381060,13 @@
       "Version": "04ad7a532e1bdfe4eb41aa15c47280a1fbb1f025",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-13T21:45:54.0639767Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "0250d5460d26d33305994f5d89f5356843c87070",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-14T03:36:40.4783525Z"
     }
   ]
 }
