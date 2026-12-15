@@ -75034,9 +75034,9 @@
           }
         },
         "ToastingwayPlugin": {
-          "BuiltCommit": "0b7f4788aa00e5db68e374233c784e87ddd48171",
-          "TimeBuilt": "2026-06-18T01:46:56.2876531+00:00",
-          "EffectiveVersion": "1.4.0.1",
+          "BuiltCommit": "90e45bb73a98fe14078bb755209f3b51e8750078",
+          "TimeBuilt": "2026-12-15T21:42:08.3164943+00:00",
+          "EffectiveVersion": "2.0.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -75181,6 +75181,22 @@
             "1.4.0.1": {
               "TimeReleased": "2026-06-18T01:46:56.2876547+00:00",
               "Changelog": "Fix for restoring saved configuration.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "powellad"
+            },
+            "2.0.0.0": {
+              "TimeReleased": "2026-12-15T21:42:08.3164961+00:00",
+              "Changelog": "Added custom card notifier.\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -119844,9 +119860,9 @@
           }
         },
         "BilingualTooltips": {
-          "BuiltCommit": "cbe1f311174e5d2a564334b6b5c2e6f2603a1225",
-          "TimeBuilt": "2026-12-10T18:30:18.9588095+00:00",
-          "EffectiveVersion": "1.9.0.0",
+          "BuiltCommit": "32009705fd008f089e73d47595fb8bbde5e7c191",
+          "TimeBuilt": "2026-12-15T21:42:16.1765476+00:00",
+          "EffectiveVersion": "1.11.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -122222,6 +122238,34 @@
                 {
                   "Key": "ZstdSharp.Port",
                   "Version": "0.8.8"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Elypha"
+            },
+            "1.11.0.0": {
+              "TimeReleased": "2026-12-15T21:42:16.1765494+00:00",
+              "Changelog": "Type /btt changelog in game to see what\u0027s new.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/Elypha/Miosuke.git",
+                  "Version": "4fd27396aec3b3ff891f14982a8e25cfb1f11710"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "ZstdSharp.Port",
+                  "Version": "0.8.8"
+                },
+                {
+                  "Key": "Markdig",
+                  "Version": "1.6.0"
                 }
               ],
               "Reviewer": "nathanctech",
@@ -264568,9 +264612,9 @@
           }
         },
         "StatusTimers": {
-          "BuiltCommit": "8b02eab69e2e96d78c653e09e8634a28f5a00bb3",
-          "TimeBuilt": "2026-10-07T07:26:33.5932728+00:00",
-          "EffectiveVersion": "1.0.4.1",
+          "BuiltCommit": "7ed5f559fc718f30617f1146fe49b27072d0c762",
+          "TimeBuilt": "2026-12-15T21:42:01.6189973+00:00",
+          "EffectiveVersion": "1.0.4.2",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.1.2": {
@@ -264907,6 +264951,26 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "Zeffuro"
+            },
+            "1.0.4.2": {
+              "TimeReleased": "2026-12-15T21:42:01.6189986+00:00",
+              "Changelog": "# 1.0.4.2\n- Added a setup wizard for new users. You can also use /statustimers setup to create another profile.\n- Reworked the config window and added arrows to cycle through dropdown options.\n- You can now preview, move and lock your overlays from the Preview button in the top right.\n- Moved the whitelist/blacklist to its own window.\n- Added 7 more progressbar styles and an option to keep the ends from stretching.\n- Updated KTK.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "0250d5460d26d33305994f5d89f5356843c87070"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "Zeffuro"
             }
           }
@@ -279292,9 +279356,9 @@
           }
         },
         "ScrollableTabs": {
-          "BuiltCommit": "4d2c7f580983e785149ab8980afd9571ee4191a9",
-          "TimeBuilt": "2026-12-10T18:30:27.8622668+00:00",
-          "EffectiveVersion": "1.4.0.0",
+          "BuiltCommit": "df4c5139a5a99229b97168b5cb2ee3fd47384f53",
+          "TimeBuilt": "2026-12-15T21:41:51.7511069+00:00",
+          "EffectiveVersion": "1.5.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -279400,6 +279464,26 @@
             "1.4.0.0": {
               "TimeReleased": "2026-12-10T18:30:27.8622685+00:00",
               "Changelog": "- **Added:** Support for the Bait \u0026 Tackle window.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Roslynator.Analyzers",
+                  "Version": "4.16.1"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Haselnussbomber"
+            },
+            "1.5.0.0": {
+              "TimeReleased": "2026-12-15T21:41:51.7511272+00:00",
+              "Changelog": "- **Added:** Support for the World Visit window.\r\n- **Updated:** The options in the configuration window are now properly sorted in all languages.",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -337773,9 +337857,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "1bc1cbd5a360b4975aa192c72dfc154490109d39",
-          "TimeBuilt": "2026-12-13T11:13:13.0193029+00:00",
-          "EffectiveVersion": "1.4.6.4",
+          "BuiltCommit": "21debe4769627827f7fd4a85a8f800a321af461b",
+          "TimeBuilt": "2026-12-15T21:42:31.2696841+00:00",
+          "EffectiveVersion": "1.4.6.8",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.8": {
@@ -338848,6 +338932,42 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.6.8": {
+              "TimeReleased": "2026-12-15T21:42:31.269686+00:00",
+              "Changelog": "Add Market Undercut, and **extremely simple** undercutting feature, with no configuration options. It will undercut NQ with NQ, and undercut HQ with HQ undercutting by exactly 1 gil.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "8f3fb39064c765bc8cf209ac6c8aefcb8f90080b"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
             }
           }
@@ -381067,6 +381187,27 @@
       "Version": "0250d5460d26d33305994f5d89f5356843c87070",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-14T03:36:40.4783525Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/Elypha/Miosuke.git",
+      "Version": "4fd27396aec3b3ff891f14982a8e25cfb1f11710",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-15T21:42:16.2084432Z"
+    },
+    {
+      "Type": 1,
+      "Key": "Markdig",
+      "Version": "1.6.0",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-15T21:42:16.2084679Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "8f3fb39064c765bc8cf209ac6c8aefcb8f90080b",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-15T21:42:31.2993692Z"
     }
   ]
 }
