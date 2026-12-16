@@ -3933,9 +3933,9 @@
           }
         },
         "EmoteLog": {
-          "BuiltCommit": "c2478659892b20fe33e647233c242d61cb05c8f2",
-          "TimeBuilt": "2026-10-16T23:23:52.548823+00:00",
-          "EffectiveVersion": "1.1.7.1",
+          "BuiltCommit": "bb55bf554f5104eaef7572d89bd2983b90baf32d",
+          "TimeBuilt": "2026-12-16T20:16:24.92937+00:00",
+          "EffectiveVersion": "1.1.8.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -4091,6 +4091,22 @@
             "1.1.7.1": {
               "TimeReleased": "2026-10-16T23:23:52.5488651+00:00",
               "Changelog": " - Added my cat\u0027s ko-fi link\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "RokasKil"
+            },
+            "1.1.8.0": {
+              "TimeReleased": "2026-12-16T20:16:24.9293715+00:00",
+              "Changelog": " - Prevent the Emote Log window\u0027s opening stealing focus from other windows\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -108902,9 +108918,9 @@
           }
         },
         "DailyDuty": {
-          "BuiltCommit": "c9b913f40a2b82fd4305049fe176205043b81a95",
-          "TimeBuilt": "2026-12-14T03:36:40.3661733+00:00",
-          "EffectiveVersion": "6.1.1.4",
+          "BuiltCommit": "7154b1ce14f869ce02bb9cb56dfbd6117ab34922",
+          "TimeBuilt": "2026-12-16T20:16:05.7565717+00:00",
+          "EffectiveVersion": "6.1.1.9",
           "MinimumVersion": null,
           "Changelogs": {
             "5.2.0.0": {
@@ -110822,6 +110838,26 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "0250d5460d26d33305994f5d89f5356843c87070"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.1.9": {
+              "TimeReleased": "2026-12-16T20:16:05.7565731+00:00",
+              "Changelog": "Fixes todo entries still being interactable when hidden.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "137a2da0e7946e1dca70a12ca4d0431ed47a75d3"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -144943,9 +144979,9 @@
           }
         },
         "Weatherman": {
-          "BuiltCommit": "eadca53f289dfb738e41377a8ba041371bc3e4d9",
-          "TimeBuilt": "2026-04-30T10:10:18.3775797+00:00",
-          "EffectiveVersion": "2.5.0.6",
+          "BuiltCommit": "5bdd74d05c9b2e031f9d255ff4290b8d3c326a13",
+          "TimeBuilt": "2026-12-16T20:16:12.2606686+00:00",
+          "EffectiveVersion": "2.5.0.9",
           "MinimumVersion": null,
           "Changelogs": {
             "2.4.0.6": {
@@ -145117,6 +145153,22 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "Limiana"
+            },
+            "2.5.0.9": {
+              "TimeReleased": "2026-12-16T20:16:12.2606704+00:00",
+              "Changelog": "- Fixed an issue where a crash could for some players during logging in (possible conflict with other unknown plugin)",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "ECommons",
+                  "Version": "3.2.1.30"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "Limiana"
             }
           }
@@ -147697,9 +147749,9 @@
           }
         },
         "RepairMe": {
-          "BuiltCommit": "0ceffc13316367df79b796ecddd35909a81e4072",
-          "TimeBuilt": "2026-07-04T02:26:41.3394884+00:00",
-          "EffectiveVersion": "1.0.1.22",
+          "BuiltCommit": "a54293385a4af1b6daf8f79a8cb1d4e223acc650",
+          "TimeBuilt": "2026-12-16T20:16:19.4904197+00:00",
+          "EffectiveVersion": "2.1.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.1.12": {
@@ -147821,6 +147873,22 @@
               ],
               "Reviewer": "nathanctech",
               "Submitter": "chalkos"
+            },
+            "2.1.0.0": {
+              "TimeReleased": "2026-12-16T20:16:19.4904213+00:00",
+              "Changelog": "v2.1.0: new tabbed settings window; new alerts for repairable gear and empty equipment slots; server info bar (DTR) entries; alert/label scaling and per-alert sounds; spiritbond minimum item level filter; /repairme subcommands; percentages now round down; overlays hide during the idle camera and the bars draw in their own window; settings boxes and window follow Dalamud\u0027s font size; alert sounds no longer leak a window each; settings save once an edit finishes; position copy and undo fixed; job and off-hand detection follow the game data. Existing configurations are migrated.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "SamuraiKal"
             }
           }
         },
@@ -280650,6 +280718,30 @@
               "Submitter": "beer-psi"
             }
           }
+        },
+        "FateLimit": {
+          "BuiltCommit": "0406d04243c20382323f979734a5907a2e273ea8",
+          "TimeBuilt": "2026-12-16T20:15:55.524072+00:00",
+          "EffectiveVersion": "0.3.0.0",
+          "MinimumVersion": null,
+          "Changelogs": {
+            "0.3.0.0": {
+              "TimeReleased": "2026-12-16T20:15:55.5240748+00:00",
+              "Changelog": "# Version 0.3.0 (now in Stable)\n\nFateLimit moves from Testing to Stable. What it does:\n\n- Draws the border of FATE areas in the world, in five styles: Aether ring, Barrier wall, Marching dashes, Crystal runes and FATE ember.\n- Shows borders always, or only when you get close to the edge of the FATE you\u0027re in.\n- Warns you as you near the edge: warning colour, an on-screen banner with the distance left and a marker on the closest point of the border.\n- Borders follow the ground, fade where terrain blocks your line of sight, and stay behind the game\u0027s windows and your own character.\n- Colour, thickness, height, spacing, glow and animation for every style, with a live preview. Open the settings with /fatelimit (or /fl); /fatelimit test places a practice FATE around you.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "GitHixy"
+            }
+          }
         }
       }
     },
@@ -285127,9 +285219,9 @@
           }
         },
         "ScoutHelper": {
-          "BuiltCommit": "b38517c67a5b315e432bde71f6e0d174e90e2787",
-          "TimeBuilt": "2026-04-30T23:05:51.1973376+00:00",
-          "EffectiveVersion": "1.12.0.0",
+          "BuiltCommit": "641053b81d8c834affe42e2243a75c2e25fa9fb4",
+          "TimeBuilt": "2026-12-16T20:16:34.0642212+00:00",
+          "EffectiveVersion": "1.13.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.0": {
@@ -287291,6 +287383,158 @@
                 {
                   "Key": "Microsoft.Extensions.Primitives",
                   "Version": "10.0.1"
+                },
+                {
+                  "Key": "System.Diagnostics.EventLog",
+                  "Version": "10.0.1"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "dit-zy"
+            },
+            "1.13.0.0": {
+              "TimeReleased": "2026-12-16T20:16:34.0642231+00:00",
+              "Changelog": null,
+              "UsedNeeds": [
+                {
+                  "Key": "CSharpFunctionalExtensions",
+                  "Version": "3.6.0"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DitzyExtensions",
+                  "Version": "3.3.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LZStringCSharp",
+                  "Version": "1.4.0"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Hosting",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "XIVHuntUtils",
+                  "Version": "1.6.4"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.Binder",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.CommandLine",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.FileExtensions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.Json",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.UserSecrets",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Diagnostics",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Diagnostics.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.FileProviders.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.FileProviders.Physical",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.FileSystemGlobbing",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Hosting.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Configuration",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Console",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Debug",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.EventLog",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.EventSource",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Options",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Options.ConfigurationExtensions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Primitives",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.NETCore.Platforms",
+                  "Version": "1.1.0"
+                },
+                {
+                  "Key": "NETStandard.Library",
+                  "Version": "1.6.1"
                 },
                 {
                   "Key": "System.Diagnostics.EventLog",
@@ -352749,9 +352993,9 @@
           }
         },
         "HitSpark": {
-          "BuiltCommit": "01913c68e965f53e3d6a814aa946cdd949a764a4",
-          "TimeBuilt": "2026-12-12T05:08:47.9015774+00:00",
-          "EffectiveVersion": "0.8.0.0",
+          "BuiltCommit": "adc928d58b1fb72c76d087309fefaeb0e9a35755",
+          "TimeBuilt": "2026-12-16T20:16:53.1817498+00:00",
+          "EffectiveVersion": "0.9.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.0": {
@@ -352937,34 +353181,10 @@
               ],
               "Reviewer": "nathanctech",
               "Submitter": "GitHixy"
-            }
-          }
-        },
-        "FateLimit": {
-          "BuiltCommit": "0406d04243c20382323f979734a5907a2e273ea8",
-          "TimeBuilt": "2026-11-28T21:46:48.8542935+00:00",
-          "EffectiveVersion": "0.3.0.0",
-          "MinimumVersion": null,
-          "Changelogs": {
-            "0.1.0.0": {
-              "TimeReleased": "2026-11-04T22:49:37.037056+00:00",
-              "Changelog": "# Version 0.1.0\n\n- Five Border styles\n- show borders all the time or only when getting closer to the limit\n- Option to only show the border in the fate that you\u0027re currently in\n- borders follow terrain\n",
-              "UsedNeeds": [
-                {
-                  "Key": "DalamudPackager",
-                  "Version": "15.0.0"
-                },
-                {
-                  "Key": "DotNet.ReproducibleBuilds",
-                  "Version": "1.2.39"
-                }
-              ],
-              "Reviewer": "nathanctech",
-              "Submitter": "GitHixy"
             },
-            "0.2.0.0": {
-              "TimeReleased": "2026-11-26T04:24:43.2310782+00:00",
-              "Changelog": "# Version 0.2.0\n\n- Parts of a border hidden from the camera by hills, walls or rocks now fade out instead of showing through them (Settings \u2192 General \u2192 Hide behind terrain). Suggested by players on the FateLimit Discord.\n",
+            "0.9.0.0": {
+              "TimeReleased": "2026-12-16T20:16:53.1817513+00:00",
+              "Changelog": "- Added: \u0022Fixed spot on screen\u0022 anchor (Motion tab). A category can appear at the same place on your screen, like the game\u0027s own buff and debuff text, instead of following a character. Set the spot with Screen X and Y; a marker shows it while you edit.\n- Added: Test in world can play only the kinds you pick. The filter button next to it has quick picks (crits and direct hits, damage over time, healing...) or a tick for every category.\n- Added: works with Gaolbreak. While it\u0027s loaded, numbers are drawn in an invisible window it can layer with the game\u0027s UI instead of ending up hidden under it. General, Draw layer to choose by hand.\n- Changed: sounds of actions split by Multi-hit now play when their numbers appear, so they stay in time with delayed hits. Choose the first hit, the last hit or every hit (Sounds, Multi-hit actions), with a separate choice for positionals.\n- Added: \u0022Positionals on top\u0022 (Sounds). A positional\u0027s sound can play together with the hit\u0027s own sound instead of replacing it.\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -352973,22 +353193,14 @@
                 {
                   "Key": "DotNet.ReproducibleBuilds",
                   "Version": "1.2.39"
-                }
-              ],
-              "Reviewer": "nathanctech",
-              "Submitter": "GitHixy"
-            },
-            "0.3.0.0": {
-              "TimeReleased": "2026-11-28T21:46:48.8542948+00:00",
-              "Changelog": "# Version 0.3.0\n\n- Borders no longer draw over the game\u0027s windows: hotbars, chat, the party list and the rest now sit on top of them (Settings \u2192 General \u2192 Hide behind game UI).\n- Parts of a border running behind your character are now hidden, following your silhouette, instead of being drawn over you (Settings \u2192 General \u2192 Hide behind your character).\n- New Diagnostics option to outline which windows and which part of your character the borders are kept out of.\n- Suggested by players on the FateLimit Discord.\n",
-              "UsedNeeds": [
-                {
-                  "Key": "DalamudPackager",
-                  "Version": "15.0.0"
                 },
                 {
-                  "Key": "DotNet.ReproducibleBuilds",
-                  "Version": "1.2.39"
+                  "Key": "NAudio.Wasapi",
+                  "Version": "2.2.1"
+                },
+                {
+                  "Key": "NAudio.Core",
+                  "Version": "2.2.1"
                 }
               ],
               "Reviewer": "nathanctech",
@@ -353197,9 +353409,9 @@
           }
         },
         "Gratis": {
-          "BuiltCommit": "70aedde6225e5a30499e67369180b698f9ae333d",
-          "TimeBuilt": "2026-12-08T15:39:24.9502325+00:00",
-          "EffectiveVersion": "0.1.4.0",
+          "BuiltCommit": "5ade49e869c6a40b6fba23b544378d6186ed4e19",
+          "TimeBuilt": "2026-12-16T20:16:45.3422316+00:00",
+          "EffectiveVersion": "0.1.4.1",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.4.0": {
@@ -353217,18 +353429,10 @@
               ],
               "Reviewer": "nathanctech",
               "Submitter": "t3sco"
-            }
-          }
-        },
-        "RepairMe": {
-          "BuiltCommit": "a54293385a4af1b6daf8f79a8cb1d4e223acc650",
-          "TimeBuilt": "2026-12-10T07:46:08.1896479+00:00",
-          "EffectiveVersion": "2.1.0.0",
-          "MinimumVersion": null,
-          "Changelogs": {
-            "2.1.0.0": {
-              "TimeReleased": "2026-12-10T07:46:08.1896896+00:00",
-              "Changelog": "v2.1.0: new tabbed settings window; new alerts for repairable gear and empty equipment slots; server info bar (DTR) entries; alert/label scaling and per-alert sounds; spiritbond minimum item level filter; /repairme subcommands; percentages now round down; overlays hide during the idle camera and the bars draw in their own window; settings boxes and window follow Dalamud\u0027s font size; alert sounds no longer leak a window each; settings save once an edit finishes; position copy and undo fixed; job and off-hand detection follow the game data. Existing configurations are migrated.",
+            },
+            "0.1.4.1": {
+              "TimeReleased": "2026-12-16T20:16:45.3422331+00:00",
+              "Changelog": "Gratis 0.1.4.1\n\nNew\n- Arrows show quest objectives well above or below you on the current map.\n- Timed gathering tooltips list available items.\n\nImproved\n- Search keeps your selection while browsing.\n- Compact travel cards keep the destination and exact fare readable.\n- Quest headings, FATE panels, and pin controls fit smaller maps.\n- Busy maps and long search lists use less memory.\n\nFixed\n- Terrain and zoom recover when you change zones, and parent map art scales with its markers.\n- The game\u0027s Aethernet map stays hidden when you close Gratis Aethernet.\n- Travel rejects stale destinations and changed fares.\n- Panning or holding a button through confirmation no longer starts an unintended trip.\n- Saved pins survive a lower pin limit, and rejected flags preserve prior state.\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -353240,7 +353444,7 @@
                 }
               ],
               "Reviewer": "nathanctech",
-              "Submitter": "SamuraiKal"
+              "Submitter": "t3sco"
             }
           }
         }
@@ -381208,6 +381412,41 @@
       "Version": "8f3fb39064c765bc8cf209ac6c8aefcb8f90080b",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-15T21:42:31.2993692Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "137a2da0e7946e1dca70a12ca4d0431ed47a75d3",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-16T20:16:05.7875813Z"
+    },
+    {
+      "Type": 1,
+      "Key": "ECommons",
+      "Version": "3.2.1.30",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-16T20:16:12.2937259Z"
+    },
+    {
+      "Type": 1,
+      "Key": "DitzyExtensions",
+      "Version": "3.3.0",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-16T20:16:34.0932126Z"
+    },
+    {
+      "Type": 1,
+      "Key": "LZStringCSharp",
+      "Version": "1.4.0",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-16T20:16:34.0932132Z"
+    },
+    {
+      "Type": 1,
+      "Key": "XIVHuntUtils",
+      "Version": "1.6.4",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-16T20:16:34.0932134Z"
     }
   ]
 }
