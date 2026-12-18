@@ -353949,6 +353949,30 @@
               "Submitter": "t3sco"
             }
           }
+        },
+        "RemoveDuplicatePF": {
+          "BuiltCommit": "39f16f3d2fd15aa1e57a80d36f07758606aa33ed",
+          "TimeBuilt": "2026-12-18T23:08:25.6506306+00:00",
+          "EffectiveVersion": "1.2.3.0",
+          "MinimumVersion": null,
+          "Changelogs": {
+            "1.2.3.0": {
+              "TimeReleased": "2026-12-18T23:08:25.6506798+00:00",
+              "Changelog": "First official release. Each repeated Party Finder ad is shown once with a [N] count of its copies, and the window title shows how many were hidden.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "pearstopher"
+            }
+          }
         }
       }
     },

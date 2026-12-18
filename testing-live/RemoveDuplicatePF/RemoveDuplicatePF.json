@@ -1,0 +1,30 @@
+{
+  "Author": "Ane Mora",
+  "Name": "Remove PF Duplicates",
+  "InternalName": "RemoveDuplicatePF",
+  "AssemblyVersion": "1.2.3.0",
+  "Description": "This plugin removes duplicate Party Finder listings. Entries with duplicates are shown once and are marked with a count [n] representing the number of copies that were found. The total number of repeated entries is shown in the title bar.\n\nThis plugin has no settings.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/pearstopher/FFXIV-Remove-PF-Duplicates",
+  "Tags": [
+    "party finder",
+    "pf",
+    "duplicates",
+    "duplicate",
+    "hide",
+    "filter",
+    "spam",
+    "ads",
+    "listings"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/pearstopher/FFXIV-Remove-PF-Duplicates/main/images/icon.png",
+  "Punchline": "Hide duplicate Party Finder ads. Each repeated listing shows once, with a count.",
+  "AcceptsFeedback": true,
+  "_isDip17Plugin": true,
+  "_Dip17Channel": "testing-live"
+}
