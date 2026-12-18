@@ -69042,9 +69042,9 @@
           }
         },
         "TrackyTrack": {
-          "BuiltCommit": "53829bc7b2a3d1f470231bf329685418c6af5144",
-          "TimeBuilt": "2026-12-12T05:08:38.0127039+00:00",
-          "EffectiveVersion": "1.7.5.3",
+          "BuiltCommit": "c413c0499f2bb786bd18c2df9999b8320f03a2f8",
+          "TimeBuilt": "2026-12-18T23:01:11.8684825+00:00",
+          "EffectiveVersion": "1.7.5.4",
           "MinimumVersion": null,
           "Changelogs": {
             "1.5.5.5": {
@@ -71746,6 +71746,42 @@
             "1.7.5.3": {
               "TimeReleased": "2026-12-12T05:08:38.0127055+00:00",
               "Changelog": "- Fix obscure logogram uploads still happening",
+              "UsedNeeds": [
+                {
+                  "Key": "CsvHelper",
+                  "Version": "33.1.0"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "MessagePack",
+                  "Version": "3.1.12"
+                },
+                {
+                  "Key": "MessagePack.Annotations",
+                  "Version": "3.1.12"
+                },
+                {
+                  "Key": "MessagePackAnalyzer",
+                  "Version": "3.1.12"
+                },
+                {
+                  "Key": "Microsoft.NET.StringTools",
+                  "Version": "17.11.4"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Infiziert90"
+            },
+            "1.7.5.4": {
+              "TimeReleased": "2026-12-18T23:01:11.8684839+00:00",
+              "Changelog": "nofranz",
               "UsedNeeds": [
                 {
                   "Key": "CsvHelper",
@@ -108918,9 +108954,9 @@
           }
         },
         "DailyDuty": {
-          "BuiltCommit": "7154b1ce14f869ce02bb9cb56dfbd6117ab34922",
-          "TimeBuilt": "2026-12-16T20:16:05.7565717+00:00",
-          "EffectiveVersion": "6.1.1.9",
+          "BuiltCommit": "e5876803269271998f601236775337d20168d280",
+          "TimeBuilt": "2026-12-18T23:00:40.2905712+00:00",
+          "EffectiveVersion": "6.1.1.10",
           "MinimumVersion": null,
           "Changelogs": {
             "5.2.0.0": {
@@ -110858,6 +110894,26 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "137a2da0e7946e1dca70a12ca4d0431ed47a75d3"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.1.10": {
+              "TimeReleased": "2026-12-18T23:00:40.2905726+00:00",
+              "Changelog": "GC teleport will now use tickets when available\n\nLikely fixes clover weirdness in duty finder",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "2e5f35e993d5a4679584fc108e6f248ca5b1aab7"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -115512,9 +115568,9 @@
           }
         },
         "SimpleMarketBoard": {
-          "BuiltCommit": "ff1694c987327142bc6ed80ffd92a3248e13f7cc",
-          "TimeBuilt": "2026-06-21T21:22:47.3500692+00:00",
-          "EffectiveVersion": "1.12.0.0",
+          "BuiltCommit": "c431144cffcd767f971b035e9c8b82efc22cfe5e",
+          "TimeBuilt": "2026-12-18T23:01:36.4802695+00:00",
+          "EffectiveVersion": "1.13.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.2.0.2": {
@@ -116938,6 +116994,30 @@
                 {
                   "Key": "DotNet.ReproducibleBuilds",
                   "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Elypha"
+            },
+            "1.13.0.0": {
+              "TimeReleased": "2026-12-18T23:01:36.480271+00:00",
+              "Changelog": "Type /smb changelog in game to see what\u0027s new.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/Elypha/Miosuke.git",
+                  "Version": "afa71acae744f4899cb31d9a9e6b0611a488c195"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Markdig",
+                  "Version": "1.6.0"
                 }
               ],
               "Reviewer": "nathanctech",
@@ -119896,9 +119976,9 @@
           }
         },
         "BilingualTooltips": {
-          "BuiltCommit": "32009705fd008f089e73d47595fb8bbde5e7c191",
-          "TimeBuilt": "2026-12-15T21:42:16.1765476+00:00",
-          "EffectiveVersion": "1.11.0.0",
+          "BuiltCommit": "b28792ed639eb19774c91bb259c82e965337f8d6",
+          "TimeBuilt": "2026-12-18T23:00:58.5980369+00:00",
+          "EffectiveVersion": "1.11.0.1",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -122286,6 +122366,34 @@
                 {
                   "Key": "https://github.com/Elypha/Miosuke.git",
                   "Version": "4fd27396aec3b3ff891f14982a8e25cfb1f11710"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "ZstdSharp.Port",
+                  "Version": "0.8.8"
+                },
+                {
+                  "Key": "Markdig",
+                  "Version": "1.6.0"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Elypha"
+            },
+            "1.11.0.1": {
+              "TimeReleased": "2026-12-18T23:00:58.5980388+00:00",
+              "Changelog": "Type /btt changelog in game to see what\u0027s new.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/Elypha/Miosuke.git",
+                  "Version": "afa71acae744f4899cb31d9a9e6b0611a488c195"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -144979,9 +145087,9 @@
           }
         },
         "Weatherman": {
-          "BuiltCommit": "5bdd74d05c9b2e031f9d255ff4290b8d3c326a13",
-          "TimeBuilt": "2026-12-16T20:16:12.2606686+00:00",
-          "EffectiveVersion": "2.5.0.9",
+          "BuiltCommit": "2d20f614c033e93d8f7ef0019ab0f931df9c9288",
+          "TimeBuilt": "2026-12-18T23:00:48.1634026+00:00",
+          "EffectiveVersion": "2.5.0.10",
           "MinimumVersion": null,
           "Changelogs": {
             "2.4.0.6": {
@@ -145158,6 +145266,22 @@
             "2.5.0.9": {
               "TimeReleased": "2026-12-16T20:16:12.2606704+00:00",
               "Changelog": "- Fixed an issue where a crash could for some players during logging in (possible conflict with other unknown plugin)",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "ECommons",
+                  "Version": "3.2.1.30"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Limiana"
+            },
+            "2.5.0.10": {
+              "TimeReleased": "2026-12-18T23:00:48.1634051+00:00",
+              "Changelog": "- Fixed an issue where \u0022fixed\u0022 time setting didn\u0027t work",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -153162,9 +153286,9 @@
           }
         },
         "AvantGarde": {
-          "BuiltCommit": "b09c05331026ac0098e0fb9abb8d09c863f9d775",
-          "TimeBuilt": "2026-12-10T18:29:41.3156451+00:00",
-          "EffectiveVersion": "1.3.1.0",
+          "BuiltCommit": "969e93af79a5212759c8641e343311f6e52d3107",
+          "TimeBuilt": "2026-12-18T23:00:24.7608374+00:00",
+          "EffectiveVersion": "1.3.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.1": {
@@ -153407,6 +153531,38 @@
             "1.3.1.0": {
               "TimeReleased": "2026-12-10T18:29:41.3156468+00:00",
               "Changelog": "- Added more types of acquisition methods:\r\n  - Retainer Ventures, \r\n  - Loot coffers, Lockboxes, Deep Dungeon sacks,\r\n  - Achievements,\r\n  - Desynthesis.\r\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "NeNeppie"
+            },
+            "1.3.2.0": {
+              "TimeReleased": "2026-12-18T23:00:24.7608384+00:00",
+              "Changelog": "- Added \u0022Exchange\u0022 acquisition method for items obtained through myriad npc shops.\r\n  - Will show up multiple times if the item can be bought with multiple types of currencies.\r\n- Added \u0022Treasure\u0022 acquisition method for items potentially found in Field Ops treasure chests.\r\n  - Eurkea bunny fates, occult pots, occult bunnies and standard occult treasure chests (the ones detected with Treasuresight)\r\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -211317,9 +211473,9 @@
           }
         },
         "DeepDungeonDex": {
-          "BuiltCommit": "7e0bc25c8a67b08f6d243e7a4c2a770bcadd96da",
-          "TimeBuilt": "2026-04-30T10:03:34.8940293+00:00",
-          "EffectiveVersion": "2.15.0.0",
+          "BuiltCommit": "fb95aa99ee29fef6e6956d6121cddd08de20a183",
+          "TimeBuilt": "2026-12-18T23:01:26.5012073+00:00",
+          "EffectiveVersion": "2.15.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.8.1.0": {
@@ -211987,6 +212143,38 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "wolfcomp"
+            },
+            "2.15.1.0": {
+              "TimeReleased": "2026-12-18T23:01:26.5012088+00:00",
+              "Changelog": "### 2.15.1 (2026-12-17)\n\n\n### Bug Fixes\n\n* window wrap flicker under certain situations (d9a2ed8)",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/wolfcomp/MonsterDex.git",
+                  "Version": "14dcde543211c50db9420b43f8a374423b943da9"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "YamlDotNet",
+                  "Version": "16.3.0"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.1"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "wolfcomp"
             }
           }
@@ -284848,56 +285036,6 @@
             }
           }
         },
-        "SimpleMarketBoard": {
-          "BuiltCommit": "d2026fe2500ec415e31da0518318ac00b579e358",
-          "TimeBuilt": "2024-02-22T01:58:17.443",
-          "EffectiveVersion": "1.3.0.3",
-          "MinimumVersion": null,
-          "Changelogs": {
-            "1.0.0.0": {
-              "TimeReleased": "2024-02-02T04:48:42.45",
-              "Changelog": "v1.0.0.0:\n- Initial Release\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            },
-            "1.1.2.0": {
-              "TimeReleased": "2024-02-03T16:16:25.637",
-              "Changelog": "v1.1.0.0:\n- Improve configuration\n- Async methods refactor\n- Add loading indicator\n- Add vendor price comparison\nv1.0.0.0:\n- Initial Release\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            },
-            "1.2.0.0": {
-              "TimeReleased": "2024-02-04T17:57:42.136",
-              "Changelog": "v1.2.0.0:\n- Add an optional plugin theme for easy compatibility\n- Add using keybinding to open/close the main window\n- Add options to customize the width of columns for tables in the main window\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            },
-            "1.2.0.1": {
-              "TimeReleased": "2024-02-06T15:57:37.351",
-              "Changelog": "v1.2.0.0:\n- Add an optional plugin theme for easy compatibility\n- Add using keybinding to open/close the main window\n- Add options to customize the width of columns for tables in the main window\nv1.2.0.1:\n- Add preview images\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            },
-            "1.2.0.3": {
-              "TimeReleased": "2024-02-17T19:34:16.869",
-              "Changelog": "v1.2.0.0:\n- Add an optional plugin theme for easy compatibility\n- Add using keybinding to open/close the main window\n- Add options to customize the width of columns for tables in the main window\n... ~ v1.2.0.2:\n- Minor fixes and improvements\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            },
-            "1.3.0.3": {
-              "TimeReleased": "2024-02-22T01:58:17.443",
-              "Changelog": "v1.3.0.0\nChangelog is available via the \u0060changelog button\u0060 on the plugin \u0060configuration window\u0060.\n",
-              "UsedNeeds": null,
-              "Reviewer": null,
-              "Submitter": null
-            }
-          }
-        },
         "ChillFrames": {
           "BuiltCommit": "554b853fcb5166afd4e24cfeaf77cfff888a1324",
           "TimeBuilt": "2022-12-31T20:37:00.351",
@@ -338269,9 +338407,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "21debe4769627827f7fd4a85a8f800a321af461b",
-          "TimeBuilt": "2026-12-15T21:42:31.2696841+00:00",
-          "EffectiveVersion": "1.4.6.8",
+          "BuiltCommit": "a79bbeabd2881a33193cd198ad3bc971b52ffd01",
+          "TimeBuilt": "2026-12-18T23:02:08.126293+00:00",
+          "EffectiveVersion": "1.4.6.9",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.8": {
@@ -339353,6 +339491,42 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "8f3fb39064c765bc8cf209ac6c8aefcb8f90080b"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.6.9": {
+              "TimeReleased": "2026-12-18T23:02:08.1262943+00:00",
+              "Changelog": "Fix and improve MarketUndercut",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "2e5f35e993d5a4679584fc108e6f248ca5b1aab7"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -347389,9 +347563,9 @@
           }
         },
         "ARealmRepopulated": {
-          "BuiltCommit": "61b5e9d93b1bb246400adc19c4ad7e9400f8410e",
-          "TimeBuilt": "2026-12-10T02:34:18.5206355+00:00",
-          "EffectiveVersion": "0.1.17.0",
+          "BuiltCommit": "1a87676e1bc08c8a649e61fc6714e0b969b0e1be",
+          "TimeBuilt": "2026-12-18T23:01:49.3042301+00:00",
+          "EffectiveVersion": "0.1.18.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.4.4": {
@@ -349613,6 +349787,166 @@
                 {
                   "Key": "DotNet.ReproducibleBuilds",
                   "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "NetStyx"
+            },
+            "0.1.18.0": {
+              "TimeReleased": "2026-12-18T23:01:49.3042319+00:00",
+              "Changelog": "## Functional Changes\n- added ability for actors to wait on player proximity\n- added more options to control the repeat of actor talk lines",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Options",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Primitives",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "coverlet.collector",
+                  "Version": "8.0.1"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.2"
+                },
+                {
+                  "Key": "Microsoft.NET.Test.Sdk",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Serilog",
+                  "Version": "4.3.0"
+                },
+                {
+                  "Key": "Shouldly",
+                  "Version": "4.3.0"
+                },
+                {
+                  "Key": "xunit.runner.visualstudio",
+                  "Version": "3.1.5"
+                },
+                {
+                  "Key": "xunit.v3",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "DiffEngine",
+                  "Version": "11.3.0"
+                },
+                {
+                  "Key": "EmptyFiles",
+                  "Version": "4.4.0"
+                },
+                {
+                  "Key": "Microsoft.ApplicationInsights",
+                  "Version": "2.23.0"
+                },
+                {
+                  "Key": "Microsoft.Bcl.AsyncInterfaces",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "Microsoft.CodeCoverage",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Microsoft.Testing.Extensions.Telemetry",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.Testing.Extensions.TrxReport.Abstractions",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.Testing.Platform",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.Testing.Platform.MSBuild",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.TestPlatform.ObjectModel",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Microsoft.TestPlatform.TestHost",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Microsoft.Win32.Registry",
+                  "Version": "5.0.0"
+                },
+                {
+                  "Key": "Newtonsoft.Json",
+                  "Version": "13.0.3"
+                },
+                {
+                  "Key": "System.CodeDom",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "System.Management",
+                  "Version": "6.0.1"
+                },
+                {
+                  "Key": "xunit.analyzers",
+                  "Version": "1.27.0"
+                },
+                {
+                  "Key": "xunit.v3.assert",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.common",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.core.mtp-v1",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.extensibility.core",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.mtp-v1",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.runner.common",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.runner.inproc.console",
+                  "Version": "3.2.2"
                 }
               ],
               "Reviewer": "nathanctech",
@@ -381615,6 +381949,27 @@
       "Version": "1.6.4",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-16T20:16:34.0932134Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "2e5f35e993d5a4679584fc108e6f248ca5b1aab7",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-18T23:00:40.4078256Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/Elypha/Miosuke.git",
+      "Version": "afa71acae744f4899cb31d9a9e6b0611a488c195",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-18T23:00:58.6494634Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/wolfcomp/MonsterDex.git",
+      "Version": "14dcde543211c50db9420b43f8a374423b943da9",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-18T23:01:26.5401504Z"
     }
   ]
 }
