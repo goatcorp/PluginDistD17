@@ -108954,9 +108954,9 @@
           }
         },
         "DailyDuty": {
-          "BuiltCommit": "e5876803269271998f601236775337d20168d280",
-          "TimeBuilt": "2026-12-18T23:00:40.2905712+00:00",
-          "EffectiveVersion": "6.1.1.10",
+          "BuiltCommit": "5547f442d89c970f1992870d13fb856ef3597f9b",
+          "TimeBuilt": "2026-12-19T22:28:49.2075964+00:00",
+          "EffectiveVersion": "6.1.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "5.2.0.0": {
@@ -110914,6 +110914,26 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "2e5f35e993d5a4679584fc108e6f248ca5b1aab7"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.2.0": {
+              "TimeReleased": "2026-12-19T22:28:49.2076358+00:00",
+              "Changelog": "Fix todopanel\u0027s collision not updating when module state changes.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "821f83df4b8f3abff6e0a05e130135b941e2009e"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -208851,9 +208871,9 @@
           }
         },
         "MonsterLootHunter": {
-          "BuiltCommit": "1e603afc0c60d12c401eb6b7b360623dee766ebc",
-          "TimeBuilt": "2026-05-10T21:49:26.8712495+00:00",
-          "EffectiveVersion": "1.6.24.7",
+          "BuiltCommit": "d2efb19b4a18d143bfcccf35aead58bba8e926e8",
+          "TimeBuilt": "2026-12-19T22:29:14.6623101+00:00",
+          "EffectiveVersion": "1.6.25.7",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.4.0": {
@@ -209237,6 +209257,34 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "danielbrenom"
+            },
+            "1.6.25.7": {
+              "TimeReleased": "2026-12-19T22:29:14.6623114+00:00",
+              "Changelog": "- Fixes on loot information parsing\n ",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Fizzler.Systems.HtmlAgilityPack",
+                  "Version": "1.2.1"
+                },
+                {
+                  "Key": "HtmlAgilityPack",
+                  "Version": "1.12.4"
+                },
+                {
+                  "Key": "Fizzler",
+                  "Version": "1.2.0"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "danielbrenom"
             }
           }
@@ -223509,9 +223557,9 @@
           }
         },
         "TidyChat": {
-          "BuiltCommit": "653e3866e6d9ef47e25683c01d295f8638dce922",
-          "TimeBuilt": "2026-12-12T05:08:26.113912+00:00",
-          "EffectiveVersion": "3.3.0.1",
+          "BuiltCommit": "9ac92c67098b8eecc8c9cbe9b8b6d5e700dcbc71",
+          "TimeBuilt": "2026-12-19T22:29:07.0359181+00:00",
+          "EffectiveVersion": "3.3.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.2.2.0": {
@@ -224488,6 +224536,30 @@
               "TimeReleased": "2026-12-12T05:08:26.1139134+00:00",
               "Changelog": "### Bug fixes\n- Other players\u0027 level-ups now follow \u0022Other players\u0027 level-ups\u0022 instead of your own level-up option.\n- \u0022No longer away from keyboard\u0022 now follows \u0022Online status changes\u0022, like going AFK.\n- Lines that slipped past their option since 3.3.0 follow it again, including Party Finder recruitment, learning emotes and role actions, trial synthesis, spearfishing, countdowns, PvP triumph timers, deep dungeon senses and market sales.\n- Pets and chocobos leaving the battlefield are hidden again.\n- Collectability lines only follow \u0022Collectable gathering actions\u0022, and quest item counts only follow \u0022Quest items you obtain\u0022, so unticking either one now works.\n\n### Changes\n- Some lines that showed with no way to turn them off now have an option:\n  - \u0022Asking price updated\u0022 is under \u0022Market selling status\u0022.\n  - Retainer gear reward lines are under \u0022Completed ventures\u0022.\n  - Levequest \u0022initiated\u0022 lines are under \u0022Levequest objectives\u0022.\n  - New traits are under \u0022New actions and emotes learned\u0022.\n  - Deep dungeon enchantments are under \u0022Pomander effects\u0022.",
               "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.5"
+                },
+                {
+                  "Key": "Meziantou.Analyzer",
+                  "Version": "3.0.342"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Kagekazu"
+            },
+            "3.3.1.0": {
+              "TimeReleased": "2026-12-19T22:29:07.0359195+00:00",
+              "Changelog": "**New**\n- New settings window: every topic is in one list, and clicking one opens it right there. Each topic shows how many of its messages are visible.\n- New charcoal and red look, matching the plugin\u0027s icon. Prefer your own colours? Turn on \u0022Use Dalamud theme\u0022 under Look and rewrites.\n- New option \u0022Retainer gear and rewards\u0022 (under Retainers and market): hides \u0022Your retainer\u0027s gear was sufficient to earn a greater reward!\u0022 and the hint about better gear. These lines show by default.\n\n**Changes**\n- Options are now switches instead of checkboxes. On always means the message shows in your chat.\n- The Overview page is gone. The language setting is now at the top of Look and rewrites.\n- Quests and Exploration are now separate topics.\n- If you had \u0022Ventures completed\u0022 turned off, the retainer gear messages will show again until you turn off their new option too.\n\n**Bug fixes**\n- The settings window can be made smaller again when you use a larger UI scale.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/Kagekazu/Genesis",
+                  "Version": "9c66c45a2588783cd96d0624db9671561579802e"
+                },
                 {
                   "Key": "DalamudPackager",
                   "Version": "15.0.0"
@@ -279516,9 +279588,9 @@
           }
         },
         "AcrylicXIV": {
-          "BuiltCommit": "62d38ff8df810d52b8ee441c376a149172914238",
-          "TimeBuilt": "2026-08-24T19:42:10.1351573+00:00",
-          "EffectiveVersion": "0.1.0.0",
+          "BuiltCommit": "fd7c23fb56a84790ad4fdd649c36504d591c9497",
+          "TimeBuilt": "2026-12-19T22:28:56.9064899+00:00",
+          "EffectiveVersion": "0.1.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.0.0.3": {
@@ -279540,6 +279612,22 @@
             "0.1.0.0": {
               "TimeReleased": "2026-08-24T19:42:10.1352181+00:00",
               "Changelog": "- Add an option to exclude the current target\u0027s nameplate, HP bar, and cursor from the effect.\n- Add an option to disable the effect during native UI fades, with an adjustable smooth recovery.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MapleRecall"
+            },
+            "0.1.1.0": {
+              "TimeReleased": "2026-12-19T22:28:56.9064909+00:00",
+              "Changelog": "- Fixed compatibility with ReShade / REST and Gaolbreak\n- Improved nameplate and target cursor exclusion so overlapping windows still blur properly\n- Added an option to exclude floating text",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -338407,9 +338495,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "a79bbeabd2881a33193cd198ad3bc971b52ffd01",
-          "TimeBuilt": "2026-12-18T23:02:08.126293+00:00",
-          "EffectiveVersion": "1.4.6.9",
+          "BuiltCommit": "0677fe06c9e3e51d5b2dbbdd57644199bc3cc636",
+          "TimeBuilt": "2026-12-19T22:29:32.6434972+00:00",
+          "EffectiveVersion": "1.4.6.12",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.8": {
@@ -339527,6 +339615,42 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "2e5f35e993d5a4679584fc108e6f248ca5b1aab7"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.6.12": {
+              "TimeReleased": "2026-12-19T22:29:32.6434986+00:00",
+              "Changelog": "Probably the last testing update before these features are moved to stable.\n\nReworked how filtering modificiations works, it\u0027s now two combo boxes, and the category combo box has a few more categories now!\n\nAdded a indicator to modification names when the modification hasn\u0027t been seen before. Viewing a modification information for a half second dismisses the seen indictor. You can reset the seen indicator using \u0060/plus clearseen\u0060\n\nNew feature \u0022DoT Helper\u0022 shows indicators on skills that apply DoTs, to indicate time remaining before you need to reapply the DoT. (Note: This system dynamically learns which skills apply DoTs so it should be self-updating).\n",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "c0ca3cf44fa6ce03508f91da2ea9cad75af559af"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -381994,6 +382118,27 @@
       "Version": "14dcde543211c50db9420b43f8a374423b943da9",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-18T23:01:26.5401504Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "821f83df4b8f3abff6e0a05e130135b941e2009e",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-19T22:28:49.3122535Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/Kagekazu/Genesis",
+      "Version": "9c66c45a2588783cd96d0624db9671561579802e",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-19T22:29:07.1498403Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "c0ca3cf44fa6ce03508f91da2ea9cad75af559af",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-19T22:29:32.6921742Z"
     }
   ]
 }
