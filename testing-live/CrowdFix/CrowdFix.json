@@ -1,0 +1,24 @@
+{
+  "Author": "SheepGoMeh",
+  "Name": "CrowdFix",
+  "InternalName": "CrowdFix",
+  "AssemblyVersion": "0.1.7.0",
+  "Description": "Cuts per-frame engine overhead that causes stutter and low FPS, most noticeable in crowded areas.\nSpreads culling, skeleton animation and job joins across worker threads, and cuts waits, wake-ups, syscalls and lock contention in the job system and graphics allocator.\nSkips work nothing uses: idle GPU resource notifiers, repeated pose syncs, hidden minions' follow AI and hidden hotbar slots.\nAdds frame pacing modes for the 1/2 and 1/4 refresh rate limits on VRR and fixed refresh displays.\nEach fix can be toggled via /crowdfix\nIcon made with AI tools.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/SheepGoMeh/CrowdFix",
+  "Tags": [
+    "Performance",
+    "FPS",
+    "Stutter",
+    "Crowd"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Smoother frame times by cutting engine overhead.",
+  "AcceptsFeedback": true,
+  "_isDip17Plugin": true,
+  "_Dip17Channel": "testing-live"
+}

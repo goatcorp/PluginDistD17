@@ -354733,6 +354733,30 @@
               "Submitter": "pearstopher"
             }
           }
+        },
+        "CrowdFix": {
+          "BuiltCommit": "2900bee42076a535985437eb282cc3f5283b1891",
+          "TimeBuilt": "2026-12-20T19:44:53.0391498+00:00",
+          "EffectiveVersion": "0.1.7.0",
+          "MinimumVersion": null,
+          "Changelogs": {
+            "0.1.7.0": {
+              "TimeReleased": "2026-12-20T19:44:53.0391926+00:00",
+              "Changelog": "Initial release",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "SheepGoMeh"
+            }
+          }
         }
       }
     },
