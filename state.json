@@ -16275,9 +16275,9 @@
           }
         },
         "Honorific": {
-          "BuiltCommit": "3d4676e9c38205125df8b2e24845d0b08f39c943",
-          "TimeBuilt": "2026-10-01T16:42:14.3890465+00:00",
-          "EffectiveVersion": "1.7.5.1",
+          "BuiltCommit": "963306a9acbf4c3d11f225276daef1514589c8bb",
+          "TimeBuilt": "2026-12-20T19:24:48.5688613+00:00",
+          "EffectiveVersion": "1.7.5.2",
           "MinimumVersion": null,
           "Changelogs": {
             "1.5.0.3": {
@@ -16579,6 +16579,22 @@
             "1.7.5.1": {
               "TimeReleased": "2026-10-01T16:42:14.3890792+00:00",
               "Changelog": null,
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Caraxi"
+            },
+            "1.7.5.2": {
+              "TimeReleased": "2026-12-20T19:24:48.5688628+00:00",
+              "Changelog": "- Ensure the \u0027Default Title\u0027 is valid\n- Fix input not allowing unicode characters in some circumstances\n- Attempt to fix game crashing when multiple plugins are adding extra data to the nameplate",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -181398,9 +181414,9 @@
           }
         },
         "TextToTalk": {
-          "BuiltCommit": "5b337b0e54be08446f5751fa226dc72d507d4e3b",
-          "TimeBuilt": "2026-11-28T05:02:31.5155817+00:00",
-          "EffectiveVersion": "1.40.10.0",
+          "BuiltCommit": "c20fd6a09f0d309c02ffd5b3274e2c0802e920f4",
+          "TimeBuilt": "2026-12-20T19:24:29.5988965+00:00",
+          "EffectiveVersion": "1.41.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.16.1.0": {
@@ -201144,6 +201160,518 @@
               ],
               "Reviewer": "nathanctech",
               "Submitter": "karashiiro"
+            },
+            "1.41.0.0": {
+              "TimeReleased": "2026-12-20T19:24:29.5988983+00:00",
+              "Changelog": "- **General**: Normalize NPC chat messages internally to match dialogue boxes (thanks \u0060@barrcodes\u0060!).\n- **General (Dev)**: Publish IPC messages for TTS events (thanks \u0060@marzent\u0060!).\n",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/karashiiro/websocket-sharp",
+                  "Version": "ae08824e3edc34fb61418fb17ae6c725a33e97e1"
+                },
+                {
+                  "Key": "AdysTech.CredentialManager",
+                  "Version": "2.6.0"
+                },
+                {
+                  "Key": "AWSSDK.Polly",
+                  "Version": "3.7.401.37"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Google.Cloud.TextToSpeech.V1",
+                  "Version": "3.9.0"
+                },
+                {
+                  "Key": "KokoroSharp.CPU",
+                  "Version": "0.6.1"
+                },
+                {
+                  "Key": "Microsoft.CognitiveServices.Speech",
+                  "Version": "1.41.1"
+                },
+                {
+                  "Key": "Microsoft.Win32.Registry",
+                  "Version": "4.3.0"
+                },
+                {
+                  "Key": "NAudio",
+                  "Version": "2.2.1"
+                },
+                {
+                  "Key": "R3",
+                  "Version": "1.2.9"
+                },
+                {
+                  "Key": "Riok.Mapperly",
+                  "Version": "4.1.0"
+                },
+                {
+                  "Key": "Standart.Hash.xxHash",
+                  "Version": "4.0.5"
+                },
+                {
+                  "Key": "System.Diagnostics.DiagnosticSource",
+                  "Version": "4.3.0"
+                },
+                {
+                  "Key": "System.Drawing.Common",
+                  "Version": "10.0.0"
+                },
+                {
+                  "Key": "System.Memory",
+                  "Version": "4.5.5"
+                },
+                {
+                  "Key": "System.Runtime.CompilerServices.Unsafe",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "System.Speech",
+                  "Version": "10.0.0"
+                },
+                {
+                  "Key": "AWSSDK.Core",
+                  "Version": "3.7.400.48"
+                },
+                {
+                  "Key": "Google.Api.CommonProtos",
+                  "Version": "2.16.0"
+                },
+                {
+                  "Key": "Google.Api.Gax",
+                  "Version": "4.9.0"
+                },
+                {
+                  "Key": "Google.Api.Gax.Grpc",
+                  "Version": "4.9.0"
+                },
+                {
+                  "Key": "Google.Apis",
+                  "Version": "1.68.0"
+                },
+                {
+                  "Key": "Google.Apis.Auth",
+                  "Version": "1.68.0"
+                },
+                {
+                  "Key": "Google.Apis.Core",
+                  "Version": "1.68.0"
+                },
+                {
+                  "Key": "Google.LongRunning",
+                  "Version": "3.3.0"
+                },
+                {
+                  "Key": "Google.Protobuf",
+                  "Version": "3.28.2"
+                },
+                {
+                  "Key": "Grpc.Auth",
+                  "Version": "2.66.0"
+                },
+                {
+                  "Key": "Grpc.Core.Api",
+                  "Version": "2.66.0"
+                },
+                {
+                  "Key": "Grpc.Net.Client",
+                  "Version": "2.66.0"
+                },
+                {
+                  "Key": "Grpc.Net.Common",
+                  "Version": "2.66.0"
+                },
+                {
+                  "Key": "KokoroSharp",
+                  "Version": "0.6.1"
+                },
+                {
+                  "Key": "LiteDB",
+                  "Version": "5.0.20"
+                },
+                {
+                  "Key": "Microsoft.Bcl.AsyncInterfaces",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Abstractions",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "Microsoft.ML.OnnxRuntime",
+                  "Version": "1.22.0"
+                },
+                {
+                  "Key": "Microsoft.ML.OnnxRuntime.Managed",
+                  "Version": "1.22.0"
+                },
+                {
+                  "Key": "Microsoft.NETCore.Platforms",
+                  "Version": "1.1.0"
+                },
+                {
+                  "Key": "Microsoft.Win32.SystemEvents",
+                  "Version": "10.0.0"
+                },
+                {
+                  "Key": "NAudio.Asio",
+                  "Version": "2.2.1"
+                },
+                {
+                  "Key": "NAudio.Core",
+                  "Version": "2.2.1"
+                },
+                {
+                  "Key": "NAudio.Midi",
+                  "Version": "2.2.1"
+                },
+                {
+                  "Key": "NAudio.Wasapi",
+                  "Version": "2.2.1"
+                },
+                {
+                  "Key": "NAudio.WinMM",
+                  "Version": "2.2.1"
+                },
+                {
+                  "Key": "Newtonsoft.Json",
+                  "Version": "13.0.3"
+                },
+                {
+                  "Key": "NumSharp",
+                  "Version": "0.30.0"
+                },
+                {
+                  "Key": "OpenTK.Audio.OpenAL",
+                  "Version": "5.0.0-pre.13"
+                },
+                {
+                  "Key": "OpenTK.Core",
+                  "Version": "5.0.0-pre.13"
+                },
+                {
+                  "Key": "OpenTK.Mathematics",
+                  "Version": "5.0.0-pre.13"
+                },
+                {
+                  "Key": "System.CodeDom",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Management",
+                  "Version": "7.0.2"
+                },
+                {
+                  "Key": "System.Numerics.Tensors",
+                  "Version": "9.0.5"
+                },
+                {
+                  "Key": "YamlDotNet",
+                  "Version": "15.3.0"
+                },
+                {
+                  "Key": "coverlet.collector",
+                  "Version": "6.0.2"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.CSharp.SourceGenerators.Testing.XUnit",
+                  "Version": "1.1.1"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.CSharp.Workspaces",
+                  "Version": "4.9.2"
+                },
+                {
+                  "Key": "Microsoft.NET.Test.Sdk",
+                  "Version": "17.8.0"
+                },
+                {
+                  "Key": "NuGet.Common",
+                  "Version": "5.11.7"
+                },
+                {
+                  "Key": "NuGet.Packaging",
+                  "Version": "5.11.7"
+                },
+                {
+                  "Key": "NuGet.Protocol",
+                  "Version": "5.11.7"
+                },
+                {
+                  "Key": "xunit",
+                  "Version": "2.4.2"
+                },
+                {
+                  "Key": "xunit.runner.visualstudio",
+                  "Version": "2.4.5"
+                },
+                {
+                  "Key": "DiffPlex",
+                  "Version": "1.5.0"
+                },
+                {
+                  "Key": "Humanizer.Core",
+                  "Version": "2.14.1"
+                },
+                {
+                  "Key": "IndexRange",
+                  "Version": "1.0.3"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Analyzer.Testing",
+                  "Version": "1.1.1"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Analyzers",
+                  "Version": "3.3.4"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Common",
+                  "Version": "4.9.2"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.CSharp",
+                  "Version": "4.9.2"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.CSharp.SourceGenerators.Testing",
+                  "Version": "1.1.1"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.SourceGenerators.Testing",
+                  "Version": "1.1.1"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Testing.Verifiers.XUnit",
+                  "Version": "1.1.1"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Workspaces.Common",
+                  "Version": "4.9.2"
+                },
+                {
+                  "Key": "Microsoft.CodeCoverage",
+                  "Version": "17.8.0"
+                },
+                {
+                  "Key": "Microsoft.TestPlatform.ObjectModel",
+                  "Version": "17.8.0"
+                },
+                {
+                  "Key": "Microsoft.TestPlatform.TestHost",
+                  "Version": "17.8.0"
+                },
+                {
+                  "Key": "Microsoft.VisualStudio.Composition",
+                  "Version": "16.1.8"
+                },
+                {
+                  "Key": "Microsoft.VisualStudio.Composition.NetFxAttributes",
+                  "Version": "16.1.8"
+                },
+                {
+                  "Key": "Microsoft.VisualStudio.Validation",
+                  "Version": "15.0.82"
+                },
+                {
+                  "Key": "NETStandard.Library",
+                  "Version": "1.6.1"
+                },
+                {
+                  "Key": "Newtonsoft.Json",
+                  "Version": "13.0.1"
+                },
+                {
+                  "Key": "NuGet.Configuration",
+                  "Version": "5.11.7"
+                },
+                {
+                  "Key": "NuGet.Frameworks",
+                  "Version": "6.5.0"
+                },
+                {
+                  "Key": "NuGet.Resolver",
+                  "Version": "5.6.0"
+                },
+                {
+                  "Key": "NuGet.Versioning",
+                  "Version": "5.11.7"
+                },
+                {
+                  "Key": "System.ComponentModel.Composition",
+                  "Version": "4.5.0"
+                },
+                {
+                  "Key": "System.Composition",
+                  "Version": "8.0.0"
+                },
+                {
+                  "Key": "System.Composition.AttributedModel",
+                  "Version": "8.0.0"
+                },
+                {
+                  "Key": "System.Composition.Convention",
+                  "Version": "8.0.0"
+                },
+                {
+                  "Key": "System.Composition.Hosting",
+                  "Version": "8.0.0"
+                },
+                {
+                  "Key": "System.Composition.Runtime",
+                  "Version": "8.0.0"
+                },
+                {
+                  "Key": "System.Composition.TypedParts",
+                  "Version": "8.0.0"
+                },
+                {
+                  "Key": "System.Security.Cryptography.Pkcs",
+                  "Version": "5.0.0"
+                },
+                {
+                  "Key": "System.Security.Cryptography.ProtectedData",
+                  "Version": "4.4.0"
+                },
+                {
+                  "Key": "System.Security.Permissions",
+                  "Version": "4.5.0"
+                },
+                {
+                  "Key": "xunit.abstractions",
+                  "Version": "2.0.3"
+                },
+                {
+                  "Key": "xunit.analyzers",
+                  "Version": "1.0.0"
+                },
+                {
+                  "Key": "xunit.assert",
+                  "Version": "2.4.2"
+                },
+                {
+                  "Key": "xunit.core",
+                  "Version": "2.4.2"
+                },
+                {
+                  "Key": "xunit.extensibility.core",
+                  "Version": "2.4.2"
+                },
+                {
+                  "Key": "xunit.extensibility.execution",
+                  "Version": "2.4.2"
+                },
+                {
+                  "Key": "NETStandard.Library",
+                  "Version": "2.0.3"
+                },
+                {
+                  "Key": "System.Buffers",
+                  "Version": "4.5.1"
+                },
+                {
+                  "Key": "System.Collections.Immutable",
+                  "Version": "8.0.0"
+                },
+                {
+                  "Key": "System.Numerics.Vectors",
+                  "Version": "4.4.0"
+                },
+                {
+                  "Key": "System.Reflection.Metadata",
+                  "Version": "8.0.0"
+                },
+                {
+                  "Key": "System.Text.Encoding.CodePages",
+                  "Version": "8.0.0"
+                },
+                {
+                  "Key": "System.Threading.Tasks.Extensions",
+                  "Version": "4.5.4"
+                },
+                {
+                  "Key": "Microsoft.NET.Test.Sdk",
+                  "Version": "17.9.0"
+                },
+                {
+                  "Key": "System.Reflection.Metadata",
+                  "Version": "10.0.3"
+                },
+                {
+                  "Key": "xunit",
+                  "Version": "2.7.0"
+                },
+                {
+                  "Key": "xunit.runner.visualstudio",
+                  "Version": "2.5.7"
+                },
+                {
+                  "Key": "Microsoft.CodeCoverage",
+                  "Version": "17.9.0"
+                },
+                {
+                  "Key": "Microsoft.TestPlatform.ObjectModel",
+                  "Version": "17.9.0"
+                },
+                {
+                  "Key": "Microsoft.TestPlatform.TestHost",
+                  "Version": "17.9.0"
+                },
+                {
+                  "Key": "xunit.analyzers",
+                  "Version": "1.11.0"
+                },
+                {
+                  "Key": "xunit.assert",
+                  "Version": "2.7.0"
+                },
+                {
+                  "Key": "xunit.core",
+                  "Version": "2.7.0"
+                },
+                {
+                  "Key": "xunit.extensibility.core",
+                  "Version": "2.7.0"
+                },
+                {
+                  "Key": "xunit.extensibility.execution",
+                  "Version": "2.7.0"
+                },
+                {
+                  "Key": "Microsoft.Win32.Registry",
+                  "Version": "4.7.0"
+                },
+                {
+                  "Key": "Moq",
+                  "Version": "4.20.70"
+                },
+                {
+                  "Key": "System.Diagnostics.DiagnosticSource",
+                  "Version": "6.0.1"
+                },
+                {
+                  "Key": "Castle.Core",
+                  "Version": "5.1.1"
+                },
+                {
+                  "Key": "System.Diagnostics.EventLog",
+                  "Version": "6.0.0"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "karashiiro"
             }
           }
         },
@@ -208124,9 +208652,9 @@
           }
         },
         "PvpStats": {
-          "BuiltCommit": "fae03f5a95837edfd7e0b63d559e827f7497b973",
-          "TimeBuilt": "2026-11-24T07:48:48.1769509+00:00",
-          "EffectiveVersion": "2.7.1.1",
+          "BuiltCommit": "e60f80dd8ce2d80050a178c184f121eff2376e23",
+          "TimeBuilt": "2026-12-20T19:24:41.009809+00:00",
+          "EffectiveVersion": "2.7.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.2.3.2": {
@@ -208871,6 +209399,26 @@
             "2.7.1.1": {
               "TimeReleased": "2026-11-24T07:48:48.177027+00:00",
               "Changelog": "* Updated time filter options.\r\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LiteDB",
+                  "Version": "5.0.16"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "wrath16"
+            },
+            "2.7.2.0": {
+              "TimeReleased": "2026-12-20T19:24:41.00981+00:00",
+              "Changelog": "* Added MP and Guard status to Crystalline Conflict timeline knockout events.\r\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -279608,9 +280156,9 @@
           }
         },
         "AcrylicXIV": {
-          "BuiltCommit": "fd7c23fb56a84790ad4fdd649c36504d591c9497",
-          "TimeBuilt": "2026-12-19T22:28:56.9064899+00:00",
-          "EffectiveVersion": "0.1.1.0",
+          "BuiltCommit": "3a5ba1b5c15e1d182c8373ce0d2127982130e160",
+          "TimeBuilt": "2026-12-20T19:24:02.0847093+00:00",
+          "EffectiveVersion": "0.1.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.0.0.3": {
@@ -279648,6 +280196,22 @@
             "0.1.1.0": {
               "TimeReleased": "2026-12-19T22:28:56.9064909+00:00",
               "Changelog": "- Fixed compatibility with ReShade / REST and Gaolbreak\n- Improved nameplate and target cursor exclusion so overlapping windows still blur properly\n- Added an option to exclude floating text",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MapleRecall"
+            },
+            "0.1.2.0": {
+              "TimeReleased": "2026-12-20T19:24:02.0847599+00:00",
+              "Changelog": "- Fixed UI effect and Debug preview flashing when non-default gamma or color filtering is enabled\n- Added smooth effect fading when windows open and close",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -280960,9 +281524,9 @@
           }
         },
         "Gratis": {
-          "BuiltCommit": "4c5551518f7c2ee3d3e7ce7c9e82304261cc3881",
-          "TimeBuilt": "2026-11-29T00:53:52.5604104+00:00",
-          "EffectiveVersion": "0.1.3.0",
+          "BuiltCommit": "4e1a45cfd1941ec838923a44587e8e315ebc0679",
+          "TimeBuilt": "2026-12-20T19:25:02.6952717+00:00",
+          "EffectiveVersion": "0.1.4.3",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.3.0": {
@@ -280979,6 +281543,22 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "t3sco"
+            },
+            "0.1.4.3": {
+              "TimeReleased": "2026-12-20T19:25:02.6952732+00:00",
+              "Changelog": "Gratis 0.1.4.2\n\nNew\n- Gratis Aethernet with stop search, shortcuts and guided trips.\n- Copy flag links, customise more map colours and see quest elevation arrows.\n- Timed gathering spots list available items.\n\nImproved\n- Search keeps your selection and does less work while typing.\n- Compact cards keep the destination and fare readable.\n- Crowded maps use less memory and layered maps tint sooner.\n- The Quest Log does less work in the background.\n\nFixed\n- Terrain, markers and zoom stay aligned when changing maps.\n- The game\u0027s Aethernet map stays hidden when closing Gratis Aethernet.\n- Travel rejects changed fares, stale destinations and accidental presses.\n- Saved pins survive lower limits and failed flags preserve prior state.\n- Stacked party tooltips and same-name quest selection show the right entries.\n\nWant early Gratis updates? Testing builds get changes sooner and may have bugs or crashes. In /xlsettings \u2192 Experimental, enable Get plugin testing builds and save. In /xlplugins \u2192 Installed Plugins, right-click Gratis and select Receive plugin testing versions.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "t3sco"
             }
           }
@@ -338515,9 +339095,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "0677fe06c9e3e51d5b2dbbdd57644199bc3cc636",
-          "TimeBuilt": "2026-12-19T22:29:32.6434972+00:00",
-          "EffectiveVersion": "1.4.6.12",
+          "BuiltCommit": "a08ae4cf27127a9786f576d29e2ad8eb8884aefd",
+          "TimeBuilt": "2026-12-20T19:25:20.476024+00:00",
+          "EffectiveVersion": "1.4.6.16",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.8": {
@@ -339671,6 +340251,42 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "c0ca3cf44fa6ce03508f91da2ea9cad75af559af"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.6.16": {
+              "TimeReleased": "2026-12-20T19:25:20.4760251+00:00",
+              "Changelog": "New feature Bigger List Windows - makes various windows with lists in them bigger, if you have any requests for windows that were not included let me know in the discord. Or post a request on the github.\n\nSome DoTHelper fixes. (Looking at you BRD)",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "821f83df4b8f3abff6e0a05e130135b941e2009e"
                 },
                 {
                   "Key": "DalamudPackager",
