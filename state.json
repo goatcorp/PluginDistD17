@@ -108954,9 +108954,9 @@
           }
         },
         "DailyDuty": {
-          "BuiltCommit": "5547f442d89c970f1992870d13fb856ef3597f9b",
-          "TimeBuilt": "2026-12-19T22:28:49.2075964+00:00",
-          "EffectiveVersion": "6.1.2.0",
+          "BuiltCommit": "e0a2d152830b538e7b4f53056e9fa3549495da43",
+          "TimeBuilt": "2026-12-20T01:48:14.7416366+00:00",
+          "EffectiveVersion": "6.1.2.2",
           "MinimumVersion": null,
           "Changelogs": {
             "5.2.0.0": {
@@ -110945,6 +110945,26 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.2.2": {
+              "TimeReleased": "2026-12-20T01:48:14.7416667+00:00",
+              "Changelog": "Fix Masked Carnivale not being marked complete *as you complete them*.\nAdded additional logging to alert when this breaks again.\n\nSpeaking to the NPC and selecting \u0022Enter the Masked Carnivale\u0022 resync\u0027s the module state.\n(This was working correctly, just noting it here for those that need it)",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "821f83df4b8f3abff6e0a05e130135b941e2009e"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
               "Submitter": "MidoriKami"
             }
           }
