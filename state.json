@@ -258348,9 +258348,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "17bddd82ca73e099f1a7af9b00c4ee13fa8a701c",
-          "TimeBuilt": "2026-10-26T23:05:40.0529445+00:00",
-          "EffectiveVersion": "1.4.5.13",
+          "BuiltCommit": "88bffca8ff1fffb9c25ece1f6f873be706e82c22",
+          "TimeBuilt": "2026-12-22T01:38:23.515944+00:00",
+          "EffectiveVersion": "1.4.7.3",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.6": {
@@ -265432,6 +265432,42 @@
               ],
               "Reviewer": "reiichi001",
               "Submitter": "MidoriKami"
+            },
+            "1.4.7.3": {
+              "TimeReleased": "2026-12-22T01:38:23.5159459+00:00",
+              "Changelog": "\u0022Upgrades everyone! Upgrades!\u0022 - Some dude idk.\n\nSignificant improvements to UI rendering library, ui interactions should be snappy and not result in any noticeable game stutters or pauses.\n\nRestructured the UI to be more user friendly with dropdowns instead of layered tab bars.\n\nAdded indicator to module names if they are new or haven\u0027t been seen before. The indicator goes away after viewing a modules information for more than a half second.\n(For existing users this indicator will appear on all modules that you don\u0027t have enabled)\n\nAdded a filter to the Status dropdown to show only \u0022Unseen\u0022 modules.\n\n## Bug Fixes\n\nBigger Config Windows - Fixed certain ui elements getting moved by mistake\n\nEnhanced Ward Navigation - Fixed bug that prevented the Next button from being clickable when actually walking through zonethinggies. (Who even walks these days)\n\nRaise Duty Portal Nameplates - Reworked main logic to have the raising properly apply to all shortcut and exit objects.\n\nForced Cutscene Sounds - Added option to disable master volume on title screen (basically when not logged in)\n\n## Enhancements\n\nBetter Select String - Now allows pressing Shift \u002B # to hotkey entries in indexes higher than 10.\n\nBetter Teleport Window - Now shows the selected aetheryte in the preview.\n\n## New Features\n\nAdded Better Retainer List - Adds numeric hotkeys next to retainer names to quick select them.\n\nAdded Market Undercut - A simplified more basic version of PennyPincher, after viewing historical listings, will automatically insert 1 gill less into the sell window numeric input. This will undercut HQ with HQ and NQ with NQ, this feature is not configurable nor will it be. If you need more advanced options use PennyPincher.\n\nAdded DoTHelper - Helps you keep track of your skills that apply dots but showing a countdown indicator showing how long your dot has remaining on the target. This system automatically learns which skills apply dots and will adapt automatically in evercold.\n\nAdded Bigger List Windows - Makes various windows that have lists in them bigger with a configurable additional height.\n\n",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "57d93a0cb90456517bd11a44b16ab967eba25f15"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
             }
           }
         },
@@ -271416,9 +271452,9 @@
           }
         },
         "LootView": {
-          "BuiltCommit": "35cadb47a17c5fd2a2c4bf3bebe729d0e04456f4",
-          "TimeBuilt": "2026-12-17T00:10:42.6633121+00:00",
-          "EffectiveVersion": "1.6.8.0",
+          "BuiltCommit": "74e27ca5f1e2a1ddaaa51c830022cdd06642a865",
+          "TimeBuilt": "2026-12-22T01:38:31.971715+00:00",
+          "EffectiveVersion": "1.6.9.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.3.1.0": {
@@ -271656,6 +271692,22 @@
             "1.6.8.0": {
               "TimeReleased": "2026-12-17T00:10:42.6633519+00:00",
               "Changelog": "# Version 1.6.8\n\n- Unique items you already have: when the game offers you a Unique item that is already in your inventory, armoury chest or equipped gear, the roll window now shows a Unique badge and a warning, and greys out Need and Greed, which the game would reject. Pass still works.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "GitHixy"
+            },
+            "1.6.9.0": {
+              "TimeReleased": "2026-12-22T01:38:31.9717164+00:00",
+              "Changelog": "# Version 1.6.9\n\n- Close the roll window when you\u0027re done (optional, Settings -\u003E Tracking): once you\u0027ve chosen Need, Greed or Pass on every open item, the roll window closes instead of waiting for everyone else, and opens again for the next drop.\n- With it on, choose whether the window comes back briefly to show who got each item, or stays closed until the next drop.\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -281612,14 +281664,30 @@
           }
         },
         "FateLimit": {
-          "BuiltCommit": "0406d04243c20382323f979734a5907a2e273ea8",
-          "TimeBuilt": "2026-12-16T20:15:55.524072+00:00",
-          "EffectiveVersion": "0.3.0.0",
+          "BuiltCommit": "37f719c2c0ebf000db3b6cc5df335a0dcac68816",
+          "TimeBuilt": "2026-12-22T01:38:08.263719+00:00",
+          "EffectiveVersion": "0.3.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.3.0.0": {
               "TimeReleased": "2026-12-16T20:15:55.5240748+00:00",
               "Changelog": "# Version 0.3.0 (now in Stable)\n\nFateLimit moves from Testing to Stable. What it does:\n\n- Draws the border of FATE areas in the world, in five styles: Aether ring, Barrier wall, Marching dashes, Crystal runes and FATE ember.\n- Shows borders always, or only when you get close to the edge of the FATE you\u0027re in.\n- Warns you as you near the edge: warning colour, an on-screen banner with the distance left and a marker on the closest point of the border.\n- Borders follow the ground, fade where terrain blocks your line of sight, and stay behind the game\u0027s windows and your own character.\n- Colour, thickness, height, spacing, glow and animation for every style, with a live preview. Open the settings with /fatelimit (or /fl); /fatelimit test places a practice FATE around you.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "GitHixy"
+            },
+            "0.3.1.0": {
+              "TimeReleased": "2026-12-22T01:38:08.2637539+00:00",
+              "Changelog": "# Version 0.3.1\n\n- Fixed: with Hide behind game UI on, panels that other plugins place on screen (such as DailyDuty\u0027s todo list and timers) no longer hide the border across a large area between them. The border now only stays behind each panel.\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -313123,9 +313191,9 @@
           }
         },
         "NoTankYou": {
-          "BuiltCommit": "d7ea427eee7d7d4f6a9aa60ca8eaf53bc948d7a3",
-          "TimeBuilt": "2026-07-09T04:28:40.3827824+00:00",
-          "EffectiveVersion": "7.4.4.2",
+          "BuiltCommit": "b3a747cf944640277de94f7f9e1953627cb161c2",
+          "TimeBuilt": "2026-12-22T01:38:47.4203479+00:00",
+          "EffectiveVersion": "7.4.5.4",
           "MinimumVersion": null,
           "Changelogs": {
             "7.2.2.1": {
@@ -313598,6 +313666,30 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "MidoriKami"
+            },
+            "7.4.5.4": {
+              "TimeReleased": "2026-12-22T01:38:47.4203493+00:00",
+              "Changelog": "Minor ui rework, improves performance, minor changes to banner overlay.\n\nUpdates NoTankYou to utilize new KamiToolKit features including native controller support.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "57d93a0cb90456517bd11a44b16ab967eba25f15"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "SixLabors.ImageSharp",
+                  "Version": "3.1.12"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
             }
           }
@@ -382799,6 +382891,13 @@
       "Version": "c0ca3cf44fa6ce03508f91da2ea9cad75af559af",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-19T22:29:32.6921742Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "57d93a0cb90456517bd11a44b16ab967eba25f15",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-22T01:38:23.5773311Z"
     }
   ]
 }
