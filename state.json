@@ -13252,9 +13252,9 @@
           }
         },
         "NoTankYou": {
-          "BuiltCommit": "52a052c1d1bf758d5c64eec13df7a5a5281eae85",
-          "TimeBuilt": "2026-08-22T17:18:25.2435662+00:00",
-          "EffectiveVersion": "7.4.4.7",
+          "BuiltCommit": "fd6b403cf68edb6f5319a69171fb794b76335c7e",
+          "TimeBuilt": "2026-12-23T14:24:50.2240458+00:00",
+          "EffectiveVersion": "7.4.5.5",
           "MinimumVersion": null,
           "Changelogs": {
             "7.1.0.2": {
@@ -14648,6 +14648,30 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "0e1695ca74013cef639f6b941fc436e673c21f47"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "SixLabors.ImageSharp",
+                  "Version": "3.1.12"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "7.4.5.5": {
+              "TimeReleased": "2026-12-23T14:24:50.2240474+00:00",
+              "Changelog": "Reworked UI, updated UI toolkit. The game should no longer freeze for a quarter second when opening the config window (wooo upgrades!).\n\nBanner Overlay was tweaked slightly.\n\nNo functional changes.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "04544b14a23043f3ef47802018df937a790721ea"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -258864,9 +258888,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "88bffca8ff1fffb9c25ece1f6f873be706e82c22",
-          "TimeBuilt": "2026-12-22T01:38:23.515944+00:00",
-          "EffectiveVersion": "1.4.7.3",
+          "BuiltCommit": "820c2bcaf617d3beb5031ea9ab7fa610080f8235",
+          "TimeBuilt": "2026-12-23T14:24:38.6748416+00:00",
+          "EffectiveVersion": "1.4.7.4",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.6": {
@@ -265956,6 +265980,42 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "57d93a0cb90456517bd11a44b16ab967eba25f15"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.7.4": {
+              "TimeReleased": "2026-12-23T14:24:38.6748659+00:00",
+              "Changelog": "Fix Overlay Addons hiding by mistake.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "04544b14a23043f3ef47802018df937a790721ea"
                 },
                 {
                   "Key": "DalamudPackager",
