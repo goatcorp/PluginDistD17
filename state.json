@@ -282354,6 +282354,70 @@
               "Submitter": "GitHixy"
             }
           }
+        },
+        "NiceTitle": {
+          "BuiltCommit": "dc9d26dc182444989c47d676a9d834a5e2759901",
+          "TimeBuilt": "2026-12-23T21:46:35.4210291+00:00",
+          "EffectiveVersion": "1.0.0.0",
+          "MinimumVersion": null,
+          "Changelogs": {
+            "1.0.0.0": {
+              "TimeReleased": "2026-12-23T21:46:35.4210703+00:00",
+              "Changelog": "Version 1.0.0.0:\n  - Titles on player nameplates colored by rarity: Rare, Epic, Legendary, Ultimate\n  - Animated rainbow for Ultimate titles\n  - Rarity from a baked FFXIV Collect snapshot, no network requests\n  - Per-rarity toggles with ownership share in settings\n  - Reduced nameplate flashing while titles animate\n",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/megurte/DalamudInjector.git",
+                  "Version": "73018b9f59583b4a8a9045e6d16bc98fecccd2f3"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Build",
+                  "Version": "18.0.2"
+                },
+                {
+                  "Key": "Microsoft.Build.Framework",
+                  "Version": "18.0.2"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.NET.StringTools",
+                  "Version": "18.0.2"
+                },
+                {
+                  "Key": "System.Configuration.ConfigurationManager",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Diagnostics.EventLog",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Reflection.MetadataLoadContext",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Security.Cryptography.ProtectedData",
+                  "Version": "9.0.6"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "megurte"
+            }
+          }
         }
       }
     },

@@ -1,0 +1,25 @@
+{
+  "Author": "Megurt",
+  "Name": "Nice Title",
+  "InternalName": "NiceTitle",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "Colors titles on player nameplates by rarity.\n\nTiers: Common, Rare, Epic, Legendary, Ultimate. Ultimate titles (owned by fewer than 1.2% of tracked players) shimmer in rainbow colors.\n\nRarity comes from a snapshot of FFXIV Collect ownership statistics baked into the plugin; the plugin makes no network requests. Only you see the colors.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/megurte/NiceTitle",
+  "Tags": [
+    "Nameplate",
+    "Title",
+    "Achievement",
+    "Cosmetic",
+    "UI"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Colors other players' titles by how rare they are, from common to a rainbow shimmer for the rarest.",
+  "AcceptsFeedback": true,
+  "_isDip17Plugin": true,
+  "_Dip17Channel": "stable"
+}
