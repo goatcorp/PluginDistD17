@@ -278776,9 +278776,9 @@
           }
         },
         "LapCatCounter": {
-          "BuiltCommit": "1e2e8f4322600ef987f50778d93dd930756c8179",
-          "TimeBuilt": "2026-12-08T15:38:25.1208966+00:00",
-          "EffectiveVersion": "1.1.2.0",
+          "BuiltCommit": "6b9ecc453c089ce1753e5562a4d91f41c0311a0e",
+          "TimeBuilt": "2026-12-23T16:09:47.8664834+00:00",
+          "EffectiveVersion": "1.1.3.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.1.0.0": {
@@ -278832,6 +278832,22 @@
             "1.1.2.0": {
               "TimeReleased": "2026-12-08T15:38:25.1208985+00:00",
               "Changelog": "v1.1.2.0 Added 10 more achievements. Added a link in main window for support discord.  Updated headers for the stat window to allow sorting by stat type.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "PinkKittyCatte"
+            },
+            "1.1.3.0": {
+              "TimeReleased": "2026-12-23T16:09:47.8665302+00:00",
+              "Changelog": "v1.1.3.0 Added opt-in leaderboard ranked by most time in laps. Various UI tweaks and cleanup.",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
