@@ -1,0 +1,28 @@
+{
+  "Author": "ViewtifulSlayer",
+  "Name": "FFXIV Talk Typewriter",
+  "InternalName": "TalkTypewriter",
+  "AssemblyVersion": "0.1.0.0",
+  "Description": "An FFXIV Dalamud plugin that replaces the default instant NPC dialogue reveal with a configurable per-character typewriter speed. Global speed slider plus per-NPC overrides, applied to the Talk addon in quest dialogue and cutscenes.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/ViewtifulSlayer/FFXIV-TalkTypewriter",
+  "Tags": [
+    "ffxiv",
+    "dalamud",
+    "talk",
+    "dialogue",
+    "text",
+    "speed",
+    "accessibility"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/ViewtifulSlayer/FFXIV-TalkTypewriter/main/Data/icon.png",
+  "Punchline": "Typewriter pacing for FFXIV NPC dialogue, as a Dalamud plugin.",
+  "AcceptsFeedback": true,
+  "_isDip17Plugin": true,
+  "_Dip17Channel": "testing-live"
+}

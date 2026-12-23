@@ -355485,6 +355485,30 @@
               "Submitter": "SheepGoMeh"
             }
           }
+        },
+        "TalkTypewriter": {
+          "BuiltCommit": "e2700e3cffdc6d0040746760de79c3c70971efed",
+          "TimeBuilt": "2026-12-23T21:22:23.3428151+00:00",
+          "EffectiveVersion": "0.1.0.0",
+          "MinimumVersion": null,
+          "Changelogs": {
+            "0.1.0.0": {
+              "TimeReleased": "2026-12-23T21:22:23.3428549+00:00",
+              "Changelog": "This is a plugin that displays **Talk** addon text at a configurable cps (characters per second) instead of the vanilla behavior. Displaying all text at once can make reading difficult and this was a solution to an accessibility problem that client doesn\u0027t offer natively.\r\n\r\nThe timing hook lives in **PreDraw** and writes through **AtkTextNode.SetText**. The unsafe usage exists in order to pass a null-terminated buffer to that native call. **Importantly**, it never advances dialogue and registers no input hooks of its own. It only reads the **Talk** node\u0027s text and input state and writes nothing outside of that revealed text. It has been tested on a variety of NPC dialogue and in cutscenes that use the standard Talk addon, and the /ttw commands have been confirmed working.\r\n\r\n**DeepSeek V4.1 Flash Fast** (Copilot level) wrote most the code under my creative direction, but I wanted to make sure that standards were properly followed. As such, in-game testing and probing was done manually by myself.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "ViewtifulSlayer"
+            }
+          }
         }
       }
     },
