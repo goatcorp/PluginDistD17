@@ -109466,9 +109466,9 @@
           }
         },
         "DailyDuty": {
-          "BuiltCommit": "e0a2d152830b538e7b4f53056e9fa3549495da43",
-          "TimeBuilt": "2026-12-20T01:48:14.7416366+00:00",
-          "EffectiveVersion": "6.1.2.2",
+          "BuiltCommit": "71f11678649d0adb1201a7b7294a61dc6a5810cb",
+          "TimeBuilt": "2026-12-23T14:15:00.8083197+00:00",
+          "EffectiveVersion": "6.1.2.5",
           "MinimumVersion": null,
           "Changelogs": {
             "5.2.0.0": {
@@ -111477,6 +111477,26 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.2.5": {
+              "TimeReleased": "2026-12-23T14:15:00.8083857+00:00",
+              "Changelog": "Fix Todo Panel when people use the \u0022wrong\u0022 _ToDoList orientation.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "04544b14a23043f3ef47802018df937a790721ea"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
             }
           }
@@ -383394,6 +383414,13 @@
       "Version": "57d93a0cb90456517bd11a44b16ab967eba25f15",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-22T01:38:23.5773311Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "04544b14a23043f3ef47802018df937a790721ea",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-23T14:15:00.9003218Z"
     }
   ]
 }
