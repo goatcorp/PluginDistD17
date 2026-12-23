@@ -268216,9 +268216,9 @@
           }
         },
         "Altoholic": {
-          "BuiltCommit": "66dc939e6a60e3cf97ef2f1c530a7c6ae001459f",
-          "TimeBuilt": "2026-12-10T18:29:57.8878896+00:00",
-          "EffectiveVersion": "1.17.2.0",
+          "BuiltCommit": "5579e60bb56322b8b5094f8084dab2e06274a7a3",
+          "TimeBuilt": "2026-12-23T14:44:14.6218112+00:00",
+          "EffectiveVersion": "1.17.3.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -271308,6 +271308,50 @@
             "1.17.2.0": {
               "TimeReleased": "2026-12-10T18:29:57.8878916+00:00",
               "Changelog": "- **Progress**: Add Starlight Celebration 2026 event and rewards\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "Dapper",
+                  "Version": "2.1.100"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.5"
+                },
+                {
+                  "Key": "Microsoft.Data.Sqlite.Core",
+                  "Version": "11.0.1"
+                },
+                {
+                  "Key": "SQLitePCLRaw.bundle_e_sqlite3",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLite",
+                  "Version": "3.53.4"
+                },
+                {
+                  "Key": "SQLitePCLRaw.config.e_sqlite3",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLitePCLRaw.core",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLitePCLRaw.provider.e_sqlite3",
+                  "Version": "3.0.5"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Sohtoren"
+            },
+            "1.17.3.0": {
+              "TimeReleased": "2026-12-23T14:44:14.6218507+00:00",
+              "Changelog": "- **Progress**: Add missing Starlight sled reward\u0022\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
