@@ -355063,9 +355063,9 @@
           }
         },
         "HitSpark": {
-          "BuiltCommit": "adc928d58b1fb72c76d087309fefaeb0e9a35755",
-          "TimeBuilt": "2026-12-16T20:16:53.1817498+00:00",
-          "EffectiveVersion": "0.9.0.0",
+          "BuiltCommit": "c0173da53086fb1fd9f4537d1c15ab436ca3747c",
+          "TimeBuilt": "2026-12-23T22:22:25.7567493+00:00",
+          "EffectiveVersion": "0.10.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.0": {
@@ -355255,6 +355255,30 @@
             "0.9.0.0": {
               "TimeReleased": "2026-12-16T20:16:53.1817513+00:00",
               "Changelog": "- Added: \u0022Fixed spot on screen\u0022 anchor (Motion tab). A category can appear at the same place on your screen, like the game\u0027s own buff and debuff text, instead of following a character. Set the spot with Screen X and Y; a marker shows it while you edit.\n- Added: Test in world can play only the kinds you pick. The filter button next to it has quick picks (crits and direct hits, damage over time, healing...) or a tick for every category.\n- Added: works with Gaolbreak. While it\u0027s loaded, numbers are drawn in an invisible window it can layer with the game\u0027s UI instead of ending up hidden under it. General, Draw layer to choose by hand.\n- Changed: sounds of actions split by Multi-hit now play when their numbers appear, so they stay in time with delayed hits. Choose the first hit, the last hit or every hit (Sounds, Multi-hit actions), with a separate choice for positionals.\n- Added: \u0022Positionals on top\u0022 (Sounds). A positional\u0027s sound can play together with the hit\u0027s own sound instead of replacing it.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "NAudio.Wasapi",
+                  "Version": "2.2.1"
+                },
+                {
+                  "Key": "NAudio.Core",
+                  "Version": "2.2.1"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "GitHixy"
+            },
+            "0.10.0.0": {
+              "TimeReleased": "2026-12-23T22:22:25.7567697+00:00",
+              "Changelog": "- Added: damage and healing over time can add up into one number that stays on the target and plays out when the ticks stop. In the preset editor, turn on Merge hits for that category, then \u0022Until the effect ends\u0022.\n- Added: a number coloured by a positional now also takes the outline colour and width of the positional\u0027s style. General, Positional outline turns it off.\n- Added: letter spacing for captions, separate from the number\u0027s.\n- Added: a caption left or right of the number can line up with its top, centre or bottom.\n- Improved: captions beside the number are centred on the digits themselves; with some fonts they sat too high.\n- Fixed: captions and text in the Interface font no longer blur at large sizes.\n- Fixed: blurry titles and values in HitSpark\u0027s own windows, like the cards in Diagnostics.\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
