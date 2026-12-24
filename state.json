@@ -258888,9 +258888,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "820c2bcaf617d3beb5031ea9ab7fa610080f8235",
-          "TimeBuilt": "2026-12-23T14:24:38.6748416+00:00",
-          "EffectiveVersion": "1.4.7.4",
+          "BuiltCommit": "7e65b8fb63e2a865a6684e3f9d786347272dbeb6",
+          "TimeBuilt": "2026-12-24T06:45:46.1575583+00:00",
+          "EffectiveVersion": "1.4.7.5",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.6": {
@@ -266043,6 +266043,42 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.7.5": {
+              "TimeReleased": "2026-12-24T06:45:46.1575853+00:00",
+              "Changelog": "Temporarily disable BetterUltimateRaidFinder, I broke it but don\u0027t have the time to fix it quite yet.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "d4a9a8409942261b9d016f593d8c0ad296a686fb"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nebel",
               "Submitter": "MidoriKami"
             }
           }
@@ -383685,6 +383721,13 @@
       "Version": "04544b14a23043f3ef47802018df937a790721ea",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-23T14:15:00.9003218Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "d4a9a8409942261b9d016f593d8c0ad296a686fb",
+      "ReviewedBy": "nebel",
+      "ReviewedAt": "2026-12-24T06:45:46.2489228Z"
     }
   ]
 }
