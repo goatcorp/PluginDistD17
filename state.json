@@ -355503,9 +355503,9 @@
           }
         },
         "Gratis": {
-          "BuiltCommit": "5ade49e869c6a40b6fba23b544378d6186ed4e19",
-          "TimeBuilt": "2026-12-16T20:16:45.3422316+00:00",
-          "EffectiveVersion": "0.1.4.1",
+          "BuiltCommit": "8d5e2bd2964f0bbe228ff26e08629fb0bdc8f0dd",
+          "TimeBuilt": "2026-12-24T04:03:12.909454+00:00",
+          "EffectiveVersion": "0.1.4.4",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.4.0": {
@@ -355527,6 +355527,22 @@
             "0.1.4.1": {
               "TimeReleased": "2026-12-16T20:16:45.3422331+00:00",
               "Changelog": "Gratis 0.1.4.1\n\nNew\n- Arrows show quest objectives well above or below you on the current map.\n- Timed gathering tooltips list available items.\n\nImproved\n- Search keeps your selection while browsing.\n- Compact travel cards keep the destination and exact fare readable.\n- Quest headings, FATE panels, and pin controls fit smaller maps.\n- Busy maps and long search lists use less memory.\n\nFixed\n- Terrain and zoom recover when you change zones, and parent map art scales with its markers.\n- The game\u0027s Aethernet map stays hidden when you close Gratis Aethernet.\n- Travel rejects stale destinations and changed fares.\n- Panning or holding a button through confirmation no longer starts an unintended trip.\n- Saved pins survive a lower pin limit, and rejected flags preserve prior state.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "t3sco"
+            },
+            "0.1.4.4": {
+              "TimeReleased": "2026-12-24T04:03:12.9094947+00:00",
+              "Changelog": "### New\n\n- Use a controller to browse and select stops in the gratis aethernet window.\n- Pin accepted quests to the top of the gratis quest log or move them to a dimmed hidden section. Choices are saved per character.\n- Open an accepted quest directly in the game\u2019s journal to change its duty list priority or visibility.\n\n### Improved\n\n- Click the visible region artwork on the world map to open its map. Dragging still pans the map.\n- Aethernet previews now respect the main map\u2019s marker size settings.\n\n### Fixed\n\n- Japanese names display correctly in modern hover cards instead of appearing as question marks.\n\nAI Contribution: Copilot level.",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
