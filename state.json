@@ -13252,9 +13252,9 @@
           }
         },
         "NoTankYou": {
-          "BuiltCommit": "fd6b403cf68edb6f5319a69171fb794b76335c7e",
-          "TimeBuilt": "2026-12-23T14:24:50.2240458+00:00",
-          "EffectiveVersion": "7.4.5.5",
+          "BuiltCommit": "9e67b211d171c24dc0def7e8c56eafb7dabd4db7",
+          "TimeBuilt": "2026-12-26T06:59:22.6598491+00:00",
+          "EffectiveVersion": "7.4.5.6",
           "MinimumVersion": null,
           "Changelogs": {
             "7.1.0.2": {
@@ -14672,6 +14672,30 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "04544b14a23043f3ef47802018df937a790721ea"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "SixLabors.ImageSharp",
+                  "Version": "3.1.12"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "7.4.5.6": {
+              "TimeReleased": "2026-12-26T06:59:22.6598507+00:00",
+              "Changelog": "Dalamud now has a shiny new overlay management service, this update switches NoTankYou to use that instead.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "3bc457d867c014bfb51df1111aeac1ea99811ee8"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -109490,9 +109514,9 @@
           }
         },
         "DailyDuty": {
-          "BuiltCommit": "71f11678649d0adb1201a7b7294a61dc6a5810cb",
-          "TimeBuilt": "2026-12-23T14:15:00.8083197+00:00",
-          "EffectiveVersion": "6.1.2.5",
+          "BuiltCommit": "bf09e69452e1ed8670dac634646ef72e8a2b124d",
+          "TimeBuilt": "2026-12-26T06:59:51.3024126+00:00",
+          "EffectiveVersion": "6.1.2.9",
           "MinimumVersion": null,
           "Changelogs": {
             "5.2.0.0": {
@@ -111510,6 +111534,26 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "04544b14a23043f3ef47802018df937a790721ea"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.2.9": {
+              "TimeReleased": "2026-12-26T06:59:51.3024141+00:00",
+              "Changelog": "Dalamud now has a shiny new overlay management service, this update switches DailyDuty to use that instead.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "3bc457d867c014bfb51df1111aeac1ea99811ee8"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -148469,9 +148513,9 @@
           }
         },
         "RepairMe": {
-          "BuiltCommit": "a54293385a4af1b6daf8f79a8cb1d4e223acc650",
-          "TimeBuilt": "2026-12-16T20:16:19.4904197+00:00",
-          "EffectiveVersion": "2.1.0.0",
+          "BuiltCommit": "5d65a19ddfd23ef45e7cb94cfb81bcb399059451",
+          "TimeBuilt": "2026-12-26T06:58:35.4283843+00:00",
+          "EffectiveVersion": "2.1.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.1.12": {
@@ -148597,6 +148641,22 @@
             "2.1.0.0": {
               "TimeReleased": "2026-12-16T20:16:19.4904213+00:00",
               "Changelog": "v2.1.0: new tabbed settings window; new alerts for repairable gear and empty equipment slots; server info bar (DTR) entries; alert/label scaling and per-alert sounds; spiritbond minimum item level filter; /repairme subcommands; percentages now round down; overlays hide during the idle camera and the bars draw in their own window; settings boxes and window follow Dalamud\u0027s font size; alert sounds no longer leak a window each; settings save once an edit finishes; position copy and undo fixed; job and off-hand detection follow the game data. Existing configurations are migrated.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "SamuraiKal"
+            },
+            "2.1.1.0": {
+              "TimeReleased": "2026-12-26T06:58:35.4284211+00:00",
+              "Changelog": "v2.1.1: Condition and spiritbond entries in the server info bar (DTR) start hidden on install or upgrade. Enable either entry in RepairMe or Dalamud. Both settings stay in sync, and your label preferences are preserved.",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -162609,9 +162669,9 @@
           }
         },
         "ChatTranslated": {
-          "BuiltCommit": "cfc78e1263ab4cd84f2efc5cfa766c7283705d54",
-          "TimeBuilt": "2026-10-31T23:54:02.0730839+00:00",
-          "EffectiveVersion": "3.6.1.4",
+          "BuiltCommit": "61cb7e0191521bd1a33c8e463047113c8e4d69f7",
+          "TimeBuilt": "2026-12-26T06:59:12.6498698+00:00",
+          "EffectiveVersion": "3.6.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.2.0.0": {
@@ -163679,6 +163739,30 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "kelvin124124"
+            },
+            "3.6.2.0": {
+              "TimeReleased": "2026-12-26T06:59:12.6498718+00:00",
+              "Changelog": "fix potato code\n- fixed a bug where GoogleTranslator2 fails to initialize\n- main window reverse translation targets detected input language instead of plugin ui language\n- refactor code\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "GTranslate",
+                  "Version": "2.3.0"
+                },
+                {
+                  "Key": "SearchPioneer.Lingua",
+                  "Version": "1.0.5"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "kelvin124124"
             }
           }
@@ -209192,9 +209276,9 @@
           }
         },
         "PvpStats": {
-          "BuiltCommit": "e60f80dd8ce2d80050a178c184f121eff2376e23",
-          "TimeBuilt": "2026-12-20T19:24:41.009809+00:00",
-          "EffectiveVersion": "2.7.2.0",
+          "BuiltCommit": "f250b71bfda0ecfcb4d450daf76e5ce3d91643a2",
+          "TimeBuilt": "2026-12-26T06:59:31.8780185+00:00",
+          "EffectiveVersion": "2.8.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.2.3.2": {
@@ -209959,6 +210043,26 @@
             "2.7.2.0": {
               "TimeReleased": "2026-12-20T19:24:41.00981+00:00",
               "Changelog": "* Added MP and Guard status to Crystalline Conflict timeline knockout events.\r\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LiteDB",
+                  "Version": "5.0.16"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "wrath16"
+            },
+            "2.8.0.0": {
+              "TimeReleased": "2026-12-26T06:59:31.8780202+00:00",
+              "Changelog": "* Adds total and effective shield tracking to Crystalline Conflict matches.\r\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -224665,9 +224769,9 @@
           }
         },
         "TidyChat": {
-          "BuiltCommit": "9ac92c67098b8eecc8c9cbe9b8b6d5e700dcbc71",
-          "TimeBuilt": "2026-12-19T22:29:07.0359181+00:00",
-          "EffectiveVersion": "3.3.1.0",
+          "BuiltCommit": "996f1d8afefa73c64d3973b4a559e681769b9c9d",
+          "TimeBuilt": "2026-12-26T06:59:41.0400893+00:00",
+          "EffectiveVersion": "3.3.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.2.2.0": {
@@ -225667,6 +225771,30 @@
                 {
                   "Key": "https://github.com/Kagekazu/Genesis",
                   "Version": "9c66c45a2588783cd96d0624db9671561579802e"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.5"
+                },
+                {
+                  "Key": "Meziantou.Analyzer",
+                  "Version": "3.0.342"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Kagekazu"
+            },
+            "3.3.2.0": {
+              "TimeReleased": "2026-12-26T06:59:41.040091+00:00",
+              "Changelog": "**New**\n- See your recent game messages at the top of the settings window. Hidden ones are crossed out. Click a message to see which option controls it and switch it on or off right there.\n- Is there no option for a message? Click it and choose \u0022Always show this line\u0022 or \u0022Always hide this line\u0022.\n- New option \u0022Occult Crescent silver and gold\u0022 (under Loot and obtained items): hides the Enlightenment silver and gold you receive. These lines show by default.\n\n**Changes**\n- New dark look with purple accents. Click the dots next to the search box to switch between it and your own Dalamud colors. If you already used your Dalamud colors, that stays the same.\n- \u0022PvP defeats and revivals\u0022 is now called \u0022Defeats and revivals\u0022, because it also controls the messages for enemies you defeat outside PvP.\n\nThe recent messages never include player chat and are not saved.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/Kagekazu/Genesis",
+                  "Version": "30458f45c055a47d691cc00323cd0b94cbff6ee7"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -258888,9 +259016,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "7e65b8fb63e2a865a6684e3f9d786347272dbeb6",
-          "TimeBuilt": "2026-12-24T06:45:46.1575583+00:00",
-          "EffectiveVersion": "1.4.7.5",
+          "BuiltCommit": "95bd310fc9632fc0449782cc7d593877f2c74866",
+          "TimeBuilt": "2026-12-26T06:58:58.0419181+00:00",
+          "EffectiveVersion": "1.4.7.6",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.6": {
@@ -266079,6 +266207,42 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.7.6": {
+              "TimeReleased": "2026-12-26T06:58:58.0419199+00:00",
+              "Changelog": "Dalamud now has a shiny new overlay management service, this update switches VanillaPlus to use that instead.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "3bc457d867c014bfb51df1111aeac1ea99811ee8"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
             }
           }
@@ -274712,9 +274876,9 @@
           }
         },
         "Facade": {
-          "BuiltCommit": "07291dd607d29cdebfcfba3ee84bccc48fe9fed2",
-          "TimeBuilt": "2026-10-14T22:13:43.254948+00:00",
-          "EffectiveVersion": "1.0.0.4",
+          "BuiltCommit": "25a0c74726c57e3bd5d02df0a19d4502aa59edb8",
+          "TimeBuilt": "2026-12-26T06:58:43.6874834+00:00",
+          "EffectiveVersion": "1.0.0.5",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -275232,6 +275396,134 @@
             "1.0.0.4": {
               "TimeReleased": "2026-10-14T22:13:43.2549497+00:00",
               "Changelog": "nofranz\nsorry, copy-pasted this around my plugins yesterday without noticing",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Hosting",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.Binder",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.CommandLine",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.FileExtensions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.Json",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.UserSecrets",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Diagnostics",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Diagnostics.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.FileProviders.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.FileProviders.Physical",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.FileSystemGlobbing",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Hosting.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Configuration",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Console",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Debug",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.EventLog",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.EventSource",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Options",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Options.ConfigurationExtensions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Primitives",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "System.Diagnostics.EventLog",
+                  "Version": "10.0.1"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "keifufu"
+            },
+            "1.0.0.5": {
+              "TimeReleased": "2026-12-26T06:58:43.6874853+00:00",
+              "Changelog": "nofranz",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -349167,9 +349459,9 @@
           }
         },
         "ARealmRepopulated": {
-          "BuiltCommit": "1a87676e1bc08c8a649e61fc6714e0b969b0e1be",
-          "TimeBuilt": "2026-12-18T23:01:49.3042301+00:00",
-          "EffectiveVersion": "0.1.18.0",
+          "BuiltCommit": "340aede827d99a3a25fe578f3e44ced91b149f1c",
+          "TimeBuilt": "2026-12-26T07:00:08.0906016+00:00",
+          "EffectiveVersion": "0.1.19.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.4.4": {
@@ -351551,6 +351843,174 @@
                 {
                   "Key": "xunit.v3.runner.inproc.console",
                   "Version": "3.2.2"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "NetStyx"
+            },
+            "0.1.19.0": {
+              "TimeReleased": "2026-12-26T07:00:08.0906033+00:00",
+              "Changelog": "## Functional Changes\n- Expanded the range of recognized formats when importing appearances.\n  - This is a tentative feature and will be reverted if maintainability poses challenging in the long run\n\n## Bugfixes\n- Added fallbacks for certain equipment which caused the actor to spawn invisible when not paired with the correct main/off-hand weapons.\n- The \u0022Import from file\u0022 dialog now correctly lists every file when \u0022.*\u0022 is selected.",
+              "UsedNeeds": [
+                {
+                  "Key": "coverlet.collector",
+                  "Version": "8.0.1"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.2"
+                },
+                {
+                  "Key": "Microsoft.NET.Test.Sdk",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Serilog",
+                  "Version": "4.3.0"
+                },
+                {
+                  "Key": "Shouldly",
+                  "Version": "4.3.0"
+                },
+                {
+                  "Key": "xunit.runner.visualstudio",
+                  "Version": "3.1.5"
+                },
+                {
+                  "Key": "xunit.v3",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DiffEngine",
+                  "Version": "11.3.0"
+                },
+                {
+                  "Key": "EmptyFiles",
+                  "Version": "4.4.0"
+                },
+                {
+                  "Key": "K4os.Compression.LZ4",
+                  "Version": "1.3.10"
+                },
+                {
+                  "Key": "K4os.Compression.LZ4.Legacy",
+                  "Version": "1.3.10"
+                },
+                {
+                  "Key": "Microsoft.ApplicationInsights",
+                  "Version": "2.23.0"
+                },
+                {
+                  "Key": "Microsoft.Bcl.AsyncInterfaces",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "Microsoft.CodeCoverage",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Options",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Primitives",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Testing.Extensions.Telemetry",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.Testing.Extensions.TrxReport.Abstractions",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.Testing.Platform",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.Testing.Platform.MSBuild",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.TestPlatform.ObjectModel",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Microsoft.TestPlatform.TestHost",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Microsoft.Win32.Registry",
+                  "Version": "5.0.0"
+                },
+                {
+                  "Key": "Newtonsoft.Json",
+                  "Version": "13.0.3"
+                },
+                {
+                  "Key": "System.CodeDom",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "System.Management",
+                  "Version": "6.0.1"
+                },
+                {
+                  "Key": "xunit.analyzers",
+                  "Version": "1.27.0"
+                },
+                {
+                  "Key": "xunit.v3.assert",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.common",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.core.mtp-v1",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.extensibility.core",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.mtp-v1",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.runner.common",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.runner.inproc.console",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
                 }
               ],
               "Reviewer": "nathanctech",
@@ -354663,14 +355123,30 @@
           }
         },
         "BardicMemory": {
-          "BuiltCommit": "68c30ca36bc7c9e7fd527d5bf5c00146b7c781fa",
-          "TimeBuilt": "2026-10-03T00:00:47.1665825+00:00",
-          "EffectiveVersion": "0.0.1.0",
+          "BuiltCommit": "a83373b7873912cc3c0a11f339acc32b165f8239",
+          "TimeBuilt": "2026-12-26T06:59:58.7552119+00:00",
+          "EffectiveVersion": "1.0.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.0.1.0": {
               "TimeReleased": "2026-10-03T00:00:47.1666136+00:00",
               "Changelog": "- Plays half a second of a random orchestrion track for you to name, worth six points.\n- Stretch the clip through 1, 2, 4, 8 and 15 seconds, dropping a point each time.\n- Filter the pool by orchestrion category or leave out tracks you have already solved.\n- Keeps a history of every round with totals, streaks and solve rate.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "OOFGamesss"
+            },
+            "1.0.0.0": {
+              "TimeReleased": "2026-12-26T06:59:58.7552133+00:00",
+              "Changelog": "- Plays half a second of a random orchestrion track for you to name, worth six points.\n- Stretch the clip through 1, 2, 4, 8 and 15 seconds, dropping a point each time.\n- Filter the pool by orchestrion category or leave out tracks you have already solved.\n- Keeps a history of every round with totals, streaks and solve rate.\n- Fixed map issues where incorrect tracks were mapped to the correct ones.",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -355539,9 +356015,9 @@
           }
         },
         "Gratis": {
-          "BuiltCommit": "8d5e2bd2964f0bbe228ff26e08629fb0bdc8f0dd",
-          "TimeBuilt": "2026-12-24T04:03:12.909454+00:00",
-          "EffectiveVersion": "0.1.4.4",
+          "BuiltCommit": "22f3e0191170192206cdc07c05694dcb20577be2",
+          "TimeBuilt": "2026-12-26T07:00:18.8671748+00:00",
+          "EffectiveVersion": "0.1.4.5",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.4.0": {
@@ -355579,6 +356055,22 @@
             "0.1.4.4": {
               "TimeReleased": "2026-12-24T04:03:12.9094947+00:00",
               "Changelog": "### New\n\n- Use a controller to browse and select stops in the gratis aethernet window.\n- Pin accepted quests to the top of the gratis quest log or move them to a dimmed hidden section. Choices are saved per character.\n- Open an accepted quest directly in the game\u2019s journal to change its duty list priority or visibility.\n\n### Improved\n\n- Click the visible region artwork on the world map to open its map. Dragging still pans the map.\n- Aethernet previews now respect the main map\u2019s marker size settings.\n\n### Fixed\n\n- Japanese names display correctly in modern hover cards instead of appearing as question marks.\n\nAI Contribution: Copilot level.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "t3sco"
+            },
+            "0.1.4.5": {
+              "TimeReleased": "2026-12-26T07:00:18.8671766+00:00",
+              "Changelog": "### New\nChoose a separate map marker colour for party members.\n\n### Improved\nAethernet icons resize as the map zooms.\nController hints sit beside the controls they explain.\n\n###Fixed\nGratis Aethernet now opens in all five outdoor housing districts, including subdivisions.\nThe map opens on the current stop, and clicking outside keeps the Gratis menu open.\nThe narrow controller view shows the travel confirmation prompt.\n\nThanks to Aphelionxg for the detailed testing, logs, and feedback across builds.",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -383728,6 +384220,34 @@
       "Version": "d4a9a8409942261b9d016f593d8c0ad296a686fb",
       "ReviewedBy": "nebel",
       "ReviewedAt": "2026-12-24T06:45:46.2489228Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "3bc457d867c014bfb51df1111aeac1ea99811ee8",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-26T06:58:58.1285654Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/Kagekazu/Genesis",
+      "Version": "30458f45c055a47d691cc00323cd0b94cbff6ee7",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-26T06:59:41.0679573Z"
+    },
+    {
+      "Type": 1,
+      "Key": "K4os.Compression.LZ4",
+      "Version": "1.3.10",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-26T07:00:08.1205628Z"
+    },
+    {
+      "Type": 1,
+      "Key": "K4os.Compression.LZ4.Legacy",
+      "Version": "1.3.10",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-26T07:00:08.1205634Z"
     }
   ]
 }
