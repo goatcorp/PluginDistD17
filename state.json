@@ -259016,9 +259016,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "95bd310fc9632fc0449782cc7d593877f2c74866",
-          "TimeBuilt": "2026-12-26T06:58:58.0419181+00:00",
-          "EffectiveVersion": "1.4.7.6",
+          "BuiltCommit": "9ce7ed3aa74d0c481f0148759914493e794a28b0",
+          "TimeBuilt": "2026-12-27T03:22:35.3039315+00:00",
+          "EffectiveVersion": "1.4.7.9",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.6": {
@@ -266244,6 +266244,42 @@
               ],
               "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
+            },
+            "1.4.7.9": {
+              "TimeReleased": "2026-12-27T03:22:35.3039334+00:00",
+              "Changelog": "Fix Currency Overlay using invalid layers when editing.\n\nFix Better Ultimate Raid Finder",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "3bc457d867c014bfb51df1111aeac1ea99811ee8"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
             }
           }
         },
@@ -268416,9 +268452,9 @@
           }
         },
         "Altoholic": {
-          "BuiltCommit": "5579e60bb56322b8b5094f8084dab2e06274a7a3",
-          "TimeBuilt": "2026-12-23T14:44:14.6218112+00:00",
-          "EffectiveVersion": "1.17.3.0",
+          "BuiltCommit": "c718fb94cef42d9f89b727f7c2a1e008d6aba7ff",
+          "TimeBuilt": "2026-12-27T03:22:19.8488742+00:00",
+          "EffectiveVersion": "1.18.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -271591,6 +271627,50 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "Sohtoren"
+            },
+            "1.18.0.0": {
+              "TimeReleased": "2026-12-27T03:22:19.8489098+00:00",
+              "Changelog": "- **Progress**: Add Heavensturn 2027\u0022\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "Dapper",
+                  "Version": "2.1.100"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.5"
+                },
+                {
+                  "Key": "Microsoft.Data.Sqlite.Core",
+                  "Version": "11.0.1"
+                },
+                {
+                  "Key": "SQLitePCLRaw.bundle_e_sqlite3",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLite",
+                  "Version": "3.53.4"
+                },
+                {
+                  "Key": "SQLitePCLRaw.config.e_sqlite3",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLitePCLRaw.core",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLitePCLRaw.provider.e_sqlite3",
+                  "Version": "3.0.5"
+                }
+              ],
+              "Reviewer": "nebel",
               "Submitter": "Sohtoren"
             }
           }
