@@ -109514,9 +109514,9 @@
           }
         },
         "DailyDuty": {
-          "BuiltCommit": "bf09e69452e1ed8670dac634646ef72e8a2b124d",
-          "TimeBuilt": "2026-12-26T06:59:51.3024126+00:00",
-          "EffectiveVersion": "6.1.2.9",
+          "BuiltCommit": "e1509e19375640e6488fb1daaed18961a05d0fa4",
+          "TimeBuilt": "2026-12-28T19:45:10.8204743+00:00",
+          "EffectiveVersion": "6.1.2.10",
           "MinimumVersion": null,
           "Changelogs": {
             "5.2.0.0": {
@@ -111550,6 +111550,26 @@
             "6.1.2.9": {
               "TimeReleased": "2026-12-26T06:59:51.3024141+00:00",
               "Changelog": "Dalamud now has a shiny new overlay management service, this update switches DailyDuty to use that instead.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "3bc457d867c014bfb51df1111aeac1ea99811ee8"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.2.10": {
+              "TimeReleased": "2026-12-28T19:45:10.8205165+00:00",
+              "Changelog": "Fix modules not evaluating their reset state before sending login message.\n\nResulting in modules that haven\u0027t been reset yet omitting their messages on login.",
               "UsedNeeds": [
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
@@ -209276,9 +209296,9 @@
           }
         },
         "PvpStats": {
-          "BuiltCommit": "f250b71bfda0ecfcb4d450daf76e5ce3d91643a2",
-          "TimeBuilt": "2026-12-26T06:59:31.8780185+00:00",
-          "EffectiveVersion": "2.8.0.0",
+          "BuiltCommit": "56e06a2b449f839b19bbb10629a3111a906671b7",
+          "TimeBuilt": "2026-12-28T19:45:22.8516199+00:00",
+          "EffectiveVersion": "2.8.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.2.3.2": {
@@ -210063,6 +210083,26 @@
             "2.8.0.0": {
               "TimeReleased": "2026-12-26T06:59:31.8780202+00:00",
               "Changelog": "* Adds total and effective shield tracking to Crystalline Conflict matches.\r\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LiteDB",
+                  "Version": "5.0.16"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "wrath16"
+            },
+            "2.8.1.0": {
+              "TimeReleased": "2026-12-28T19:45:22.8516214+00:00",
+              "Changelog": "* Adds healing reduced, effective HP restored, damage mitigation and damage amplification tracking to Crystalline Conflict matches.\r\n* Adds new events to the Crystalline Conflict timeline: defensives, crowd control, Guard, Purify, vulnerabilities, med kits and arena events.\r\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -233492,9 +233532,9 @@
           }
         },
         "CWLSLastSeenTool": {
-          "BuiltCommit": "257acdfce6f412fbea3f80f0626c5960652c20be",
-          "TimeBuilt": "2026-05-09T20:58:49.1298199+00:00",
-          "EffectiveVersion": "2.0.2.0",
+          "BuiltCommit": "113cdf08e2f48f20b1080a8068ef4c98aa2ffd0b",
+          "TimeBuilt": "2026-12-28T19:45:44.8557913+00:00",
+          "EffectiveVersion": "2.0.3.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.1.2.1": {
@@ -233616,6 +233656,22 @@
             "2.0.2.0": {
               "TimeReleased": "2026-05-09T20:58:49.1298218+00:00",
               "Changelog": "Version 2.0.2.0\r\n\r\n- Linkshell and Cross-world Linkshell members that have been cached but have not yet been seen online will now display Never Seen under the Last Seen column and the date they were cached under the Days Since column. Sorting functions the same as before and stored data has not been changed.\r\n- Remove List and Merge/Update List options under Advanced Options now use their own pick lists for better user experience.\r\n- General optimisation. Data for display tables is now only regenerated/read from plugin configuration storage and sorted when required instead of every frame.\r\n\r\n\r\nVersion 2.0.1.0\r\n\r\n- Update to Dalamud SDK 15 for patch 7.50\r\n\r\n\r\nVersion 2.0.0.0\r\n\r\n- CWLSLastSeenTool has been renamed to Linkshell Tools\r\n- The /cwlslst command has been renamed to /shelltools\r\n- Data recorded has been standardised between Cross-world and Home World Linkshells\r\n- A lot of the plugin has been rewritten to be easier to maintain and extend going forward\r\n- Cross-world Linkshells now properly support multiple data centers by recording the data center alongside the Cross-world Linkshell name\r\n- Fixed CSV corruption when Linkshell names contained commas (data is now stored as tab separated)\r\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "radax864"
+            },
+            "2.0.3.0": {
+              "TimeReleased": "2026-12-28T19:45:44.8557921+00:00",
+              "Changelog": "Version 2.0.3.0\r\n\r\n- Fixed method for fetching DC names post recent server backend changes/DC merge.\r\n  Correct logical DC name is now fetched instead of all NA servers showing as Aether DC for example.\r\n  Please note, duplicate recorded shells will need to be manually deleted or merged using the advanced options menu.\r\n\r\n\r\nVersion 2.0.2.0\r\n\r\n- Linkshell and Cross-world Linkshell members that have been cached but have not yet been seen online will now display Never Seen under the Last Seen column and the date they were cached under the Days Since column. Sorting functions the same as before and stored data has not been changed.\r\n- Remove List and Merge/Update List options under Advanced Options now use their own pick lists for better user experience.\r\n- General optimisation. Data for display tables is now only regenerated/read from plugin configuration storage and sorted when required instead of every frame.\r\n\r\n\r\nVersion 2.0.1.0\r\n\r\n- Update to Dalamud SDK 15 for patch 7.50\r\n\r\n\r\nVersion 2.0.0.0\r\n\r\n- CWLSLastSeenTool has been renamed to Linkshell Tools\r\n- The /cwlslst command has been renamed to /shelltools\r\n- Data recorded has been standardised between Cross-world and Home World Linkshells\r\n- A lot of the plugin has been rewritten to be easier to maintain and extend going forward\r\n- Cross-world Linkshells now properly support multiple data centers by recording the data center alongside the Cross-world Linkshell name\r\n- Fixed CSV corruption when Linkshell names contained commas (data is now stored as tab separated)\r\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -279184,9 +279240,9 @@
           }
         },
         "LapCatCounter": {
-          "BuiltCommit": "5affaff0cac96e48b1a97adbdab56f61053ad2e5",
-          "TimeBuilt": "2026-12-23T21:38:15.5049741+00:00",
-          "EffectiveVersion": "1.1.3.1",
+          "BuiltCommit": "d74ccb6f4be93fc8c69b6c1c8b44be513c93f4ae",
+          "TimeBuilt": "2026-12-28T19:45:52.4244907+00:00",
+          "EffectiveVersion": "1.1.3.2",
           "MinimumVersion": null,
           "Changelogs": {
             "1.1.0.0": {
@@ -279272,6 +279328,22 @@
             "1.1.3.1": {
               "TimeReleased": "2026-12-23T21:38:15.5049999+00:00",
               "Changelog": "v1.1.3.1 Added opt-in leaderboard ranked by most time in laps. Various UI tweaks and cleanup. Edit: Fixed menu close/collapse buttons being weird.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "PinkKittyCatte"
+            },
+            "1.1.3.2": {
+              "TimeReleased": "2026-12-28T19:45:52.4244918+00:00",
+              "Changelog": "v1.1.3.2 Added a calendar to track laps, 2 new achievements for said calendar, a changelog window, and settings to disable notifications and unwanted features. Meow.",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -282160,9 +282232,9 @@
           }
         },
         "ExpandedHotbars": {
-          "BuiltCommit": "2f8a0062a33e20e22bb32fe6cd6bf003be633039",
-          "TimeBuilt": "2026-10-31T23:54:12.9652498+00:00",
-          "EffectiveVersion": "1.0.1.2",
+          "BuiltCommit": "7407a7e63142643cef6b2d8b8c2b1f332c1e4bf3",
+          "TimeBuilt": "2026-12-28T19:45:37.7070903+00:00",
+          "EffectiveVersion": "1.0.1.7",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.1.0": {
@@ -282307,6 +282379,78 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "1.0.1.7": {
+              "TimeReleased": "2026-12-28T19:45:37.7070918+00:00",
+              "Changelog": "Update Expanded Hotbars to use new Overlay Tech",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "3bc457d867c014bfb51df1111aeac1ea99811ee8"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.CSharp",
+                  "Version": "4.8.0"
+                },
+                {
+                  "Key": "NETStandard.Library",
+                  "Version": "2.0.3"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Analyzers",
+                  "Version": "3.3.4"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Common",
+                  "Version": "4.8.0"
+                },
+                {
+                  "Key": "Microsoft.NETCore.Platforms",
+                  "Version": "1.1.0"
+                },
+                {
+                  "Key": "System.Buffers",
+                  "Version": "4.5.1"
+                },
+                {
+                  "Key": "System.Collections.Immutable",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Memory",
+                  "Version": "4.5.5"
+                },
+                {
+                  "Key": "System.Numerics.Vectors",
+                  "Version": "4.4.0"
+                },
+                {
+                  "Key": "System.Reflection.Metadata",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Runtime.CompilerServices.Unsafe",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "System.Text.Encoding.CodePages",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Threading.Tasks.Extensions",
+                  "Version": "4.5.4"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
             }
           }
@@ -287253,9 +287397,9 @@
           }
         },
         "ScoutHelper": {
-          "BuiltCommit": "5de949ecd3486c022ad084d1284c92584619de6b",
-          "TimeBuilt": "2026-12-17T00:10:54.3192792+00:00",
-          "EffectiveVersion": "1.14.1.0",
+          "BuiltCommit": "ced5ce72688a1b9345f097caef73a8ad2347c17f",
+          "TimeBuilt": "2026-12-28T19:46:40.1611314+00:00",
+          "EffectiveVersion": "1.14.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.0": {
@@ -289721,6 +289865,178 @@
                 {
                   "Key": "NETStandard.Library",
                   "Version": "1.6.1"
+                },
+                {
+                  "Key": "System.Diagnostics.EventLog",
+                  "Version": "10.0.1"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "dit-zy"
+            },
+            "1.14.2.0": {
+              "TimeReleased": "2026-12-28T19:46:40.1611327+00:00",
+              "Changelog": "this update adds some telemetry capture. details about the change:\n- there is a consent popup the first time someone opens the plugin after this update\n- a setting to let them change it any time in plugin settings window\n- the only data collected is:\n  - which feature button was clicked\n  - if they used the discord webhook feature to make a post\n- i don\u0027t collect any user or player data or anything like that\n- the data goes to a personal grafana cloud (https://grafana.com/products/cloud/) instance",
+              "UsedNeeds": [
+                {
+                  "Key": "CSharpFunctionalExtensions",
+                  "Version": "3.6.0"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DitzyExtensions",
+                  "Version": "3.3.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LZStringCSharp",
+                  "Version": "1.4.0"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Hosting",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "OpenTelemetry.Exporter.OpenTelemetryProtocol",
+                  "Version": "1.22.0"
+                },
+                {
+                  "Key": "XIVHuntUtils",
+                  "Version": "1.6.4"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.Binder",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.CommandLine",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.FileExtensions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.Json",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Configuration.UserSecrets",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Diagnostics",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Diagnostics.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.FileProviders.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.FileProviders.Physical",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.FileSystemGlobbing",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Hosting.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Configuration",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Console",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Debug",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.EventLog",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.EventSource",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Options",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Options.ConfigurationExtensions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Primitives",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.NETCore.Platforms",
+                  "Version": "1.1.0"
+                },
+                {
+                  "Key": "NETStandard.Library",
+                  "Version": "1.6.1"
+                },
+                {
+                  "Key": "OpenTelemetry",
+                  "Version": "1.22.0"
+                },
+                {
+                  "Key": "OpenTelemetry.Api",
+                  "Version": "1.22.0"
+                },
+                {
+                  "Key": "OpenTelemetry.Api.ProviderBuilderExtensions",
+                  "Version": "1.22.0"
+                },
+                {
+                  "Key": "System.Diagnostics.DiagnosticSource",
+                  "Version": "11.0.0"
                 },
                 {
                   "Key": "System.Diagnostics.EventLog",
@@ -335011,9 +335327,9 @@
           }
         },
         "ArchipelagoXIV": {
-          "BuiltCommit": "9e523ce5de5058ad6358285712ae7233b82e9c8b",
-          "TimeBuilt": "2026-12-01T23:55:53.6891564+00:00",
-          "EffectiveVersion": "0.32.1.0",
+          "BuiltCommit": "f969e233ceacabb3449ecb2a00d78d4debb372e9",
+          "TimeBuilt": "2026-12-28T19:46:01.4712322+00:00",
+          "EffectiveVersion": "0.32.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.19.5.0": {
@@ -335435,6 +335751,34 @@
               ],
               "Reviewer": "nathanctech",
               "Submitter": "shonicth"
+            },
+            "0.32.2.0": {
+              "TimeReleased": "2026-12-28T19:46:01.4712331+00:00",
+              "Changelog": "Better helptext for Fish checks.\nSupport for new goals.\nFixed crash when a slot name contained a character that isn\u0027t allowed in a windows filename.",
+              "UsedNeeds": [
+                {
+                  "Key": "Archipelago.MultiClient.Net",
+                  "Version": "6.7.1"
+                },
+                {
+                  "Key": "Archipelago.MultiClient.Net.Analyzers",
+                  "Version": "2.0.3"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "KamiToolKit",
+                  "Version": "2.2.65"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "silasary"
             }
           }
         },
@@ -356235,6 +356579,58 @@
               ],
               "Reviewer": "nathanctech",
               "Submitter": "ViewtifulSlayer"
+            }
+          }
+        },
+        "Browsingway": {
+          "BuiltCommit": "4a6c91cd247eb1f4bae06370ac22a2e870cf9850",
+          "TimeBuilt": "2026-12-28T19:46:30.873201+00:00",
+          "EffectiveVersion": "2.0.0",
+          "MinimumVersion": null,
+          "Changelogs": {
+            "2.0.0": {
+              "TimeReleased": "2026-12-28T19:46:30.873209+00:00",
+              "Changelog": "Extensive refactoring of Browsingway.\nSettings are automatically upgraded, and the old settings are saved as Browsingway.1.x.json.\n\nNew:\n- Built-in browser with tabs (\u0027/bw browser\u0027)\n- Visibility rules\n- Fixed overlay positions with a preview UI\n- Custom JavaScript per overlay\n- Links in chat can be opened in the built-in browser with a click (off by default)\n- API for other plugins to display web content\n\nSecurity:\n- Updated Chromium to 158\n- Runs renderer process with reduced rights\n- Whitelist for the built-in browser\n\nFixed:\n- Muted overlays\n- Click-through with Windows scaling\n- Run several games at the same time\n- Crash on exit\n- Colors of half transparent overlays (they will look brighter than before)\n",
+              "UsedNeeds": [
+                {
+                  "Key": "CefSharp.Common.NETCore",
+                  "Version": "158.0.70"
+                },
+                {
+                  "Key": "CefSharp.OffScreen.NETCore",
+                  "Version": "158.0.70"
+                },
+                {
+                  "Key": "SharedMemory",
+                  "Version": "2.5.0"
+                },
+                {
+                  "Key": "chromiumembeddedframework.runtime",
+                  "Version": "158.0.7"
+                },
+                {
+                  "Key": "FlatSharp.Runtime",
+                  "Version": "7.9.0"
+                },
+                {
+                  "Key": "chromiumembeddedframework.runtime.win-x64",
+                  "Version": "158.0.7"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "FlatSharp.Compiler",
+                  "Version": "7.9.0"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Styr1x"
             }
           }
         }
@@ -384328,6 +384724,76 @@
       "Version": "1.3.10",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-26T07:00:08.1205634Z"
+    },
+    {
+      "Type": 1,
+      "Key": "CefSharp.Common.NETCore",
+      "Version": "158.0.70",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-28T19:46:30.9186972Z"
+    },
+    {
+      "Type": 1,
+      "Key": "CefSharp.OffScreen.NETCore",
+      "Version": "158.0.70",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-28T19:46:30.9187455Z"
+    },
+    {
+      "Type": 1,
+      "Key": "SharedMemory",
+      "Version": "2.5.0",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-28T19:46:30.9187457Z"
+    },
+    {
+      "Type": 1,
+      "Key": "chromiumembeddedframework.runtime",
+      "Version": "158.0.7",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-28T19:46:30.9187493Z"
+    },
+    {
+      "Type": 1,
+      "Key": "chromiumembeddedframework.runtime.win-x64",
+      "Version": "158.0.7",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-28T19:46:30.9187498Z"
+    },
+    {
+      "Type": 1,
+      "Key": "OpenTelemetry.Exporter.OpenTelemetryProtocol",
+      "Version": "1.22.0",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-28T19:46:40.2032555Z"
+    },
+    {
+      "Type": 1,
+      "Key": "OpenTelemetry",
+      "Version": "1.22.0",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-28T19:46:40.2032585Z"
+    },
+    {
+      "Type": 1,
+      "Key": "OpenTelemetry.Api",
+      "Version": "1.22.0",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-28T19:46:40.2032586Z"
+    },
+    {
+      "Type": 1,
+      "Key": "OpenTelemetry.Api.ProviderBuilderExtensions",
+      "Version": "1.22.0",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-28T19:46:40.2032588Z"
+    },
+    {
+      "Type": 1,
+      "Key": "System.Diagnostics.DiagnosticSource",
+      "Version": "11.0.0",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-28T19:46:40.2032592Z"
     }
   ]
 }
