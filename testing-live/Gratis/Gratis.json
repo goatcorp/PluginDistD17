@@ -2,7 +2,7 @@
   "Author": "t3sco (based on Mappy by MidoriKami, harbingerftw)",
   "Name": "Gratis",
   "InternalName": "Gratis",
-  "AssemblyVersion": "0.1.4.5",
+  "AssemblyVersion": "0.1.4.6",
   "Description": "Replaces the in-game map with a flat, minimal ImGui map: search, lenses, filters, travel offers, window presets and dozens of small QoL tweaks. Based on Mappy by MidoriKami and harbingerftw. Open with /gratis.\n\nWant early Gratis updates? Testing builds get changes sooner and may have bugs or crashes. In /xlsettings → Experimental, enable Get plugin testing builds and save. In /xlplugins → Installed Plugins, right-click Gratis and select Receive plugin testing versions.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/t3sco/Gratis",
@@ -21,7 +21,7 @@
   "CanUnloadAsync": false,
   "LoadPriority": 0,
   "Punchline": "A flat, minimal, quality-of-life-packed map.",
-  "Changelog": "New\n- Choose a party member marker colour separately from the other-player colour.\n\nImproved\n- Aethernet destination icons follow the icon size setting and grow as the map zooms.\n- Controller hints sit beside the controls they explain.\n\nFixed\n- Gratis Aethernet opens at outdoor housing shards in all five districts, including subdivisions.\n- Housing maps open on the current stop, and clicking outside keeps the Gratis window open.\n- The narrow controller map shows the travel confirmation prompt.\n\nThanks to Aphelionxg for the detailed testing, logs, and follow-up across builds.",
+  "Changelog": "New\n- Ctrl + right-click places a flag and adds its link to the chat draft. Press Enter to send it.\n\nImproved\n- Added more detail to the Aethernet diagnostic for Cosmic Exploration shards.\n\nFixed\n- Quest icons now resize with destination icons when zooming the Aethernet map.",
   "AcceptsFeedback": true,
   "_isDip17Plugin": true,
   "_Dip17Channel": "testing-live"

@@ -259072,9 +259072,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "9ce7ed3aa74d0c481f0148759914493e794a28b0",
-          "TimeBuilt": "2026-12-27T03:22:35.3039315+00:00",
-          "EffectiveVersion": "1.4.7.9",
+          "BuiltCommit": "be6aae8e710ca21c0f500c567bee9b2098caabcb",
+          "TimeBuilt": "2026-12-30T00:37:41.0306488+00:00",
+          "EffectiveVersion": "1.4.8.2",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.6": {
@@ -266335,6 +266335,42 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.8.2": {
+              "TimeReleased": "2026-12-30T00:37:41.0306772+00:00",
+              "Changelog": "New Feature, Positional Helper - indicates when a positional was hit or missed.\n\nThis works by learning over time which actions are positionals and then reporting when you hit or miss a positional. For an action to be learned you must both hit and miss a positional before it can start reporting hits/misses.\n\nComboed actions are considered to be different than their uncomboed counterparts.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "5876828f138c6a858a844e1a626d3745bbadeab8"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
             }
           }
@@ -356439,9 +356475,9 @@
           }
         },
         "Gratis": {
-          "BuiltCommit": "22f3e0191170192206cdc07c05694dcb20577be2",
-          "TimeBuilt": "2026-12-26T07:00:18.8671748+00:00",
-          "EffectiveVersion": "0.1.4.5",
+          "BuiltCommit": "43fa720a71a7726b9611592b030531f8d317336d",
+          "TimeBuilt": "2026-12-30T00:37:53.5446132+00:00",
+          "EffectiveVersion": "0.1.4.6",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.4.0": {
@@ -356495,6 +356531,22 @@
             "0.1.4.5": {
               "TimeReleased": "2026-12-26T07:00:18.8671766+00:00",
               "Changelog": "### New\nChoose a separate map marker colour for party members.\n\n### Improved\nAethernet icons resize as the map zooms.\nController hints sit beside the controls they explain.\n\n###Fixed\nGratis Aethernet now opens in all five outdoor housing districts, including subdivisions.\nThe map opens on the current stop, and clicking outside keeps the Gratis menu open.\nThe narrow controller view shows the travel confirmation prompt.\n\nThanks to Aphelionxg for the detailed testing, logs, and feedback across builds.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "t3sco"
+            },
+            "0.1.4.6": {
+              "TimeReleased": "2026-12-30T00:37:53.5446145+00:00",
+              "Changelog": "Final testing build until next stable build.\n\nNew\n\nCtrl \u002B right-click places a map flag and links in chat\n\nImproved\n\nAethernet logs now give more detail when checking Cosmic Exploration shards\n\nFixed\n\nQuest icons now resize alongside destination icons when zooming the Aethernet map.",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -384794,6 +384846,13 @@
       "Version": "11.0.0",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-28T19:46:40.2032592Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "5876828f138c6a858a844e1a626d3745bbadeab8",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-30T00:37:41.1040529Z"
     }
   ]
 }
