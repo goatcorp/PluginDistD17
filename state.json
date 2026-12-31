@@ -259072,9 +259072,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "f33d32b449362cf3e9ec11635559629ad2b39d1a",
-          "TimeBuilt": "2026-12-31T01:01:24.1415717+00:00",
-          "EffectiveVersion": "1.4.8.3",
+          "BuiltCommit": "23f6a53933cc932e5e427306352a823f0b985130",
+          "TimeBuilt": "2026-12-31T04:32:26.9077482+00:00",
+          "EffectiveVersion": "1.4.8.4",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.6": {
@@ -266376,6 +266376,42 @@
             "1.4.8.3": {
               "TimeReleased": "2026-12-31T01:01:24.1416148+00:00",
               "Changelog": "Bigger List Windows - Fix Item Exchange being too small.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "5876828f138c6a858a844e1a626d3745bbadeab8"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.8.4": {
+              "TimeReleased": "2026-12-31T04:32:26.9077875+00:00",
+              "Changelog": "Rework PositionalHelper, should work great now.",
               "UsedNeeds": [
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
