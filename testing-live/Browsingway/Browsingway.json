@@ -2,7 +2,7 @@
   "Author": "Styr1x",
   "Name": "Browsingway",
   "InternalName": "Browsingway",
-  "AssemblyVersion": "2.0.0",
+  "AssemblyVersion": "2.0.1",
   "Description": "Shows web content in-game, so you can play in fullscreen (and G-SYNC) and still see your overlays.\n\n- Overlays with their own position, size, zoom, opacity and framerate\n- Browser window with tabs\n- Rules to show or hide overlays in combat, in duties, in PvP or while ACT or IINACT is running\n\nUse the settings button below or '/bw config' to add overlays, and '/bw browser' to open the browser. Chromium gets downloaded once after the installation, about 200 MB.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Styr1x/Browsingway",
@@ -24,7 +24,7 @@
   "CanUnloadAsync": false,
   "LoadPriority": 0,
   "Punchline": "Web content in-game: overlays, videos, guides or any other website.",
-  "Changelog": "Extensive refactoring of Browsingway.\nSettings are automatically upgraded, and the old settings are saved as Browsingway.1.x.json.\n\nNew:\n- Built-in browser with tabs ('/bw browser')\n- Visibility rules\n- Fixed overlay positions with a preview UI\n- Custom JavaScript per overlay\n- Links in chat can be opened in the built-in browser with a click (off by default)\n- API for other plugins to display web content\n\nSecurity:\n- Updated Chromium to 158\n- Runs renderer process with reduced rights\n- Whitelist for the built-in browser\n\nFixed:\n- Muted overlays\n- Click-through with Windows scaling\n- Run several games at the same time\n- Crash on exit\n- Colors of half transparent overlays (they will look brighter than before)\n",
+  "Changelog": "Extensive refactoring of Browsingway.\nSettings are automatically upgraded, and the old settings are saved as Browsingway.1.x.json.\n\nNew:\n- Built-in browser with tabs ('/bw browser')\n- Visibility rules\n- Fixed overlay positions with a preview UI\n- Custom JavaScript per overlay\n- Links in chat can be opened in the built-in browser with a click (off by default)\n- API for other plugins to display web content\n- Improved Linux support: Fallback frame transport through shared memory\n\nSecurity:\n- Updated Chromium to 158\n- Runs renderer process with reduced rights\n- Whitelist for the built-in browser\n\nFixed:\n- Muted overlays\n- Click-through with Windows scaling\n- Run several games at the same time\n- Crash on exit\n- Colors of half transparent overlays (they will look brighter than before)\n- Nothing was shown if the renderer had no graphics device\n",
   "AcceptsFeedback": true,
   "_isDip17Plugin": true,
   "_Dip17Channel": "testing-live"

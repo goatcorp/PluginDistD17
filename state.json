@@ -109514,9 +109514,9 @@
           }
         },
         "DailyDuty": {
-          "BuiltCommit": "e1509e19375640e6488fb1daaed18961a05d0fa4",
-          "TimeBuilt": "2026-12-28T19:45:10.8204743+00:00",
-          "EffectiveVersion": "6.1.2.10",
+          "BuiltCommit": "1bca447d45af960b0cf9d2d68fa278b7854cc595",
+          "TimeBuilt": "2026-12-31T20:06:37.3560078+00:00",
+          "EffectiveVersion": "6.1.2.11",
           "MinimumVersion": null,
           "Changelogs": {
             "5.2.0.0": {
@@ -111570,6 +111570,26 @@
             "6.1.2.10": {
               "TimeReleased": "2026-12-28T19:45:10.8205165+00:00",
               "Changelog": "Fix modules not evaluating their reset state before sending login message.\n\nResulting in modules that haven\u0027t been reset yet omitting their messages on login.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "3bc457d867c014bfb51df1111aeac1ea99811ee8"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.2.11": {
+              "TimeReleased": "2026-12-31T20:06:37.3560608+00:00",
+              "Changelog": "Treasure Map - Fix \u0060Timeworn Leather Map\u0060 not working... For the one person who actually wants that map...",
               "UsedNeeds": [
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
@@ -230172,9 +230192,9 @@
           }
         },
         "VenueManager": {
-          "BuiltCommit": "38645869ebe52d9daaf9e4949749aa88b85200ab",
-          "TimeBuilt": "2026-05-04T02:10:17.6281818+00:00",
-          "EffectiveVersion": "3.2.1",
+          "BuiltCommit": "7f39d0a475fe2321c73ff6edb341e5eb6480d999",
+          "TimeBuilt": "2026-12-31T20:07:03.6005748+00:00",
+          "EffectiveVersion": "3.2.3",
           "MinimumVersion": null,
           "Changelogs": {
             "2.3.4": {
@@ -230587,6 +230607,34 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "Jrogo7"
+            },
+            "3.2.3": {
+              "TimeReleased": "2026-12-31T20:07:03.6005764+00:00",
+              "Changelog": "\r\n- Fixed issue with world and datacenter  \r\n\r\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "JsonPoke.MSBuild",
+                  "Version": "1.0.9"
+                },
+                {
+                  "Key": "NAudio",
+                  "Version": "1.10.0"
+                },
+                {
+                  "Key": "System.Resources.Extensions",
+                  "Version": "4.7.0"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "Jrogo7"
             }
           }
@@ -259072,9 +259120,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "23f6a53933cc932e5e427306352a823f0b985130",
-          "TimeBuilt": "2026-12-31T04:32:26.9077482+00:00",
-          "EffectiveVersion": "1.4.8.4",
+          "BuiltCommit": "7e45cd3fa34730f43b74935396d0eed72a479f99",
+          "TimeBuilt": "2026-12-31T20:06:55.864155+00:00",
+          "EffectiveVersion": "1.4.8.7",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.6": {
@@ -266443,6 +266491,42 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "1.4.8.7": {
+              "TimeReleased": "2026-12-31T20:06:55.8641568+00:00",
+              "Changelog": "Add style options to Positional Helper\n\nSupport SelectIconString with BetterSelectString\n\n\u003Cimg width=\u0022441\u0022 height=\u0022155\u0022 alt=\u0022image\u0022 src=\u0022https://github.com/user-attachments/assets/05380717-35a1-4140-aaba-7ee534757376\u0022 /\u003E",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "5876828f138c6a858a844e1a626d3745bbadeab8"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
             }
           }
@@ -356707,14 +356791,58 @@
           }
         },
         "Browsingway": {
-          "BuiltCommit": "4a6c91cd247eb1f4bae06370ac22a2e870cf9850",
-          "TimeBuilt": "2026-12-28T19:46:30.873201+00:00",
-          "EffectiveVersion": "2.0.0",
+          "BuiltCommit": "d7b13d3cbf0052a8feb56f29b123d97b03c1e77a",
+          "TimeBuilt": "2026-12-31T20:07:42.5323154+00:00",
+          "EffectiveVersion": "2.0.1",
           "MinimumVersion": null,
           "Changelogs": {
             "2.0.0": {
               "TimeReleased": "2026-12-28T19:46:30.873209+00:00",
               "Changelog": "Extensive refactoring of Browsingway.\nSettings are automatically upgraded, and the old settings are saved as Browsingway.1.x.json.\n\nNew:\n- Built-in browser with tabs (\u0027/bw browser\u0027)\n- Visibility rules\n- Fixed overlay positions with a preview UI\n- Custom JavaScript per overlay\n- Links in chat can be opened in the built-in browser with a click (off by default)\n- API for other plugins to display web content\n\nSecurity:\n- Updated Chromium to 158\n- Runs renderer process with reduced rights\n- Whitelist for the built-in browser\n\nFixed:\n- Muted overlays\n- Click-through with Windows scaling\n- Run several games at the same time\n- Crash on exit\n- Colors of half transparent overlays (they will look brighter than before)\n",
+              "UsedNeeds": [
+                {
+                  "Key": "CefSharp.Common.NETCore",
+                  "Version": "158.0.70"
+                },
+                {
+                  "Key": "CefSharp.OffScreen.NETCore",
+                  "Version": "158.0.70"
+                },
+                {
+                  "Key": "SharedMemory",
+                  "Version": "2.5.0"
+                },
+                {
+                  "Key": "chromiumembeddedframework.runtime",
+                  "Version": "158.0.7"
+                },
+                {
+                  "Key": "FlatSharp.Runtime",
+                  "Version": "7.9.0"
+                },
+                {
+                  "Key": "chromiumembeddedframework.runtime.win-x64",
+                  "Version": "158.0.7"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "FlatSharp.Compiler",
+                  "Version": "7.9.0"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Styr1x"
+            },
+            "2.0.1": {
+              "TimeReleased": "2026-12-31T20:07:42.5323173+00:00",
+              "Changelog": "Extensive refactoring of Browsingway.\nSettings are automatically upgraded, and the old settings are saved as Browsingway.1.x.json.\n\nNew:\n- Built-in browser with tabs (\u0027/bw browser\u0027)\n- Visibility rules\n- Fixed overlay positions with a preview UI\n- Custom JavaScript per overlay\n- Links in chat can be opened in the built-in browser with a click (off by default)\n- API for other plugins to display web content\n- Improved Linux support: Fallback frame transport through shared memory\n\nSecurity:\n- Updated Chromium to 158\n- Runs renderer process with reduced rights\n- Whitelist for the built-in browser\n\nFixed:\n- Muted overlays\n- Click-through with Windows scaling\n- Run several games at the same time\n- Crash on exit\n- Colors of half transparent overlays (they will look brighter than before)\n- Nothing was shown if the renderer had no graphics device\n",
               "UsedNeeds": [
                 {
                   "Key": "CefSharp.Common.NETCore",
